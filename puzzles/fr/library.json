@@ -1,0 +1,4727 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "categories": {
+    "general": [
+      {
+        "id": "fr-general-001",
+        "title": "Culture générale 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "PARIS",
+            "Capitale de la France"
+          ],
+          [
+            "SOLEIL",
+            "Étoile de notre système planétaire"
+          ],
+          [
+            "JARDIN",
+            "Terrain consacré aux plantes"
+          ],
+          [
+            "PIANO",
+            "Instrument de musique à clavier"
+          ],
+          [
+            "MIROIR",
+            "Surface qui renvoie une image"
+          ],
+          [
+            "LAMPE",
+            "Objet qui produit de la lumière"
+          ],
+          [
+            "POMME",
+            "Fruit du pommier"
+          ],
+          [
+            "LIVRE",
+            "Ouvrage écrit ou imprimé"
+          ],
+          [
+            "LUNE",
+            "Satellite naturel de la Terre"
+          ],
+          [
+            "MUSÉE",
+            "Lieu où sont exposées des collections"
+          ]
+        ]
+      },
+      {
+        "id": "fr-general-002",
+        "title": "Culture générale 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ÉCOLE",
+            "Lieu où les élèves apprennent"
+          ],
+          [
+            "HORLOGE",
+            "Instrument indiquant l’heure"
+          ],
+          [
+            "TRAIN",
+            "Véhicule circulant sur des rails"
+          ],
+          [
+            "PAPIER",
+            "Matière utilisée pour écrire"
+          ],
+          [
+            "FENÊTRE",
+            "Ouverture vitrée dans un mur"
+          ],
+          [
+            "TABLE",
+            "Meuble muni d’un plateau"
+          ],
+          [
+            "PARIS",
+            "Capitale de la France"
+          ],
+          [
+            "SOLEIL",
+            "Étoile de notre système planétaire"
+          ],
+          [
+            "JARDIN",
+            "Terrain consacré aux plantes"
+          ],
+          [
+            "PIANO",
+            "Instrument de musique à clavier"
+          ]
+        ]
+      },
+      {
+        "id": "fr-general-003",
+        "title": "Culture générale 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "LUNE",
+            "Satellite naturel de la Terre"
+          ],
+          [
+            "MUSÉE",
+            "Lieu où sont exposées des collections"
+          ],
+          [
+            "CAFÉ",
+            "Boisson obtenue à partir de grains torréfiés"
+          ],
+          [
+            "CRAYON",
+            "Instrument pour écrire ou dessiner"
+          ],
+          [
+            "CHAUSSURE",
+            "Objet porté au pied"
+          ],
+          [
+            "ROSE",
+            "Fleur du rosier"
+          ],
+          [
+            "ÉCOLE",
+            "Lieu où les élèves apprennent"
+          ],
+          [
+            "HORLOGE",
+            "Instrument indiquant l’heure"
+          ],
+          [
+            "TRAIN",
+            "Véhicule circulant sur des rails"
+          ],
+          [
+            "PAPIER",
+            "Matière utilisée pour écrire"
+          ]
+        ]
+      },
+      {
+        "id": "fr-general-004",
+        "title": "Culture générale 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "JARDIN",
+            "Terrain consacré aux plantes"
+          ],
+          [
+            "PIANO",
+            "Instrument de musique à clavier"
+          ],
+          [
+            "MIROIR",
+            "Surface qui renvoie une image"
+          ],
+          [
+            "LAMPE",
+            "Objet qui produit de la lumière"
+          ],
+          [
+            "POMME",
+            "Fruit du pommier"
+          ],
+          [
+            "LIVRE",
+            "Ouvrage écrit ou imprimé"
+          ],
+          [
+            "LUNE",
+            "Satellite naturel de la Terre"
+          ],
+          [
+            "MUSÉE",
+            "Lieu où sont exposées des collections"
+          ],
+          [
+            "CAFÉ",
+            "Boisson obtenue à partir de grains torréfiés"
+          ],
+          [
+            "CRAYON",
+            "Instrument pour écrire ou dessiner"
+          ]
+        ],
+        "seed": 2807101399
+      },
+      {
+        "id": "fr-general-005",
+        "title": "Culture générale 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "TRAIN",
+            "Véhicule circulant sur des rails"
+          ],
+          [
+            "PAPIER",
+            "Matière utilisée pour écrire"
+          ],
+          [
+            "FENÊTRE",
+            "Ouverture vitrée dans un mur"
+          ],
+          [
+            "TABLE",
+            "Meuble muni d’un plateau"
+          ],
+          [
+            "PARIS",
+            "Capitale de la France"
+          ],
+          [
+            "SOLEIL",
+            "Étoile de notre système planétaire"
+          ],
+          [
+            "JARDIN",
+            "Terrain consacré aux plantes"
+          ],
+          [
+            "PIANO",
+            "Instrument de musique à clavier"
+          ],
+          [
+            "MIROIR",
+            "Surface qui renvoie une image"
+          ],
+          [
+            "LAMPE",
+            "Objet qui produit de la lumière"
+          ]
+        ]
+      },
+      {
+        "id": "fr-general-006",
+        "title": "Culture générale 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CAFÉ",
+            "Boisson obtenue à partir de grains torréfiés"
+          ],
+          [
+            "CRAYON",
+            "Instrument pour écrire ou dessiner"
+          ],
+          [
+            "CHAUSSURE",
+            "Objet porté au pied"
+          ],
+          [
+            "ROSE",
+            "Fleur du rosier"
+          ],
+          [
+            "ÉCOLE",
+            "Lieu où les élèves apprennent"
+          ],
+          [
+            "HORLOGE",
+            "Instrument indiquant l’heure"
+          ],
+          [
+            "TRAIN",
+            "Véhicule circulant sur des rails"
+          ],
+          [
+            "PAPIER",
+            "Matière utilisée pour écrire"
+          ],
+          [
+            "FENÊTRE",
+            "Ouverture vitrée dans un mur"
+          ],
+          [
+            "TABLE",
+            "Meuble muni d’un plateau"
+          ]
+        ]
+      },
+      {
+        "id": "fr-general-007",
+        "title": "Culture générale 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "MIROIR",
+            "Surface qui renvoie une image"
+          ],
+          [
+            "LAMPE",
+            "Objet qui produit de la lumière"
+          ],
+          [
+            "POMME",
+            "Fruit du pommier"
+          ],
+          [
+            "LIVRE",
+            "Ouvrage écrit ou imprimé"
+          ],
+          [
+            "LUNE",
+            "Satellite naturel de la Terre"
+          ],
+          [
+            "MUSÉE",
+            "Lieu où sont exposées des collections"
+          ],
+          [
+            "CAFÉ",
+            "Boisson obtenue à partir de grains torréfiés"
+          ],
+          [
+            "CRAYON",
+            "Instrument pour écrire ou dessiner"
+          ],
+          [
+            "CHAUSSURE",
+            "Objet porté au pied"
+          ],
+          [
+            "ROSE",
+            "Fleur du rosier"
+          ]
+        ]
+      },
+      {
+        "id": "fr-general-008",
+        "title": "Culture générale 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "FENÊTRE",
+            "Ouverture vitrée dans un mur"
+          ],
+          [
+            "TABLE",
+            "Meuble muni d’un plateau"
+          ],
+          [
+            "PARIS",
+            "Capitale de la France"
+          ],
+          [
+            "SOLEIL",
+            "Étoile de notre système planétaire"
+          ],
+          [
+            "JARDIN",
+            "Terrain consacré aux plantes"
+          ],
+          [
+            "PIANO",
+            "Instrument de musique à clavier"
+          ],
+          [
+            "MIROIR",
+            "Surface qui renvoie une image"
+          ],
+          [
+            "LAMPE",
+            "Objet qui produit de la lumière"
+          ],
+          [
+            "POMME",
+            "Fruit du pommier"
+          ],
+          [
+            "LIVRE",
+            "Ouvrage écrit ou imprimé"
+          ]
+        ]
+      },
+      {
+        "id": "fr-general-009",
+        "title": "Culture générale 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CHAUSSURE",
+            "Objet porté au pied"
+          ],
+          [
+            "ROSE",
+            "Fleur du rosier"
+          ],
+          [
+            "ÉCOLE",
+            "Lieu où les élèves apprennent"
+          ],
+          [
+            "HORLOGE",
+            "Instrument indiquant l’heure"
+          ],
+          [
+            "TRAIN",
+            "Véhicule circulant sur des rails"
+          ],
+          [
+            "PAPIER",
+            "Matière utilisée pour écrire"
+          ],
+          [
+            "FENÊTRE",
+            "Ouverture vitrée dans un mur"
+          ],
+          [
+            "TABLE",
+            "Meuble muni d’un plateau"
+          ],
+          [
+            "PARIS",
+            "Capitale de la France"
+          ],
+          [
+            "SOLEIL",
+            "Étoile de notre système planétaire"
+          ]
+        ]
+      },
+      {
+        "id": "fr-general-010",
+        "title": "Culture générale 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "POMME",
+            "Fruit du pommier"
+          ],
+          [
+            "LIVRE",
+            "Ouvrage écrit ou imprimé"
+          ],
+          [
+            "LUNE",
+            "Satellite naturel de la Terre"
+          ],
+          [
+            "MUSÉE",
+            "Lieu où sont exposées des collections"
+          ],
+          [
+            "CAFÉ",
+            "Boisson obtenue à partir de grains torréfiés"
+          ],
+          [
+            "CRAYON",
+            "Instrument pour écrire ou dessiner"
+          ],
+          [
+            "CHAUSSURE",
+            "Objet porté au pied"
+          ],
+          [
+            "ROSE",
+            "Fleur du rosier"
+          ],
+          [
+            "ÉCOLE",
+            "Lieu où les élèves apprennent"
+          ],
+          [
+            "HORLOGE",
+            "Instrument indiquant l’heure"
+          ]
+        ]
+      }
+    ],
+    "geography": [
+      {
+        "id": "fr-geography-001",
+        "title": "Géographie 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ALPES",
+            "Chaîne montagneuse européenne"
+          ],
+          [
+            "LOIRE",
+            "Plus long fleuve entièrement français"
+          ],
+          [
+            "MADRID",
+            "Capitale de l’Espagne"
+          ],
+          [
+            "EUROPE",
+            "Continent situé à l’ouest de l’Asie"
+          ],
+          [
+            "NIL",
+            "Fleuve qui traverse l’Égypte"
+          ],
+          [
+            "ISLANDE",
+            "Île et pays de l’Atlantique Nord"
+          ],
+          [
+            "GRÈCE",
+            "Pays dont Athènes est la capitale"
+          ],
+          [
+            "SEINE",
+            "Fleuve traversant Paris"
+          ],
+          [
+            "ROME",
+            "Capitale de l’Italie"
+          ],
+          [
+            "LISBONNE",
+            "Capitale du Portugal"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-002",
+        "title": "Géographie 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "RHÔNE",
+            "Fleuve passant par Lyon"
+          ],
+          [
+            "BERNE",
+            "Ville fédérale de la Suisse"
+          ],
+          [
+            "SAHARA",
+            "Grand désert du nord de l’Afrique"
+          ],
+          [
+            "AFRIQUE",
+            "Continent du Sahara"
+          ],
+          [
+            "PACIFIQUE",
+            "Plus vaste océan"
+          ],
+          [
+            "JAPON",
+            "Archipel dont Tokyo est la capitale"
+          ],
+          [
+            "ALPES",
+            "Chaîne montagneuse européenne"
+          ],
+          [
+            "LOIRE",
+            "Plus long fleuve entièrement français"
+          ],
+          [
+            "MADRID",
+            "Capitale de l’Espagne"
+          ],
+          [
+            "EUROPE",
+            "Continent situé à l’ouest de l’Asie"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-003",
+        "title": "Géographie 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ROME",
+            "Capitale de l’Italie"
+          ],
+          [
+            "LISBONNE",
+            "Capitale du Portugal"
+          ],
+          [
+            "ASIE",
+            "Plus grand continent"
+          ],
+          [
+            "ATLANTIQUE",
+            "Océan entre l’Europe et l’Amérique"
+          ],
+          [
+            "CANADA",
+            "Pays situé au nord des États-Unis"
+          ],
+          [
+            "CORSE",
+            "Île française en Méditerranée"
+          ],
+          [
+            "RHÔNE",
+            "Fleuve passant par Lyon"
+          ],
+          [
+            "BERNE",
+            "Ville fédérale de la Suisse"
+          ],
+          [
+            "SAHARA",
+            "Grand désert du nord de l’Afrique"
+          ],
+          [
+            "AFRIQUE",
+            "Continent du Sahara"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-004",
+        "title": "Géographie 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "MADRID",
+            "Capitale de l’Espagne"
+          ],
+          [
+            "EUROPE",
+            "Continent situé à l’ouest de l’Asie"
+          ],
+          [
+            "NIL",
+            "Fleuve qui traverse l’Égypte"
+          ],
+          [
+            "ISLANDE",
+            "Île et pays de l’Atlantique Nord"
+          ],
+          [
+            "GRÈCE",
+            "Pays dont Athènes est la capitale"
+          ],
+          [
+            "SEINE",
+            "Fleuve traversant Paris"
+          ],
+          [
+            "ROME",
+            "Capitale de l’Italie"
+          ],
+          [
+            "LISBONNE",
+            "Capitale du Portugal"
+          ],
+          [
+            "ASIE",
+            "Plus grand continent"
+          ],
+          [
+            "ATLANTIQUE",
+            "Océan entre l’Europe et l’Amérique"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-005",
+        "title": "Géographie 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "SAHARA",
+            "Grand désert du nord de l’Afrique"
+          ],
+          [
+            "AFRIQUE",
+            "Continent du Sahara"
+          ],
+          [
+            "PACIFIQUE",
+            "Plus vaste océan"
+          ],
+          [
+            "JAPON",
+            "Archipel dont Tokyo est la capitale"
+          ],
+          [
+            "ALPES",
+            "Chaîne montagneuse européenne"
+          ],
+          [
+            "LOIRE",
+            "Plus long fleuve entièrement français"
+          ],
+          [
+            "MADRID",
+            "Capitale de l’Espagne"
+          ],
+          [
+            "EUROPE",
+            "Continent situé à l’ouest de l’Asie"
+          ],
+          [
+            "NIL",
+            "Fleuve qui traverse l’Égypte"
+          ],
+          [
+            "ISLANDE",
+            "Île et pays de l’Atlantique Nord"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-006",
+        "title": "Géographie 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ASIE",
+            "Plus grand continent"
+          ],
+          [
+            "ATLANTIQUE",
+            "Océan entre l’Europe et l’Amérique"
+          ],
+          [
+            "CANADA",
+            "Pays situé au nord des États-Unis"
+          ],
+          [
+            "CORSE",
+            "Île française en Méditerranée"
+          ],
+          [
+            "RHÔNE",
+            "Fleuve passant par Lyon"
+          ],
+          [
+            "BERNE",
+            "Ville fédérale de la Suisse"
+          ],
+          [
+            "SAHARA",
+            "Grand désert du nord de l’Afrique"
+          ],
+          [
+            "AFRIQUE",
+            "Continent du Sahara"
+          ],
+          [
+            "PACIFIQUE",
+            "Plus vaste océan"
+          ],
+          [
+            "JAPON",
+            "Archipel dont Tokyo est la capitale"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-007",
+        "title": "Géographie 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "NIL",
+            "Fleuve qui traverse l’Égypte"
+          ],
+          [
+            "ISLANDE",
+            "Île et pays de l’Atlantique Nord"
+          ],
+          [
+            "GRÈCE",
+            "Pays dont Athènes est la capitale"
+          ],
+          [
+            "SEINE",
+            "Fleuve traversant Paris"
+          ],
+          [
+            "ROME",
+            "Capitale de l’Italie"
+          ],
+          [
+            "LISBONNE",
+            "Capitale du Portugal"
+          ],
+          [
+            "ASIE",
+            "Plus grand continent"
+          ],
+          [
+            "ATLANTIQUE",
+            "Océan entre l’Europe et l’Amérique"
+          ],
+          [
+            "CANADA",
+            "Pays situé au nord des États-Unis"
+          ],
+          [
+            "CORSE",
+            "Île française en Méditerranée"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-008",
+        "title": "Géographie 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "PACIFIQUE",
+            "Plus vaste océan"
+          ],
+          [
+            "JAPON",
+            "Archipel dont Tokyo est la capitale"
+          ],
+          [
+            "ALPES",
+            "Chaîne montagneuse européenne"
+          ],
+          [
+            "LOIRE",
+            "Plus long fleuve entièrement français"
+          ],
+          [
+            "MADRID",
+            "Capitale de l’Espagne"
+          ],
+          [
+            "EUROPE",
+            "Continent situé à l’ouest de l’Asie"
+          ],
+          [
+            "NIL",
+            "Fleuve qui traverse l’Égypte"
+          ],
+          [
+            "ISLANDE",
+            "Île et pays de l’Atlantique Nord"
+          ],
+          [
+            "GRÈCE",
+            "Pays dont Athènes est la capitale"
+          ],
+          [
+            "SEINE",
+            "Fleuve traversant Paris"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-009",
+        "title": "Géographie 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CANADA",
+            "Pays situé au nord des États-Unis"
+          ],
+          [
+            "CORSE",
+            "Île française en Méditerranée"
+          ],
+          [
+            "RHÔNE",
+            "Fleuve passant par Lyon"
+          ],
+          [
+            "BERNE",
+            "Ville fédérale de la Suisse"
+          ],
+          [
+            "SAHARA",
+            "Grand désert du nord de l’Afrique"
+          ],
+          [
+            "AFRIQUE",
+            "Continent du Sahara"
+          ],
+          [
+            "PACIFIQUE",
+            "Plus vaste océan"
+          ],
+          [
+            "JAPON",
+            "Archipel dont Tokyo est la capitale"
+          ],
+          [
+            "ALPES",
+            "Chaîne montagneuse européenne"
+          ],
+          [
+            "LOIRE",
+            "Plus long fleuve entièrement français"
+          ]
+        ]
+      },
+      {
+        "id": "fr-geography-010",
+        "title": "Géographie 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "GRÈCE",
+            "Pays dont Athènes est la capitale"
+          ],
+          [
+            "SEINE",
+            "Fleuve traversant Paris"
+          ],
+          [
+            "ROME",
+            "Capitale de l’Italie"
+          ],
+          [
+            "LISBONNE",
+            "Capitale du Portugal"
+          ],
+          [
+            "ASIE",
+            "Plus grand continent"
+          ],
+          [
+            "ATLANTIQUE",
+            "Océan entre l’Europe et l’Amérique"
+          ],
+          [
+            "CANADA",
+            "Pays situé au nord des États-Unis"
+          ],
+          [
+            "CORSE",
+            "Île française en Méditerranée"
+          ],
+          [
+            "RHÔNE",
+            "Fleuve passant par Lyon"
+          ],
+          [
+            "BERNE",
+            "Ville fédérale de la Suisse"
+          ]
+        ]
+      }
+    ],
+    "animals": [
+      {
+        "id": "fr-animals-001",
+        "title": "Animaux 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CHAT",
+            "Animal domestique qui ronronne"
+          ],
+          [
+            "TIGRE",
+            "Grand félin rayé"
+          ],
+          [
+            "DAUPHIN",
+            "Mammifère marin très sociable"
+          ],
+          [
+            "RENARD",
+            "Canidé à queue touffue"
+          ],
+          [
+            "LAPIN",
+            "Mammifère aux longues oreilles"
+          ],
+          [
+            "PANDA",
+            "Ours noir et blanc mangeur de bambou"
+          ],
+          [
+            "REQUIN",
+            "Poisson cartilagineux marin"
+          ],
+          [
+            "CHIEN",
+            "Animal domestique qui aboie"
+          ],
+          [
+            "ZÈBRE",
+            "Équidé noir et blanc"
+          ],
+          [
+            "LOUP",
+            "Canidé sauvage vivant souvent en meute"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-002",
+        "title": "Animaux 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "LION",
+            "Grand félin à crinière"
+          ],
+          [
+            "CHEVAL",
+            "Animal utilisé pour l’équitation"
+          ],
+          [
+            "OURS",
+            "Grand mammifère pouvant hiberner"
+          ],
+          [
+            "ÉLÉPHANT",
+            "Animal terrestre muni d’une trompe"
+          ],
+          [
+            "AIGLE",
+            "Grand rapace diurne"
+          ],
+          [
+            "BALEINE",
+            "Grand cétacé marin"
+          ],
+          [
+            "CHAT",
+            "Animal domestique qui ronronne"
+          ],
+          [
+            "TIGRE",
+            "Grand félin rayé"
+          ],
+          [
+            "DAUPHIN",
+            "Mammifère marin très sociable"
+          ],
+          [
+            "RENARD",
+            "Canidé à queue touffue"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-003",
+        "title": "Animaux 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ZÈBRE",
+            "Équidé noir et blanc"
+          ],
+          [
+            "LOUP",
+            "Canidé sauvage vivant souvent en meute"
+          ],
+          [
+            "GIRAFE",
+            "Mammifère au très long cou"
+          ],
+          [
+            "HIBOU",
+            "Rapace nocturne muni d’aigrettes"
+          ],
+          [
+            "TORTUE",
+            "Reptile à carapace"
+          ],
+          [
+            "ABEILLE",
+            "Insecte pollinisateur qui produit du miel"
+          ],
+          [
+            "LION",
+            "Grand félin à crinière"
+          ],
+          [
+            "CHEVAL",
+            "Animal utilisé pour l’équitation"
+          ],
+          [
+            "OURS",
+            "Grand mammifère pouvant hiberner"
+          ],
+          [
+            "ÉLÉPHANT",
+            "Animal terrestre muni d’une trompe"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-004",
+        "title": "Animaux 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "DAUPHIN",
+            "Mammifère marin très sociable"
+          ],
+          [
+            "RENARD",
+            "Canidé à queue touffue"
+          ],
+          [
+            "LAPIN",
+            "Mammifère aux longues oreilles"
+          ],
+          [
+            "PANDA",
+            "Ours noir et blanc mangeur de bambou"
+          ],
+          [
+            "REQUIN",
+            "Poisson cartilagineux marin"
+          ],
+          [
+            "CHIEN",
+            "Animal domestique qui aboie"
+          ],
+          [
+            "ZÈBRE",
+            "Équidé noir et blanc"
+          ],
+          [
+            "LOUP",
+            "Canidé sauvage vivant souvent en meute"
+          ],
+          [
+            "GIRAFE",
+            "Mammifère au très long cou"
+          ],
+          [
+            "HIBOU",
+            "Rapace nocturne muni d’aigrettes"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-005",
+        "title": "Animaux 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "OURS",
+            "Grand mammifère pouvant hiberner"
+          ],
+          [
+            "ÉLÉPHANT",
+            "Animal terrestre muni d’une trompe"
+          ],
+          [
+            "AIGLE",
+            "Grand rapace diurne"
+          ],
+          [
+            "BALEINE",
+            "Grand cétacé marin"
+          ],
+          [
+            "CHAT",
+            "Animal domestique qui ronronne"
+          ],
+          [
+            "TIGRE",
+            "Grand félin rayé"
+          ],
+          [
+            "DAUPHIN",
+            "Mammifère marin très sociable"
+          ],
+          [
+            "RENARD",
+            "Canidé à queue touffue"
+          ],
+          [
+            "LAPIN",
+            "Mammifère aux longues oreilles"
+          ],
+          [
+            "PANDA",
+            "Ours noir et blanc mangeur de bambou"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-006",
+        "title": "Animaux 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "GIRAFE",
+            "Mammifère au très long cou"
+          ],
+          [
+            "HIBOU",
+            "Rapace nocturne muni d’aigrettes"
+          ],
+          [
+            "TORTUE",
+            "Reptile à carapace"
+          ],
+          [
+            "ABEILLE",
+            "Insecte pollinisateur qui produit du miel"
+          ],
+          [
+            "LION",
+            "Grand félin à crinière"
+          ],
+          [
+            "CHEVAL",
+            "Animal utilisé pour l’équitation"
+          ],
+          [
+            "OURS",
+            "Grand mammifère pouvant hiberner"
+          ],
+          [
+            "ÉLÉPHANT",
+            "Animal terrestre muni d’une trompe"
+          ],
+          [
+            "AIGLE",
+            "Grand rapace diurne"
+          ],
+          [
+            "BALEINE",
+            "Grand cétacé marin"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-007",
+        "title": "Animaux 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "LAPIN",
+            "Mammifère aux longues oreilles"
+          ],
+          [
+            "PANDA",
+            "Ours noir et blanc mangeur de bambou"
+          ],
+          [
+            "REQUIN",
+            "Poisson cartilagineux marin"
+          ],
+          [
+            "CHIEN",
+            "Animal domestique qui aboie"
+          ],
+          [
+            "ZÈBRE",
+            "Équidé noir et blanc"
+          ],
+          [
+            "LOUP",
+            "Canidé sauvage vivant souvent en meute"
+          ],
+          [
+            "GIRAFE",
+            "Mammifère au très long cou"
+          ],
+          [
+            "HIBOU",
+            "Rapace nocturne muni d’aigrettes"
+          ],
+          [
+            "TORTUE",
+            "Reptile à carapace"
+          ],
+          [
+            "ABEILLE",
+            "Insecte pollinisateur qui produit du miel"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-008",
+        "title": "Animaux 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "AIGLE",
+            "Grand rapace diurne"
+          ],
+          [
+            "BALEINE",
+            "Grand cétacé marin"
+          ],
+          [
+            "CHAT",
+            "Animal domestique qui ronronne"
+          ],
+          [
+            "TIGRE",
+            "Grand félin rayé"
+          ],
+          [
+            "DAUPHIN",
+            "Mammifère marin très sociable"
+          ],
+          [
+            "RENARD",
+            "Canidé à queue touffue"
+          ],
+          [
+            "LAPIN",
+            "Mammifère aux longues oreilles"
+          ],
+          [
+            "PANDA",
+            "Ours noir et blanc mangeur de bambou"
+          ],
+          [
+            "REQUIN",
+            "Poisson cartilagineux marin"
+          ],
+          [
+            "CHIEN",
+            "Animal domestique qui aboie"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-009",
+        "title": "Animaux 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "TORTUE",
+            "Reptile à carapace"
+          ],
+          [
+            "ABEILLE",
+            "Insecte pollinisateur qui produit du miel"
+          ],
+          [
+            "LION",
+            "Grand félin à crinière"
+          ],
+          [
+            "CHEVAL",
+            "Animal utilisé pour l’équitation"
+          ],
+          [
+            "OURS",
+            "Grand mammifère pouvant hiberner"
+          ],
+          [
+            "ÉLÉPHANT",
+            "Animal terrestre muni d’une trompe"
+          ],
+          [
+            "AIGLE",
+            "Grand rapace diurne"
+          ],
+          [
+            "BALEINE",
+            "Grand cétacé marin"
+          ],
+          [
+            "CHAT",
+            "Animal domestique qui ronronne"
+          ],
+          [
+            "TIGRE",
+            "Grand félin rayé"
+          ]
+        ]
+      },
+      {
+        "id": "fr-animals-010",
+        "title": "Animaux 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "REQUIN",
+            "Poisson cartilagineux marin"
+          ],
+          [
+            "CHIEN",
+            "Animal domestique qui aboie"
+          ],
+          [
+            "ZÈBRE",
+            "Équidé noir et blanc"
+          ],
+          [
+            "LOUP",
+            "Canidé sauvage vivant souvent en meute"
+          ],
+          [
+            "GIRAFE",
+            "Mammifère au très long cou"
+          ],
+          [
+            "HIBOU",
+            "Rapace nocturne muni d’aigrettes"
+          ],
+          [
+            "TORTUE",
+            "Reptile à carapace"
+          ],
+          [
+            "ABEILLE",
+            "Insecte pollinisateur qui produit du miel"
+          ],
+          [
+            "LION",
+            "Grand félin à crinière"
+          ],
+          [
+            "CHEVAL",
+            "Animal utilisé pour l’équitation"
+          ]
+        ]
+      }
+    ],
+    "sport": [
+      {
+        "id": "fr-sport-001",
+        "title": "Sport 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "TENNIS",
+            "Sport pratiqué avec une raquette et une balle"
+          ],
+          [
+            "NATATION",
+            "Sport pratiqué dans l’eau"
+          ],
+          [
+            "JUDO",
+            "Art martial japonais de projection"
+          ],
+          [
+            "PATINAGE",
+            "Glisse sur la glace avec des patins"
+          ],
+          [
+            "VOILE",
+            "Navigation propulsée par le vent"
+          ],
+          [
+            "BASKETBALL",
+            "Sport où l’on marque dans un panier"
+          ],
+          [
+            "SPRINT",
+            "Course de vitesse sur courte distance"
+          ],
+          [
+            "FOOTBALL",
+            "Sport collectif à onze joueurs sur le terrain"
+          ],
+          [
+            "CYCLISME",
+            "Sport pratiqué à vélo"
+          ],
+          [
+            "BOXE",
+            "Sport de combat avec des gants"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-002",
+        "title": "Sport 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "RUGBY",
+            "Sport collectif avec un ballon ovale"
+          ],
+          [
+            "ESCRIME",
+            "Sport de combat avec une arme blanche"
+          ],
+          [
+            "SKI",
+            "Glisse sur la neige avec deux planches"
+          ],
+          [
+            "AVIRON",
+            "Sport nautique avec des rames"
+          ],
+          [
+            "HANDBALL",
+            "Sport collectif où l’on lance le ballon à la main"
+          ],
+          [
+            "VOLLEYBALL",
+            "Sport collectif avec un filet et six joueurs par équipe"
+          ],
+          [
+            "TENNIS",
+            "Sport pratiqué avec une raquette et une balle"
+          ],
+          [
+            "NATATION",
+            "Sport pratiqué dans l’eau"
+          ],
+          [
+            "JUDO",
+            "Art martial japonais de projection"
+          ],
+          [
+            "PATINAGE",
+            "Glisse sur la glace avec des patins"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-003",
+        "title": "Sport 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CYCLISME",
+            "Sport pratiqué à vélo"
+          ],
+          [
+            "BOXE",
+            "Sport de combat avec des gants"
+          ],
+          [
+            "MARATHON",
+            "Course de 42,195 kilomètres"
+          ],
+          [
+            "GOLF",
+            "Sport où l’on vise des trous avec une balle"
+          ],
+          [
+            "BADMINTON",
+            "Sport de raquette avec un volant"
+          ],
+          [
+            "RELAIS",
+            "Course par équipes avec passage de témoin"
+          ],
+          [
+            "RUGBY",
+            "Sport collectif avec un ballon ovale"
+          ],
+          [
+            "ESCRIME",
+            "Sport de combat avec une arme blanche"
+          ],
+          [
+            "SKI",
+            "Glisse sur la neige avec deux planches"
+          ],
+          [
+            "AVIRON",
+            "Sport nautique avec des rames"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-004",
+        "title": "Sport 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "JUDO",
+            "Art martial japonais de projection"
+          ],
+          [
+            "PATINAGE",
+            "Glisse sur la glace avec des patins"
+          ],
+          [
+            "VOILE",
+            "Navigation propulsée par le vent"
+          ],
+          [
+            "BASKETBALL",
+            "Sport où l’on marque dans un panier"
+          ],
+          [
+            "SPRINT",
+            "Course de vitesse sur courte distance"
+          ],
+          [
+            "FOOTBALL",
+            "Sport collectif à onze joueurs sur le terrain"
+          ],
+          [
+            "CYCLISME",
+            "Sport pratiqué à vélo"
+          ],
+          [
+            "BOXE",
+            "Sport de combat avec des gants"
+          ],
+          [
+            "MARATHON",
+            "Course de 42,195 kilomètres"
+          ],
+          [
+            "GOLF",
+            "Sport où l’on vise des trous avec une balle"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-005",
+        "title": "Sport 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "SKI",
+            "Glisse sur la neige avec deux planches"
+          ],
+          [
+            "AVIRON",
+            "Sport nautique avec des rames"
+          ],
+          [
+            "HANDBALL",
+            "Sport collectif où l’on lance le ballon à la main"
+          ],
+          [
+            "VOLLEYBALL",
+            "Sport collectif avec un filet et six joueurs par équipe"
+          ],
+          [
+            "TENNIS",
+            "Sport pratiqué avec une raquette et une balle"
+          ],
+          [
+            "NATATION",
+            "Sport pratiqué dans l’eau"
+          ],
+          [
+            "JUDO",
+            "Art martial japonais de projection"
+          ],
+          [
+            "PATINAGE",
+            "Glisse sur la glace avec des patins"
+          ],
+          [
+            "VOILE",
+            "Navigation propulsée par le vent"
+          ],
+          [
+            "BASKETBALL",
+            "Sport où l’on marque dans un panier"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-006",
+        "title": "Sport 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "MARATHON",
+            "Course de 42,195 kilomètres"
+          ],
+          [
+            "GOLF",
+            "Sport où l’on vise des trous avec une balle"
+          ],
+          [
+            "BADMINTON",
+            "Sport de raquette avec un volant"
+          ],
+          [
+            "RELAIS",
+            "Course par équipes avec passage de témoin"
+          ],
+          [
+            "RUGBY",
+            "Sport collectif avec un ballon ovale"
+          ],
+          [
+            "ESCRIME",
+            "Sport de combat avec une arme blanche"
+          ],
+          [
+            "SKI",
+            "Glisse sur la neige avec deux planches"
+          ],
+          [
+            "AVIRON",
+            "Sport nautique avec des rames"
+          ],
+          [
+            "HANDBALL",
+            "Sport collectif où l’on lance le ballon à la main"
+          ],
+          [
+            "VOLLEYBALL",
+            "Sport collectif avec un filet et six joueurs par équipe"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-007",
+        "title": "Sport 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "VOILE",
+            "Navigation propulsée par le vent"
+          ],
+          [
+            "BASKETBALL",
+            "Sport où l’on marque dans un panier"
+          ],
+          [
+            "SPRINT",
+            "Course de vitesse sur courte distance"
+          ],
+          [
+            "FOOTBALL",
+            "Sport collectif à onze joueurs sur le terrain"
+          ],
+          [
+            "CYCLISME",
+            "Sport pratiqué à vélo"
+          ],
+          [
+            "BOXE",
+            "Sport de combat avec des gants"
+          ],
+          [
+            "MARATHON",
+            "Course de 42,195 kilomètres"
+          ],
+          [
+            "GOLF",
+            "Sport où l’on vise des trous avec une balle"
+          ],
+          [
+            "BADMINTON",
+            "Sport de raquette avec un volant"
+          ],
+          [
+            "RELAIS",
+            "Course par équipes avec passage de témoin"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-008",
+        "title": "Sport 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "HANDBALL",
+            "Sport collectif où l’on lance le ballon à la main"
+          ],
+          [
+            "VOLLEYBALL",
+            "Sport collectif avec un filet et six joueurs par équipe"
+          ],
+          [
+            "TENNIS",
+            "Sport pratiqué avec une raquette et une balle"
+          ],
+          [
+            "NATATION",
+            "Sport pratiqué dans l’eau"
+          ],
+          [
+            "JUDO",
+            "Art martial japonais de projection"
+          ],
+          [
+            "PATINAGE",
+            "Glisse sur la glace avec des patins"
+          ],
+          [
+            "VOILE",
+            "Navigation propulsée par le vent"
+          ],
+          [
+            "BASKETBALL",
+            "Sport où l’on marque dans un panier"
+          ],
+          [
+            "SPRINT",
+            "Course de vitesse sur courte distance"
+          ],
+          [
+            "FOOTBALL",
+            "Sport collectif à onze joueurs sur le terrain"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-009",
+        "title": "Sport 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "BADMINTON",
+            "Sport de raquette avec un volant"
+          ],
+          [
+            "RELAIS",
+            "Course par équipes avec passage de témoin"
+          ],
+          [
+            "RUGBY",
+            "Sport collectif avec un ballon ovale"
+          ],
+          [
+            "ESCRIME",
+            "Sport de combat avec une arme blanche"
+          ],
+          [
+            "SKI",
+            "Glisse sur la neige avec deux planches"
+          ],
+          [
+            "AVIRON",
+            "Sport nautique avec des rames"
+          ],
+          [
+            "HANDBALL",
+            "Sport collectif où l’on lance le ballon à la main"
+          ],
+          [
+            "VOLLEYBALL",
+            "Sport collectif avec un filet et six joueurs par équipe"
+          ],
+          [
+            "TENNIS",
+            "Sport pratiqué avec une raquette et une balle"
+          ],
+          [
+            "NATATION",
+            "Sport pratiqué dans l’eau"
+          ]
+        ]
+      },
+      {
+        "id": "fr-sport-010",
+        "title": "Sport 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "SPRINT",
+            "Course de vitesse sur courte distance"
+          ],
+          [
+            "FOOTBALL",
+            "Sport collectif à onze joueurs sur le terrain"
+          ],
+          [
+            "CYCLISME",
+            "Sport pratiqué à vélo"
+          ],
+          [
+            "BOXE",
+            "Sport de combat avec des gants"
+          ],
+          [
+            "MARATHON",
+            "Course de 42,195 kilomètres"
+          ],
+          [
+            "GOLF",
+            "Sport où l’on vise des trous avec une balle"
+          ],
+          [
+            "BADMINTON",
+            "Sport de raquette avec un volant"
+          ],
+          [
+            "RELAIS",
+            "Course par équipes avec passage de témoin"
+          ],
+          [
+            "RUGBY",
+            "Sport collectif avec un ballon ovale"
+          ],
+          [
+            "ESCRIME",
+            "Sport de combat avec une arme blanche"
+          ]
+        ]
+      }
+    ],
+    "history": [
+      {
+        "id": "fr-history-001",
+        "title": "Histoire 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "NAPOLÉON",
+            "Empereur des Français couronné en 1804"
+          ],
+          [
+            "CÉSAR",
+            "Général romain assassiné en 44 avant notre ère"
+          ],
+          [
+            "PYRAMIDE",
+            "Monument funéraire monumental de l’Égypte antique"
+          ],
+          [
+            "GUTENBERG",
+            "Inventeur européen de l’imprimerie à caractères mobiles"
+          ],
+          [
+            "EMPIRE",
+            "Ensemble de territoires gouverné par un empereur"
+          ],
+          [
+            "ANTIQUITÉ",
+            "Période historique précédant le Moyen Âge"
+          ],
+          [
+            "BOUSSOLE",
+            "Instrument de navigation utilisant le nord magnétique"
+          ],
+          [
+            "BASTILLE",
+            "Forteresse parisienne prise le 14 juillet 1789"
+          ],
+          [
+            "VIKING",
+            "Navigateur scandinave du Moyen Âge"
+          ],
+          [
+            "POMPEI",
+            "Ville romaine ensevelie en 79"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-002",
+        "title": "Histoire 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "RENAISSANCE",
+            "Période de renouveau artistique et culturel en Europe"
+          ],
+          [
+            "PHARAON",
+            "Titre des souverains de l’Égypte antique"
+          ],
+          [
+            "VERSAILLES",
+            "Ville du château de Louis XIV"
+          ],
+          [
+            "MONARCHIE",
+            "Régime politique dirigé par un monarque"
+          ],
+          [
+            "MOYENÂGE",
+            "Période entre l’Antiquité et les Temps modernes"
+          ],
+          [
+            "ÉCRITURE",
+            "Système de signes permettant de fixer la langue"
+          ],
+          [
+            "NAPOLÉON",
+            "Empereur des Français couronné en 1804"
+          ],
+          [
+            "CÉSAR",
+            "Général romain assassiné en 44 avant notre ère"
+          ],
+          [
+            "PYRAMIDE",
+            "Monument funéraire monumental de l’Égypte antique"
+          ],
+          [
+            "GUTENBERG",
+            "Inventeur européen de l’imprimerie à caractères mobiles"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-003",
+        "title": "Histoire 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "VIKING",
+            "Navigateur scandinave du Moyen Âge"
+          ],
+          [
+            "POMPEI",
+            "Ville romaine ensevelie en 79"
+          ],
+          [
+            "RÉPUBLIQUE",
+            "Régime politique sans monarque héréditaire"
+          ],
+          [
+            "ARCHIVES",
+            "Documents conservés pour leur valeur historique"
+          ],
+          [
+            "CATHÉDRALE",
+            "Église où se trouve le siège de l’évêque"
+          ],
+          [
+            "CARAVELLE",
+            "Navire à voiles de l’époque des grandes explorations"
+          ],
+          [
+            "RENAISSANCE",
+            "Période de renouveau artistique et culturel en Europe"
+          ],
+          [
+            "PHARAON",
+            "Titre des souverains de l’Égypte antique"
+          ],
+          [
+            "VERSAILLES",
+            "Ville du château de Louis XIV"
+          ],
+          [
+            "MONARCHIE",
+            "Régime politique dirigé par un monarque"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-004",
+        "title": "Histoire 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "PYRAMIDE",
+            "Monument funéraire monumental de l’Égypte antique"
+          ],
+          [
+            "GUTENBERG",
+            "Inventeur européen de l’imprimerie à caractères mobiles"
+          ],
+          [
+            "EMPIRE",
+            "Ensemble de territoires gouverné par un empereur"
+          ],
+          [
+            "ANTIQUITÉ",
+            "Période historique précédant le Moyen Âge"
+          ],
+          [
+            "BOUSSOLE",
+            "Instrument de navigation utilisant le nord magnétique"
+          ],
+          [
+            "BASTILLE",
+            "Forteresse parisienne prise le 14 juillet 1789"
+          ],
+          [
+            "VIKING",
+            "Navigateur scandinave du Moyen Âge"
+          ],
+          [
+            "POMPEI",
+            "Ville romaine ensevelie en 79"
+          ],
+          [
+            "RÉPUBLIQUE",
+            "Régime politique sans monarque héréditaire"
+          ],
+          [
+            "ARCHIVES",
+            "Documents conservés pour leur valeur historique"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-005",
+        "title": "Histoire 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "VERSAILLES",
+            "Ville du château de Louis XIV"
+          ],
+          [
+            "MONARCHIE",
+            "Régime politique dirigé par un monarque"
+          ],
+          [
+            "MOYENÂGE",
+            "Période entre l’Antiquité et les Temps modernes"
+          ],
+          [
+            "ÉCRITURE",
+            "Système de signes permettant de fixer la langue"
+          ],
+          [
+            "NAPOLÉON",
+            "Empereur des Français couronné en 1804"
+          ],
+          [
+            "CÉSAR",
+            "Général romain assassiné en 44 avant notre ère"
+          ],
+          [
+            "PYRAMIDE",
+            "Monument funéraire monumental de l’Égypte antique"
+          ],
+          [
+            "GUTENBERG",
+            "Inventeur européen de l’imprimerie à caractères mobiles"
+          ],
+          [
+            "EMPIRE",
+            "Ensemble de territoires gouverné par un empereur"
+          ],
+          [
+            "ANTIQUITÉ",
+            "Période historique précédant le Moyen Âge"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-006",
+        "title": "Histoire 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "RÉPUBLIQUE",
+            "Régime politique sans monarque héréditaire"
+          ],
+          [
+            "ARCHIVES",
+            "Documents conservés pour leur valeur historique"
+          ],
+          [
+            "CATHÉDRALE",
+            "Église où se trouve le siège de l’évêque"
+          ],
+          [
+            "CARAVELLE",
+            "Navire à voiles de l’époque des grandes explorations"
+          ],
+          [
+            "RENAISSANCE",
+            "Période de renouveau artistique et culturel en Europe"
+          ],
+          [
+            "PHARAON",
+            "Titre des souverains de l’Égypte antique"
+          ],
+          [
+            "VERSAILLES",
+            "Ville du château de Louis XIV"
+          ],
+          [
+            "MONARCHIE",
+            "Régime politique dirigé par un monarque"
+          ],
+          [
+            "MOYENÂGE",
+            "Période entre l’Antiquité et les Temps modernes"
+          ],
+          [
+            "ÉCRITURE",
+            "Système de signes permettant de fixer la langue"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-007",
+        "title": "Histoire 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "EMPIRE",
+            "Ensemble de territoires gouverné par un empereur"
+          ],
+          [
+            "ANTIQUITÉ",
+            "Période historique précédant le Moyen Âge"
+          ],
+          [
+            "BOUSSOLE",
+            "Instrument de navigation utilisant le nord magnétique"
+          ],
+          [
+            "BASTILLE",
+            "Forteresse parisienne prise le 14 juillet 1789"
+          ],
+          [
+            "VIKING",
+            "Navigateur scandinave du Moyen Âge"
+          ],
+          [
+            "POMPEI",
+            "Ville romaine ensevelie en 79"
+          ],
+          [
+            "RÉPUBLIQUE",
+            "Régime politique sans monarque héréditaire"
+          ],
+          [
+            "ARCHIVES",
+            "Documents conservés pour leur valeur historique"
+          ],
+          [
+            "CATHÉDRALE",
+            "Église où se trouve le siège de l’évêque"
+          ],
+          [
+            "CARAVELLE",
+            "Navire à voiles de l’époque des grandes explorations"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-008",
+        "title": "Histoire 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "MOYENÂGE",
+            "Période entre l’Antiquité et les Temps modernes"
+          ],
+          [
+            "ÉCRITURE",
+            "Système de signes permettant de fixer la langue"
+          ],
+          [
+            "NAPOLÉON",
+            "Empereur des Français couronné en 1804"
+          ],
+          [
+            "CÉSAR",
+            "Général romain assassiné en 44 avant notre ère"
+          ],
+          [
+            "PYRAMIDE",
+            "Monument funéraire monumental de l’Égypte antique"
+          ],
+          [
+            "GUTENBERG",
+            "Inventeur européen de l’imprimerie à caractères mobiles"
+          ],
+          [
+            "EMPIRE",
+            "Ensemble de territoires gouverné par un empereur"
+          ],
+          [
+            "ANTIQUITÉ",
+            "Période historique précédant le Moyen Âge"
+          ],
+          [
+            "BOUSSOLE",
+            "Instrument de navigation utilisant le nord magnétique"
+          ],
+          [
+            "BASTILLE",
+            "Forteresse parisienne prise le 14 juillet 1789"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-009",
+        "title": "Histoire 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CATHÉDRALE",
+            "Église où se trouve le siège de l’évêque"
+          ],
+          [
+            "CARAVELLE",
+            "Navire à voiles de l’époque des grandes explorations"
+          ],
+          [
+            "RENAISSANCE",
+            "Période de renouveau artistique et culturel en Europe"
+          ],
+          [
+            "PHARAON",
+            "Titre des souverains de l’Égypte antique"
+          ],
+          [
+            "VERSAILLES",
+            "Ville du château de Louis XIV"
+          ],
+          [
+            "MONARCHIE",
+            "Régime politique dirigé par un monarque"
+          ],
+          [
+            "MOYENÂGE",
+            "Période entre l’Antiquité et les Temps modernes"
+          ],
+          [
+            "ÉCRITURE",
+            "Système de signes permettant de fixer la langue"
+          ],
+          [
+            "NAPOLÉON",
+            "Empereur des Français couronné en 1804"
+          ],
+          [
+            "CÉSAR",
+            "Général romain assassiné en 44 avant notre ère"
+          ]
+        ]
+      },
+      {
+        "id": "fr-history-010",
+        "title": "Histoire 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "BOUSSOLE",
+            "Instrument de navigation utilisant le nord magnétique"
+          ],
+          [
+            "BASTILLE",
+            "Forteresse parisienne prise le 14 juillet 1789"
+          ],
+          [
+            "VIKING",
+            "Navigateur scandinave du Moyen Âge"
+          ],
+          [
+            "POMPEI",
+            "Ville romaine ensevelie en 79"
+          ],
+          [
+            "RÉPUBLIQUE",
+            "Régime politique sans monarque héréditaire"
+          ],
+          [
+            "ARCHIVES",
+            "Documents conservés pour leur valeur historique"
+          ],
+          [
+            "CATHÉDRALE",
+            "Église où se trouve le siège de l’évêque"
+          ],
+          [
+            "CARAVELLE",
+            "Navire à voiles de l’époque des grandes explorations"
+          ],
+          [
+            "RENAISSANCE",
+            "Période de renouveau artistique et culturel en Europe"
+          ],
+          [
+            "PHARAON",
+            "Titre des souverains de l’Égypte antique"
+          ]
+        ]
+      }
+    ],
+    "nature": [
+      {
+        "id": "fr-nature-001",
+        "title": "Nature 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "FORÊT",
+            "Étendue couverte principalement d’arbres"
+          ],
+          [
+            "VALLÉE",
+            "Dépression allongée entre des reliefs"
+          ],
+          [
+            "OCÉAN",
+            "Vaste étendue d’eau salée"
+          ],
+          [
+            "CHÊNE",
+            "Arbre produisant des glands"
+          ],
+          [
+            "TULIPE",
+            "Fleur bulbeuse printanière"
+          ],
+          [
+            "NUAGE",
+            "Ensemble de gouttelettes ou cristaux en suspension"
+          ],
+          [
+            "ROSÉE",
+            "Gouttelettes déposées par condensation"
+          ],
+          [
+            "RIVIÈRE",
+            "Cours d’eau se jetant généralement dans un autre cours d’eau"
+          ],
+          [
+            "GLACIER",
+            "Masse de glace en mouvement lent"
+          ],
+          [
+            "LAC",
+            "Étendue d’eau intérieure"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-002",
+        "title": "Nature 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "MONTAGNE",
+            "Relief naturel élevé"
+          ],
+          [
+            "VOLCAN",
+            "Relief d’où peuvent sortir lave et gaz"
+          ],
+          [
+            "CÉDRE",
+            "Conifère célèbre au Liban"
+          ],
+          [
+            "BOULEAU",
+            "Arbre à écorce souvent blanche"
+          ],
+          [
+            "FOUGÈRE",
+            "Plante à frondes sans fleurs"
+          ],
+          [
+            "NEIGE",
+            "Précipitation de cristaux de glace"
+          ],
+          [
+            "FORÊT",
+            "Étendue couverte principalement d’arbres"
+          ],
+          [
+            "VALLÉE",
+            "Dépression allongée entre des reliefs"
+          ],
+          [
+            "OCÉAN",
+            "Vaste étendue d’eau salée"
+          ],
+          [
+            "CHÊNE",
+            "Arbre produisant des glands"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-003",
+        "title": "Nature 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "GLACIER",
+            "Masse de glace en mouvement lent"
+          ],
+          [
+            "LAC",
+            "Étendue d’eau intérieure"
+          ],
+          [
+            "SAPIN",
+            "Conifère souvent utilisé à Noël"
+          ],
+          [
+            "MOUSSE",
+            "Petite plante formant des tapis verts"
+          ],
+          [
+            "PLUIE",
+            "Précipitation sous forme liquide"
+          ],
+          [
+            "ÉCLAIR",
+            "Décharge électrique lumineuse atmosphérique"
+          ],
+          [
+            "MONTAGNE",
+            "Relief naturel élevé"
+          ],
+          [
+            "VOLCAN",
+            "Relief d’où peuvent sortir lave et gaz"
+          ],
+          [
+            "CÉDRE",
+            "Conifère célèbre au Liban"
+          ],
+          [
+            "BOULEAU",
+            "Arbre à écorce souvent blanche"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-004",
+        "title": "Nature 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "OCÉAN",
+            "Vaste étendue d’eau salée"
+          ],
+          [
+            "CHÊNE",
+            "Arbre produisant des glands"
+          ],
+          [
+            "TULIPE",
+            "Fleur bulbeuse printanière"
+          ],
+          [
+            "NUAGE",
+            "Ensemble de gouttelettes ou cristaux en suspension"
+          ],
+          [
+            "ROSÉE",
+            "Gouttelettes déposées par condensation"
+          ],
+          [
+            "RIVIÈRE",
+            "Cours d’eau se jetant généralement dans un autre cours d’eau"
+          ],
+          [
+            "GLACIER",
+            "Masse de glace en mouvement lent"
+          ],
+          [
+            "LAC",
+            "Étendue d’eau intérieure"
+          ],
+          [
+            "SAPIN",
+            "Conifère souvent utilisé à Noël"
+          ],
+          [
+            "MOUSSE",
+            "Petite plante formant des tapis verts"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-005",
+        "title": "Nature 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CÉDRE",
+            "Conifère célèbre au Liban"
+          ],
+          [
+            "BOULEAU",
+            "Arbre à écorce souvent blanche"
+          ],
+          [
+            "FOUGÈRE",
+            "Plante à frondes sans fleurs"
+          ],
+          [
+            "NEIGE",
+            "Précipitation de cristaux de glace"
+          ],
+          [
+            "FORÊT",
+            "Étendue couverte principalement d’arbres"
+          ],
+          [
+            "VALLÉE",
+            "Dépression allongée entre des reliefs"
+          ],
+          [
+            "OCÉAN",
+            "Vaste étendue d’eau salée"
+          ],
+          [
+            "CHÊNE",
+            "Arbre produisant des glands"
+          ],
+          [
+            "TULIPE",
+            "Fleur bulbeuse printanière"
+          ],
+          [
+            "NUAGE",
+            "Ensemble de gouttelettes ou cristaux en suspension"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-006",
+        "title": "Nature 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "SAPIN",
+            "Conifère souvent utilisé à Noël"
+          ],
+          [
+            "MOUSSE",
+            "Petite plante formant des tapis verts"
+          ],
+          [
+            "PLUIE",
+            "Précipitation sous forme liquide"
+          ],
+          [
+            "ÉCLAIR",
+            "Décharge électrique lumineuse atmosphérique"
+          ],
+          [
+            "MONTAGNE",
+            "Relief naturel élevé"
+          ],
+          [
+            "VOLCAN",
+            "Relief d’où peuvent sortir lave et gaz"
+          ],
+          [
+            "CÉDRE",
+            "Conifère célèbre au Liban"
+          ],
+          [
+            "BOULEAU",
+            "Arbre à écorce souvent blanche"
+          ],
+          [
+            "FOUGÈRE",
+            "Plante à frondes sans fleurs"
+          ],
+          [
+            "NEIGE",
+            "Précipitation de cristaux de glace"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-007",
+        "title": "Nature 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "TULIPE",
+            "Fleur bulbeuse printanière"
+          ],
+          [
+            "NUAGE",
+            "Ensemble de gouttelettes ou cristaux en suspension"
+          ],
+          [
+            "ROSÉE",
+            "Gouttelettes déposées par condensation"
+          ],
+          [
+            "RIVIÈRE",
+            "Cours d’eau se jetant généralement dans un autre cours d’eau"
+          ],
+          [
+            "GLACIER",
+            "Masse de glace en mouvement lent"
+          ],
+          [
+            "LAC",
+            "Étendue d’eau intérieure"
+          ],
+          [
+            "SAPIN",
+            "Conifère souvent utilisé à Noël"
+          ],
+          [
+            "MOUSSE",
+            "Petite plante formant des tapis verts"
+          ],
+          [
+            "PLUIE",
+            "Précipitation sous forme liquide"
+          ],
+          [
+            "ÉCLAIR",
+            "Décharge électrique lumineuse atmosphérique"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-008",
+        "title": "Nature 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "FOUGÈRE",
+            "Plante à frondes sans fleurs"
+          ],
+          [
+            "NEIGE",
+            "Précipitation de cristaux de glace"
+          ],
+          [
+            "FORÊT",
+            "Étendue couverte principalement d’arbres"
+          ],
+          [
+            "VALLÉE",
+            "Dépression allongée entre des reliefs"
+          ],
+          [
+            "OCÉAN",
+            "Vaste étendue d’eau salée"
+          ],
+          [
+            "CHÊNE",
+            "Arbre produisant des glands"
+          ],
+          [
+            "TULIPE",
+            "Fleur bulbeuse printanière"
+          ],
+          [
+            "NUAGE",
+            "Ensemble de gouttelettes ou cristaux en suspension"
+          ],
+          [
+            "ROSÉE",
+            "Gouttelettes déposées par condensation"
+          ],
+          [
+            "RIVIÈRE",
+            "Cours d’eau se jetant généralement dans un autre cours d’eau"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-009",
+        "title": "Nature 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "PLUIE",
+            "Précipitation sous forme liquide"
+          ],
+          [
+            "ÉCLAIR",
+            "Décharge électrique lumineuse atmosphérique"
+          ],
+          [
+            "MONTAGNE",
+            "Relief naturel élevé"
+          ],
+          [
+            "VOLCAN",
+            "Relief d’où peuvent sortir lave et gaz"
+          ],
+          [
+            "CÉDRE",
+            "Conifère célèbre au Liban"
+          ],
+          [
+            "BOULEAU",
+            "Arbre à écorce souvent blanche"
+          ],
+          [
+            "FOUGÈRE",
+            "Plante à frondes sans fleurs"
+          ],
+          [
+            "NEIGE",
+            "Précipitation de cristaux de glace"
+          ],
+          [
+            "FORÊT",
+            "Étendue couverte principalement d’arbres"
+          ],
+          [
+            "VALLÉE",
+            "Dépression allongée entre des reliefs"
+          ]
+        ]
+      },
+      {
+        "id": "fr-nature-010",
+        "title": "Nature 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ROSÉE",
+            "Gouttelettes déposées par condensation"
+          ],
+          [
+            "RIVIÈRE",
+            "Cours d’eau se jetant généralement dans un autre cours d’eau"
+          ],
+          [
+            "GLACIER",
+            "Masse de glace en mouvement lent"
+          ],
+          [
+            "LAC",
+            "Étendue d’eau intérieure"
+          ],
+          [
+            "SAPIN",
+            "Conifère souvent utilisé à Noël"
+          ],
+          [
+            "MOUSSE",
+            "Petite plante formant des tapis verts"
+          ],
+          [
+            "PLUIE",
+            "Précipitation sous forme liquide"
+          ],
+          [
+            "ÉCLAIR",
+            "Décharge électrique lumineuse atmosphérique"
+          ],
+          [
+            "MONTAGNE",
+            "Relief naturel élevé"
+          ],
+          [
+            "VOLCAN",
+            "Relief d’où peuvent sortir lave et gaz"
+          ]
+        ]
+      }
+    ],
+    "film": [
+      {
+        "id": "fr-film-001",
+        "title": "Cinéma et télévision 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CINÉMA",
+            "Art des images en mouvement"
+          ],
+          [
+            "CAMÉRA",
+            "Appareil servant à filmer"
+          ],
+          [
+            "DÉCOR",
+            "Environnement construit pour une scène"
+          ],
+          [
+            "COMÉDIE",
+            "Genre destiné notamment à faire rire"
+          ],
+          [
+            "ANIMATION",
+            "Technique donnant du mouvement à des images"
+          ],
+          [
+            "ÉCRAN",
+            "Surface sur laquelle une image est affichée"
+          ],
+          [
+            "FIGURANT",
+            "Interprète jouant un rôle sans réplique importante"
+          ],
+          [
+            "ACTEUR",
+            "Personne interprétant un rôle"
+          ],
+          [
+            "MONTAGE",
+            "Assemblage des plans filmés"
+          ],
+          [
+            "COSTUME",
+            "Vêtement porté pour un rôle"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-002",
+        "title": "Cinéma et télévision 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "SCÉNARIO",
+            "Texte décrivant le déroulement d’un film"
+          ],
+          [
+            "GÉNÉRIQUE",
+            "Liste des personnes participant à un film"
+          ],
+          [
+            "DOUBLAGE",
+            "Remplacement de la voix originale"
+          ],
+          [
+            "DOCUMENTAIRE",
+            "Film présentant des faits réels"
+          ],
+          [
+            "SÉRIE",
+            "Œuvre audiovisuelle répartie en épisodes"
+          ],
+          [
+            "SPECTATEUR",
+            "Personne qui regarde un spectacle"
+          ],
+          [
+            "CINÉMA",
+            "Art des images en mouvement"
+          ],
+          [
+            "CAMÉRA",
+            "Appareil servant à filmer"
+          ],
+          [
+            "DÉCOR",
+            "Environnement construit pour une scène"
+          ],
+          [
+            "COMÉDIE",
+            "Genre destiné notamment à faire rire"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-003",
+        "title": "Cinéma et télévision 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "MONTAGE",
+            "Assemblage des plans filmés"
+          ],
+          [
+            "COSTUME",
+            "Vêtement porté pour un rôle"
+          ],
+          [
+            "DRAME",
+            "Genre centré sur des conflits et émotions graves"
+          ],
+          [
+            "ÉPISODE",
+            "Partie d’une série télévisée"
+          ],
+          [
+            "PROJECTEUR",
+            "Appareil projetant des images"
+          ],
+          [
+            "RÉPLIQUE",
+            "Parole prononcée par un personnage"
+          ],
+          [
+            "SCÉNARIO",
+            "Texte décrivant le déroulement d’un film"
+          ],
+          [
+            "GÉNÉRIQUE",
+            "Liste des personnes participant à un film"
+          ],
+          [
+            "DOUBLAGE",
+            "Remplacement de la voix originale"
+          ],
+          [
+            "DOCUMENTAIRE",
+            "Film présentant des faits réels"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-004",
+        "title": "Cinéma et télévision 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "DÉCOR",
+            "Environnement construit pour une scène"
+          ],
+          [
+            "COMÉDIE",
+            "Genre destiné notamment à faire rire"
+          ],
+          [
+            "ANIMATION",
+            "Technique donnant du mouvement à des images"
+          ],
+          [
+            "ÉCRAN",
+            "Surface sur laquelle une image est affichée"
+          ],
+          [
+            "FIGURANT",
+            "Interprète jouant un rôle sans réplique importante"
+          ],
+          [
+            "ACTEUR",
+            "Personne interprétant un rôle"
+          ],
+          [
+            "MONTAGE",
+            "Assemblage des plans filmés"
+          ],
+          [
+            "COSTUME",
+            "Vêtement porté pour un rôle"
+          ],
+          [
+            "DRAME",
+            "Genre centré sur des conflits et émotions graves"
+          ],
+          [
+            "ÉPISODE",
+            "Partie d’une série télévisée"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-005",
+        "title": "Cinéma et télévision 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "DOUBLAGE",
+            "Remplacement de la voix originale"
+          ],
+          [
+            "DOCUMENTAIRE",
+            "Film présentant des faits réels"
+          ],
+          [
+            "SÉRIE",
+            "Œuvre audiovisuelle répartie en épisodes"
+          ],
+          [
+            "SPECTATEUR",
+            "Personne qui regarde un spectacle"
+          ],
+          [
+            "CINÉMA",
+            "Art des images en mouvement"
+          ],
+          [
+            "CAMÉRA",
+            "Appareil servant à filmer"
+          ],
+          [
+            "DÉCOR",
+            "Environnement construit pour une scène"
+          ],
+          [
+            "COMÉDIE",
+            "Genre destiné notamment à faire rire"
+          ],
+          [
+            "ANIMATION",
+            "Technique donnant du mouvement à des images"
+          ],
+          [
+            "ÉCRAN",
+            "Surface sur laquelle une image est affichée"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-006",
+        "title": "Cinéma et télévision 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "DRAME",
+            "Genre centré sur des conflits et émotions graves"
+          ],
+          [
+            "ÉPISODE",
+            "Partie d’une série télévisée"
+          ],
+          [
+            "PROJECTEUR",
+            "Appareil projetant des images"
+          ],
+          [
+            "RÉPLIQUE",
+            "Parole prononcée par un personnage"
+          ],
+          [
+            "SCÉNARIO",
+            "Texte décrivant le déroulement d’un film"
+          ],
+          [
+            "GÉNÉRIQUE",
+            "Liste des personnes participant à un film"
+          ],
+          [
+            "DOUBLAGE",
+            "Remplacement de la voix originale"
+          ],
+          [
+            "DOCUMENTAIRE",
+            "Film présentant des faits réels"
+          ],
+          [
+            "SÉRIE",
+            "Œuvre audiovisuelle répartie en épisodes"
+          ],
+          [
+            "SPECTATEUR",
+            "Personne qui regarde un spectacle"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-007",
+        "title": "Cinéma et télévision 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ANIMATION",
+            "Technique donnant du mouvement à des images"
+          ],
+          [
+            "ÉCRAN",
+            "Surface sur laquelle une image est affichée"
+          ],
+          [
+            "FIGURANT",
+            "Interprète jouant un rôle sans réplique importante"
+          ],
+          [
+            "ACTEUR",
+            "Personne interprétant un rôle"
+          ],
+          [
+            "MONTAGE",
+            "Assemblage des plans filmés"
+          ],
+          [
+            "COSTUME",
+            "Vêtement porté pour un rôle"
+          ],
+          [
+            "DRAME",
+            "Genre centré sur des conflits et émotions graves"
+          ],
+          [
+            "ÉPISODE",
+            "Partie d’une série télévisée"
+          ],
+          [
+            "PROJECTEUR",
+            "Appareil projetant des images"
+          ],
+          [
+            "RÉPLIQUE",
+            "Parole prononcée par un personnage"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-008",
+        "title": "Cinéma et télévision 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "SÉRIE",
+            "Œuvre audiovisuelle répartie en épisodes"
+          ],
+          [
+            "SPECTATEUR",
+            "Personne qui regarde un spectacle"
+          ],
+          [
+            "CINÉMA",
+            "Art des images en mouvement"
+          ],
+          [
+            "CAMÉRA",
+            "Appareil servant à filmer"
+          ],
+          [
+            "DÉCOR",
+            "Environnement construit pour une scène"
+          ],
+          [
+            "COMÉDIE",
+            "Genre destiné notamment à faire rire"
+          ],
+          [
+            "ANIMATION",
+            "Technique donnant du mouvement à des images"
+          ],
+          [
+            "ÉCRAN",
+            "Surface sur laquelle une image est affichée"
+          ],
+          [
+            "FIGURANT",
+            "Interprète jouant un rôle sans réplique importante"
+          ],
+          [
+            "ACTEUR",
+            "Personne interprétant un rôle"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-009",
+        "title": "Cinéma et télévision 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "PROJECTEUR",
+            "Appareil projetant des images"
+          ],
+          [
+            "RÉPLIQUE",
+            "Parole prononcée par un personnage"
+          ],
+          [
+            "SCÉNARIO",
+            "Texte décrivant le déroulement d’un film"
+          ],
+          [
+            "GÉNÉRIQUE",
+            "Liste des personnes participant à un film"
+          ],
+          [
+            "DOUBLAGE",
+            "Remplacement de la voix originale"
+          ],
+          [
+            "DOCUMENTAIRE",
+            "Film présentant des faits réels"
+          ],
+          [
+            "SÉRIE",
+            "Œuvre audiovisuelle répartie en épisodes"
+          ],
+          [
+            "SPECTATEUR",
+            "Personne qui regarde un spectacle"
+          ],
+          [
+            "CINÉMA",
+            "Art des images en mouvement"
+          ],
+          [
+            "CAMÉRA",
+            "Appareil servant à filmer"
+          ]
+        ]
+      },
+      {
+        "id": "fr-film-010",
+        "title": "Cinéma et télévision 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "FIGURANT",
+            "Interprète jouant un rôle sans réplique importante"
+          ],
+          [
+            "ACTEUR",
+            "Personne interprétant un rôle"
+          ],
+          [
+            "MONTAGE",
+            "Assemblage des plans filmés"
+          ],
+          [
+            "COSTUME",
+            "Vêtement porté pour un rôle"
+          ],
+          [
+            "DRAME",
+            "Genre centré sur des conflits et émotions graves"
+          ],
+          [
+            "ÉPISODE",
+            "Partie d’une série télévisée"
+          ],
+          [
+            "PROJECTEUR",
+            "Appareil projetant des images"
+          ],
+          [
+            "RÉPLIQUE",
+            "Parole prononcée par un personnage"
+          ],
+          [
+            "SCÉNARIO",
+            "Texte décrivant le déroulement d’un film"
+          ],
+          [
+            "GÉNÉRIQUE",
+            "Liste des personnes participant à un film"
+          ]
+        ]
+      }
+    ],
+    "music": [
+      {
+        "id": "fr-music-001",
+        "title": "Musique 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "PIANO",
+            "Instrument à touches et cordes frappées"
+          ],
+          [
+            "GUITARE",
+            "Instrument à cordes pincées"
+          ],
+          [
+            "CLARINETTE",
+            "Instrument à vent à anche simple"
+          ],
+          [
+            "ORGUE",
+            "Instrument à clavier souvent muni de tuyaux"
+          ],
+          [
+            "SYMPHONIE",
+            "Œuvre destinée généralement à un orchestre"
+          ],
+          [
+            "TEMPO",
+            "Vitesse d’exécution d’un morceau"
+          ],
+          [
+            "ACCORD",
+            "Plusieurs notes entendues ensemble"
+          ],
+          [
+            "VIOLON",
+            "Instrument à cordes joué avec un archet"
+          ],
+          [
+            "TROMPETTE",
+            "Instrument à vent de la famille des cuivres"
+          ],
+          [
+            "BASSON",
+            "Instrument grave à anche double"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-002",
+        "title": "Musique 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "FLÛTE",
+            "Instrument à vent sans anche"
+          ],
+          [
+            "HARPE",
+            "Instrument à nombreuses cordes tendues"
+          ],
+          [
+            "VIOLONCELLE",
+            "Instrument à cordes frottées plus grand que l’alto"
+          ],
+          [
+            "SONATE",
+            "Composition instrumentale en plusieurs mouvements"
+          ],
+          [
+            "CHŒUR",
+            "Ensemble de chanteurs"
+          ],
+          [
+            "MÉLODIE",
+            "Succession organisée de notes"
+          ],
+          [
+            "PIANO",
+            "Instrument à touches et cordes frappées"
+          ],
+          [
+            "GUITARE",
+            "Instrument à cordes pincées"
+          ],
+          [
+            "CLARINETTE",
+            "Instrument à vent à anche simple"
+          ],
+          [
+            "ORGUE",
+            "Instrument à clavier souvent muni de tuyaux"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-003",
+        "title": "Musique 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "TROMPETTE",
+            "Instrument à vent de la famille des cuivres"
+          ],
+          [
+            "BASSON",
+            "Instrument grave à anche double"
+          ],
+          [
+            "OPÉRA",
+            "Œuvre théâtrale principalement chantée"
+          ],
+          [
+            "ORCHESTRE",
+            "Ensemble de musiciens instrumentistes"
+          ],
+          [
+            "RYTHME",
+            "Organisation temporelle des sons"
+          ],
+          [
+            "PARTITION",
+            "Notation écrite d’une œuvre musicale"
+          ],
+          [
+            "FLÛTE",
+            "Instrument à vent sans anche"
+          ],
+          [
+            "HARPE",
+            "Instrument à nombreuses cordes tendues"
+          ],
+          [
+            "VIOLONCELLE",
+            "Instrument à cordes frottées plus grand que l’alto"
+          ],
+          [
+            "SONATE",
+            "Composition instrumentale en plusieurs mouvements"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-004",
+        "title": "Musique 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CLARINETTE",
+            "Instrument à vent à anche simple"
+          ],
+          [
+            "ORGUE",
+            "Instrument à clavier souvent muni de tuyaux"
+          ],
+          [
+            "SYMPHONIE",
+            "Œuvre destinée généralement à un orchestre"
+          ],
+          [
+            "TEMPO",
+            "Vitesse d’exécution d’un morceau"
+          ],
+          [
+            "ACCORD",
+            "Plusieurs notes entendues ensemble"
+          ],
+          [
+            "VIOLON",
+            "Instrument à cordes joué avec un archet"
+          ],
+          [
+            "TROMPETTE",
+            "Instrument à vent de la famille des cuivres"
+          ],
+          [
+            "BASSON",
+            "Instrument grave à anche double"
+          ],
+          [
+            "OPÉRA",
+            "Œuvre théâtrale principalement chantée"
+          ],
+          [
+            "ORCHESTRE",
+            "Ensemble de musiciens instrumentistes"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-005",
+        "title": "Musique 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "VIOLONCELLE",
+            "Instrument à cordes frottées plus grand que l’alto"
+          ],
+          [
+            "SONATE",
+            "Composition instrumentale en plusieurs mouvements"
+          ],
+          [
+            "CHŒUR",
+            "Ensemble de chanteurs"
+          ],
+          [
+            "MÉLODIE",
+            "Succession organisée de notes"
+          ],
+          [
+            "PIANO",
+            "Instrument à touches et cordes frappées"
+          ],
+          [
+            "GUITARE",
+            "Instrument à cordes pincées"
+          ],
+          [
+            "CLARINETTE",
+            "Instrument à vent à anche simple"
+          ],
+          [
+            "ORGUE",
+            "Instrument à clavier souvent muni de tuyaux"
+          ],
+          [
+            "SYMPHONIE",
+            "Œuvre destinée généralement à un orchestre"
+          ],
+          [
+            "TEMPO",
+            "Vitesse d’exécution d’un morceau"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-006",
+        "title": "Musique 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "OPÉRA",
+            "Œuvre théâtrale principalement chantée"
+          ],
+          [
+            "ORCHESTRE",
+            "Ensemble de musiciens instrumentistes"
+          ],
+          [
+            "RYTHME",
+            "Organisation temporelle des sons"
+          ],
+          [
+            "PARTITION",
+            "Notation écrite d’une œuvre musicale"
+          ],
+          [
+            "FLÛTE",
+            "Instrument à vent sans anche"
+          ],
+          [
+            "HARPE",
+            "Instrument à nombreuses cordes tendues"
+          ],
+          [
+            "VIOLONCELLE",
+            "Instrument à cordes frottées plus grand que l’alto"
+          ],
+          [
+            "SONATE",
+            "Composition instrumentale en plusieurs mouvements"
+          ],
+          [
+            "CHŒUR",
+            "Ensemble de chanteurs"
+          ],
+          [
+            "MÉLODIE",
+            "Succession organisée de notes"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-007",
+        "title": "Musique 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "SYMPHONIE",
+            "Œuvre destinée généralement à un orchestre"
+          ],
+          [
+            "TEMPO",
+            "Vitesse d’exécution d’un morceau"
+          ],
+          [
+            "ACCORD",
+            "Plusieurs notes entendues ensemble"
+          ],
+          [
+            "VIOLON",
+            "Instrument à cordes joué avec un archet"
+          ],
+          [
+            "TROMPETTE",
+            "Instrument à vent de la famille des cuivres"
+          ],
+          [
+            "BASSON",
+            "Instrument grave à anche double"
+          ],
+          [
+            "OPÉRA",
+            "Œuvre théâtrale principalement chantée"
+          ],
+          [
+            "ORCHESTRE",
+            "Ensemble de musiciens instrumentistes"
+          ],
+          [
+            "RYTHME",
+            "Organisation temporelle des sons"
+          ],
+          [
+            "PARTITION",
+            "Notation écrite d’une œuvre musicale"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-008",
+        "title": "Musique 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CHŒUR",
+            "Ensemble de chanteurs"
+          ],
+          [
+            "MÉLODIE",
+            "Succession organisée de notes"
+          ],
+          [
+            "PIANO",
+            "Instrument à touches et cordes frappées"
+          ],
+          [
+            "GUITARE",
+            "Instrument à cordes pincées"
+          ],
+          [
+            "CLARINETTE",
+            "Instrument à vent à anche simple"
+          ],
+          [
+            "ORGUE",
+            "Instrument à clavier souvent muni de tuyaux"
+          ],
+          [
+            "SYMPHONIE",
+            "Œuvre destinée généralement à un orchestre"
+          ],
+          [
+            "TEMPO",
+            "Vitesse d’exécution d’un morceau"
+          ],
+          [
+            "ACCORD",
+            "Plusieurs notes entendues ensemble"
+          ],
+          [
+            "VIOLON",
+            "Instrument à cordes joué avec un archet"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-009",
+        "title": "Musique 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "RYTHME",
+            "Organisation temporelle des sons"
+          ],
+          [
+            "PARTITION",
+            "Notation écrite d’une œuvre musicale"
+          ],
+          [
+            "FLÛTE",
+            "Instrument à vent sans anche"
+          ],
+          [
+            "HARPE",
+            "Instrument à nombreuses cordes tendues"
+          ],
+          [
+            "VIOLONCELLE",
+            "Instrument à cordes frottées plus grand que l’alto"
+          ],
+          [
+            "SONATE",
+            "Composition instrumentale en plusieurs mouvements"
+          ],
+          [
+            "CHŒUR",
+            "Ensemble de chanteurs"
+          ],
+          [
+            "MÉLODIE",
+            "Succession organisée de notes"
+          ],
+          [
+            "PIANO",
+            "Instrument à touches et cordes frappées"
+          ],
+          [
+            "GUITARE",
+            "Instrument à cordes pincées"
+          ]
+        ]
+      },
+      {
+        "id": "fr-music-010",
+        "title": "Musique 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ACCORD",
+            "Plusieurs notes entendues ensemble"
+          ],
+          [
+            "VIOLON",
+            "Instrument à cordes joué avec un archet"
+          ],
+          [
+            "TROMPETTE",
+            "Instrument à vent de la famille des cuivres"
+          ],
+          [
+            "BASSON",
+            "Instrument grave à anche double"
+          ],
+          [
+            "OPÉRA",
+            "Œuvre théâtrale principalement chantée"
+          ],
+          [
+            "ORCHESTRE",
+            "Ensemble de musiciens instrumentistes"
+          ],
+          [
+            "RYTHME",
+            "Organisation temporelle des sons"
+          ],
+          [
+            "PARTITION",
+            "Notation écrite d’une œuvre musicale"
+          ],
+          [
+            "FLÛTE",
+            "Instrument à vent sans anche"
+          ],
+          [
+            "HARPE",
+            "Instrument à nombreuses cordes tendues"
+          ]
+        ]
+      }
+    ],
+    "cars": [
+      {
+        "id": "fr-cars-001",
+        "title": "Automobiles 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "MOTEUR",
+            "Organe qui fournit la puissance mécanique"
+          ],
+          [
+            "FREIN",
+            "Dispositif servant à ralentir un véhicule"
+          ],
+          [
+            "ESSIEU",
+            "Axe associé aux roues d’un véhicule"
+          ],
+          [
+            "PAREBRISE",
+            "Vitre située à l’avant du véhicule"
+          ],
+          [
+            "EMBRAYAGE",
+            "Mécanisme reliant ou séparant moteur et transmission"
+          ],
+          [
+            "DIESEL",
+            "Type de moteur à allumage par compression"
+          ],
+          [
+            "REMORQUE",
+            "Véhicule tracté sans propulsion propre"
+          ],
+          [
+            "ROUE",
+            "Élément circulaire permettant le déplacement"
+          ],
+          [
+            "VOLANT",
+            "Commande utilisée pour diriger une voiture"
+          ],
+          [
+            "CAPOT",
+            "Couvercle donnant accès au compartiment moteur"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-002",
+        "title": "Automobiles 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "PNEU",
+            "Enveloppe souple montée autour d’une jante"
+          ],
+          [
+            "PHARE",
+            "Dispositif éclairant la route"
+          ],
+          [
+            "COFFRE",
+            "Espace destiné aux bagages"
+          ],
+          [
+            "RADIATEUR",
+            "Échangeur thermique du circuit de refroidissement"
+          ],
+          [
+            "SOUPAPE",
+            "Pièce contrôlant le passage d’un fluide"
+          ],
+          [
+            "CABRIOLET",
+            "Automobile à toit découvrable"
+          ],
+          [
+            "MOTEUR",
+            "Organe qui fournit la puissance mécanique"
+          ],
+          [
+            "FREIN",
+            "Dispositif servant à ralentir un véhicule"
+          ],
+          [
+            "ESSIEU",
+            "Axe associé aux roues d’un véhicule"
+          ],
+          [
+            "PAREBRISE",
+            "Vitre située à l’avant du véhicule"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-003",
+        "title": "Automobiles 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "VOLANT",
+            "Commande utilisée pour diriger une voiture"
+          ],
+          [
+            "CAPOT",
+            "Couvercle donnant accès au compartiment moteur"
+          ],
+          [
+            "BATTERIE",
+            "Dispositif stockant de l’énergie électrique"
+          ],
+          [
+            "PISTON",
+            "Pièce mobile dans un cylindre"
+          ],
+          [
+            "BERLINE",
+            "Voiture fermée à carrosserie souvent tricorps"
+          ],
+          [
+            "CLIGNOTANT",
+            "Feu signalant un changement de direction"
+          ],
+          [
+            "PNEU",
+            "Enveloppe souple montée autour d’une jante"
+          ],
+          [
+            "PHARE",
+            "Dispositif éclairant la route"
+          ],
+          [
+            "COFFRE",
+            "Espace destiné aux bagages"
+          ],
+          [
+            "RADIATEUR",
+            "Échangeur thermique du circuit de refroidissement"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-004",
+        "title": "Automobiles 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ESSIEU",
+            "Axe associé aux roues d’un véhicule"
+          ],
+          [
+            "PAREBRISE",
+            "Vitre située à l’avant du véhicule"
+          ],
+          [
+            "EMBRAYAGE",
+            "Mécanisme reliant ou séparant moteur et transmission"
+          ],
+          [
+            "DIESEL",
+            "Type de moteur à allumage par compression"
+          ],
+          [
+            "REMORQUE",
+            "Véhicule tracté sans propulsion propre"
+          ],
+          [
+            "ROUE",
+            "Élément circulaire permettant le déplacement"
+          ],
+          [
+            "VOLANT",
+            "Commande utilisée pour diriger une voiture"
+          ],
+          [
+            "CAPOT",
+            "Couvercle donnant accès au compartiment moteur"
+          ],
+          [
+            "BATTERIE",
+            "Dispositif stockant de l’énergie électrique"
+          ],
+          [
+            "PISTON",
+            "Pièce mobile dans un cylindre"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-005",
+        "title": "Automobiles 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "COFFRE",
+            "Espace destiné aux bagages"
+          ],
+          [
+            "RADIATEUR",
+            "Échangeur thermique du circuit de refroidissement"
+          ],
+          [
+            "SOUPAPE",
+            "Pièce contrôlant le passage d’un fluide"
+          ],
+          [
+            "CABRIOLET",
+            "Automobile à toit découvrable"
+          ],
+          [
+            "MOTEUR",
+            "Organe qui fournit la puissance mécanique"
+          ],
+          [
+            "FREIN",
+            "Dispositif servant à ralentir un véhicule"
+          ],
+          [
+            "ESSIEU",
+            "Axe associé aux roues d’un véhicule"
+          ],
+          [
+            "PAREBRISE",
+            "Vitre située à l’avant du véhicule"
+          ],
+          [
+            "EMBRAYAGE",
+            "Mécanisme reliant ou séparant moteur et transmission"
+          ],
+          [
+            "DIESEL",
+            "Type de moteur à allumage par compression"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-006",
+        "title": "Automobiles 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "BATTERIE",
+            "Dispositif stockant de l’énergie électrique"
+          ],
+          [
+            "PISTON",
+            "Pièce mobile dans un cylindre"
+          ],
+          [
+            "BERLINE",
+            "Voiture fermée à carrosserie souvent tricorps"
+          ],
+          [
+            "CLIGNOTANT",
+            "Feu signalant un changement de direction"
+          ],
+          [
+            "PNEU",
+            "Enveloppe souple montée autour d’une jante"
+          ],
+          [
+            "PHARE",
+            "Dispositif éclairant la route"
+          ],
+          [
+            "COFFRE",
+            "Espace destiné aux bagages"
+          ],
+          [
+            "RADIATEUR",
+            "Échangeur thermique du circuit de refroidissement"
+          ],
+          [
+            "SOUPAPE",
+            "Pièce contrôlant le passage d’un fluide"
+          ],
+          [
+            "CABRIOLET",
+            "Automobile à toit découvrable"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-007",
+        "title": "Automobiles 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "EMBRAYAGE",
+            "Mécanisme reliant ou séparant moteur et transmission"
+          ],
+          [
+            "DIESEL",
+            "Type de moteur à allumage par compression"
+          ],
+          [
+            "REMORQUE",
+            "Véhicule tracté sans propulsion propre"
+          ],
+          [
+            "ROUE",
+            "Élément circulaire permettant le déplacement"
+          ],
+          [
+            "VOLANT",
+            "Commande utilisée pour diriger une voiture"
+          ],
+          [
+            "CAPOT",
+            "Couvercle donnant accès au compartiment moteur"
+          ],
+          [
+            "BATTERIE",
+            "Dispositif stockant de l’énergie électrique"
+          ],
+          [
+            "PISTON",
+            "Pièce mobile dans un cylindre"
+          ],
+          [
+            "BERLINE",
+            "Voiture fermée à carrosserie souvent tricorps"
+          ],
+          [
+            "CLIGNOTANT",
+            "Feu signalant un changement de direction"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-008",
+        "title": "Automobiles 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "SOUPAPE",
+            "Pièce contrôlant le passage d’un fluide"
+          ],
+          [
+            "CABRIOLET",
+            "Automobile à toit découvrable"
+          ],
+          [
+            "MOTEUR",
+            "Organe qui fournit la puissance mécanique"
+          ],
+          [
+            "FREIN",
+            "Dispositif servant à ralentir un véhicule"
+          ],
+          [
+            "ESSIEU",
+            "Axe associé aux roues d’un véhicule"
+          ],
+          [
+            "PAREBRISE",
+            "Vitre située à l’avant du véhicule"
+          ],
+          [
+            "EMBRAYAGE",
+            "Mécanisme reliant ou séparant moteur et transmission"
+          ],
+          [
+            "DIESEL",
+            "Type de moteur à allumage par compression"
+          ],
+          [
+            "REMORQUE",
+            "Véhicule tracté sans propulsion propre"
+          ],
+          [
+            "ROUE",
+            "Élément circulaire permettant le déplacement"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-009",
+        "title": "Automobiles 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "BERLINE",
+            "Voiture fermée à carrosserie souvent tricorps"
+          ],
+          [
+            "CLIGNOTANT",
+            "Feu signalant un changement de direction"
+          ],
+          [
+            "PNEU",
+            "Enveloppe souple montée autour d’une jante"
+          ],
+          [
+            "PHARE",
+            "Dispositif éclairant la route"
+          ],
+          [
+            "COFFRE",
+            "Espace destiné aux bagages"
+          ],
+          [
+            "RADIATEUR",
+            "Échangeur thermique du circuit de refroidissement"
+          ],
+          [
+            "SOUPAPE",
+            "Pièce contrôlant le passage d’un fluide"
+          ],
+          [
+            "CABRIOLET",
+            "Automobile à toit découvrable"
+          ],
+          [
+            "MOTEUR",
+            "Organe qui fournit la puissance mécanique"
+          ],
+          [
+            "FREIN",
+            "Dispositif servant à ralentir un véhicule"
+          ]
+        ]
+      },
+      {
+        "id": "fr-cars-010",
+        "title": "Automobiles 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "REMORQUE",
+            "Véhicule tracté sans propulsion propre"
+          ],
+          [
+            "ROUE",
+            "Élément circulaire permettant le déplacement"
+          ],
+          [
+            "VOLANT",
+            "Commande utilisée pour diriger une voiture"
+          ],
+          [
+            "CAPOT",
+            "Couvercle donnant accès au compartiment moteur"
+          ],
+          [
+            "BATTERIE",
+            "Dispositif stockant de l’énergie électrique"
+          ],
+          [
+            "PISTON",
+            "Pièce mobile dans un cylindre"
+          ],
+          [
+            "BERLINE",
+            "Voiture fermée à carrosserie souvent tricorps"
+          ],
+          [
+            "CLIGNOTANT",
+            "Feu signalant un changement de direction"
+          ],
+          [
+            "PNEU",
+            "Enveloppe souple montée autour d’une jante"
+          ],
+          [
+            "PHARE",
+            "Dispositif éclairant la route"
+          ]
+        ]
+      }
+    ],
+    "science": [
+      {
+        "id": "fr-science-001",
+        "title": "Sciences 1",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ATOME",
+            "Unité fondamentale d’un élément chimique"
+          ],
+          [
+            "PROTON",
+            "Particule de charge positive dans le noyau"
+          ],
+          [
+            "LUMIÈRE",
+            "Rayonnement visible par l’œil humain"
+          ],
+          [
+            "TEMPÉRATURE",
+            "Grandeur mesurant l’état thermique"
+          ],
+          [
+            "CARBONE",
+            "Élément chimique de symbole C"
+          ],
+          [
+            "PLANÈTE",
+            "Corps céleste en orbite autour d’une étoile"
+          ],
+          [
+            "TÉLESCOPE",
+            "Instrument d’observation des objets lointains"
+          ],
+          [
+            "MOLÉCULE",
+            "Assemblage d’atomes liés"
+          ],
+          [
+            "NEUTRON",
+            "Particule du noyau sans charge électrique"
+          ],
+          [
+            "ÉNERGIE",
+            "Grandeur physique permettant notamment un travail"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-002",
+        "title": "Sciences 2",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "ÉLECTRON",
+            "Particule de charge électrique négative"
+          ],
+          [
+            "GRAVITÉ",
+            "Interaction attractive entre masses"
+          ],
+          [
+            "MASSE",
+            "Grandeur physique exprimée en kilogrammes"
+          ],
+          [
+            "HYDROGÈNE",
+            "Élément chimique de symbole H"
+          ],
+          [
+            "VIRUS",
+            "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+          ],
+          [
+            "MICROSCOPE",
+            "Instrument permettant d’observer de très petits objets"
+          ],
+          [
+            "ATOME",
+            "Unité fondamentale d’un élément chimique"
+          ],
+          [
+            "PROTON",
+            "Particule de charge positive dans le noyau"
+          ],
+          [
+            "LUMIÈRE",
+            "Rayonnement visible par l’œil humain"
+          ],
+          [
+            "TEMPÉRATURE",
+            "Grandeur mesurant l’état thermique"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-003",
+        "title": "Sciences 3",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "NEUTRON",
+            "Particule du noyau sans charge électrique"
+          ],
+          [
+            "ÉNERGIE",
+            "Grandeur physique permettant notamment un travail"
+          ],
+          [
+            "OXYGÈNE",
+            "Élément chimique de symbole O"
+          ],
+          [
+            "CELLULE",
+            "Unité structurale du vivant"
+          ],
+          [
+            "GALAXIE",
+            "Vaste ensemble d’étoiles, de gaz et de poussières"
+          ],
+          [
+            "PRISME",
+            "Solide optique pouvant disperser la lumière"
+          ],
+          [
+            "ÉLECTRON",
+            "Particule de charge électrique négative"
+          ],
+          [
+            "GRAVITÉ",
+            "Interaction attractive entre masses"
+          ],
+          [
+            "MASSE",
+            "Grandeur physique exprimée en kilogrammes"
+          ],
+          [
+            "HYDROGÈNE",
+            "Élément chimique de symbole H"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-004",
+        "title": "Sciences 4",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "LUMIÈRE",
+            "Rayonnement visible par l’œil humain"
+          ],
+          [
+            "TEMPÉRATURE",
+            "Grandeur mesurant l’état thermique"
+          ],
+          [
+            "CARBONE",
+            "Élément chimique de symbole C"
+          ],
+          [
+            "PLANÈTE",
+            "Corps céleste en orbite autour d’une étoile"
+          ],
+          [
+            "TÉLESCOPE",
+            "Instrument d’observation des objets lointains"
+          ],
+          [
+            "MOLÉCULE",
+            "Assemblage d’atomes liés"
+          ],
+          [
+            "NEUTRON",
+            "Particule du noyau sans charge électrique"
+          ],
+          [
+            "ÉNERGIE",
+            "Grandeur physique permettant notamment un travail"
+          ],
+          [
+            "OXYGÈNE",
+            "Élément chimique de symbole O"
+          ],
+          [
+            "CELLULE",
+            "Unité structurale du vivant"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-005",
+        "title": "Sciences 5",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "MASSE",
+            "Grandeur physique exprimée en kilogrammes"
+          ],
+          [
+            "HYDROGÈNE",
+            "Élément chimique de symbole H"
+          ],
+          [
+            "VIRUS",
+            "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+          ],
+          [
+            "MICROSCOPE",
+            "Instrument permettant d’observer de très petits objets"
+          ],
+          [
+            "ATOME",
+            "Unité fondamentale d’un élément chimique"
+          ],
+          [
+            "PROTON",
+            "Particule de charge positive dans le noyau"
+          ],
+          [
+            "LUMIÈRE",
+            "Rayonnement visible par l’œil humain"
+          ],
+          [
+            "TEMPÉRATURE",
+            "Grandeur mesurant l’état thermique"
+          ],
+          [
+            "CARBONE",
+            "Élément chimique de symbole C"
+          ],
+          [
+            "PLANÈTE",
+            "Corps céleste en orbite autour d’une étoile"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-006",
+        "title": "Sciences 6",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "OXYGÈNE",
+            "Élément chimique de symbole O"
+          ],
+          [
+            "CELLULE",
+            "Unité structurale du vivant"
+          ],
+          [
+            "GALAXIE",
+            "Vaste ensemble d’étoiles, de gaz et de poussières"
+          ],
+          [
+            "PRISME",
+            "Solide optique pouvant disperser la lumière"
+          ],
+          [
+            "ÉLECTRON",
+            "Particule de charge électrique négative"
+          ],
+          [
+            "GRAVITÉ",
+            "Interaction attractive entre masses"
+          ],
+          [
+            "MASSE",
+            "Grandeur physique exprimée en kilogrammes"
+          ],
+          [
+            "HYDROGÈNE",
+            "Élément chimique de symbole H"
+          ],
+          [
+            "VIRUS",
+            "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+          ],
+          [
+            "MICROSCOPE",
+            "Instrument permettant d’observer de très petits objets"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-007",
+        "title": "Sciences 7",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "CARBONE",
+            "Élément chimique de symbole C"
+          ],
+          [
+            "PLANÈTE",
+            "Corps céleste en orbite autour d’une étoile"
+          ],
+          [
+            "TÉLESCOPE",
+            "Instrument d’observation des objets lointains"
+          ],
+          [
+            "MOLÉCULE",
+            "Assemblage d’atomes liés"
+          ],
+          [
+            "NEUTRON",
+            "Particule du noyau sans charge électrique"
+          ],
+          [
+            "ÉNERGIE",
+            "Grandeur physique permettant notamment un travail"
+          ],
+          [
+            "OXYGÈNE",
+            "Élément chimique de symbole O"
+          ],
+          [
+            "CELLULE",
+            "Unité structurale du vivant"
+          ],
+          [
+            "GALAXIE",
+            "Vaste ensemble d’étoiles, de gaz et de poussières"
+          ],
+          [
+            "PRISME",
+            "Solide optique pouvant disperser la lumière"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-008",
+        "title": "Sciences 8",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "VIRUS",
+            "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+          ],
+          [
+            "MICROSCOPE",
+            "Instrument permettant d’observer de très petits objets"
+          ],
+          [
+            "ATOME",
+            "Unité fondamentale d’un élément chimique"
+          ],
+          [
+            "PROTON",
+            "Particule de charge positive dans le noyau"
+          ],
+          [
+            "LUMIÈRE",
+            "Rayonnement visible par l’œil humain"
+          ],
+          [
+            "TEMPÉRATURE",
+            "Grandeur mesurant l’état thermique"
+          ],
+          [
+            "CARBONE",
+            "Élément chimique de symbole C"
+          ],
+          [
+            "PLANÈTE",
+            "Corps céleste en orbite autour d’une étoile"
+          ],
+          [
+            "TÉLESCOPE",
+            "Instrument d’observation des objets lointains"
+          ],
+          [
+            "MOLÉCULE",
+            "Assemblage d’atomes liés"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-009",
+        "title": "Sciences 9",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "GALAXIE",
+            "Vaste ensemble d’étoiles, de gaz et de poussières"
+          ],
+          [
+            "PRISME",
+            "Solide optique pouvant disperser la lumière"
+          ],
+          [
+            "ÉLECTRON",
+            "Particule de charge électrique négative"
+          ],
+          [
+            "GRAVITÉ",
+            "Interaction attractive entre masses"
+          ],
+          [
+            "MASSE",
+            "Grandeur physique exprimée en kilogrammes"
+          ],
+          [
+            "HYDROGÈNE",
+            "Élément chimique de symbole H"
+          ],
+          [
+            "VIRUS",
+            "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+          ],
+          [
+            "MICROSCOPE",
+            "Instrument permettant d’observer de très petits objets"
+          ],
+          [
+            "ATOME",
+            "Unité fondamentale d’un élément chimique"
+          ],
+          [
+            "PROTON",
+            "Particule de charge positive dans le noyau"
+          ]
+        ]
+      },
+      {
+        "id": "fr-science-010",
+        "title": "Sciences 10",
+        "difficulty": "normal",
+        "entries": [
+          [
+            "TÉLESCOPE",
+            "Instrument d’observation des objets lointains"
+          ],
+          [
+            "MOLÉCULE",
+            "Assemblage d’atomes liés"
+          ],
+          [
+            "NEUTRON",
+            "Particule du noyau sans charge électrique"
+          ],
+          [
+            "ÉNERGIE",
+            "Grandeur physique permettant notamment un travail"
+          ],
+          [
+            "OXYGÈNE",
+            "Élément chimique de symbole O"
+          ],
+          [
+            "CELLULE",
+            "Unité structurale du vivant"
+          ],
+          [
+            "GALAXIE",
+            "Vaste ensemble d’étoiles, de gaz et de poussières"
+          ],
+          [
+            "PRISME",
+            "Solide optique pouvant disperser la lumière"
+          ],
+          [
+            "ÉLECTRON",
+            "Particule de charge électrique négative"
+          ],
+          [
+            "GRAVITÉ",
+            "Interaction attractive entre masses"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,7 +1,144 @@
 (() => {
   'use strict';
+  // Non-consent data may be used for this page session when persistent storage is blocked.
+  const sessionValues = new Map();
+  const unsavedValues = new Set();
+  function readGameStorage(key) {
+    if (unsavedValues.has(key)) return sessionValues.get(key) ?? null;
+    try {
+      const value = localStorage.getItem(key);
+      if (value === null) sessionValues.delete(key);
+      else sessionValues.set(key, value);
+      return value;
+    } catch (_) { return sessionValues.get(key) ?? null; }
+  }
+  function writeGameStorage(key, value) {
+    const text = String(value);
+    sessionValues.set(key, text);
+    try { localStorage.setItem(key, text); unsavedValues.delete(key); }
+    catch (_) { unsavedValues.add(key); }
+  }
 
-  const SUPPORTED_LANGS = ['hr', 'en', 'de', 'it', 'es'];
+  const VERSION_CONFIG=Object.freeze({slug:'crossword',currentVersion:'1.1.0',pageUrl:'https://crossword.appsandgames.org/'});
+  const VERSION_WORDS=Object.freeze({
+  "en": {
+    "published": "Last published web version",
+    "checking": "Checking public version…",
+    "current": "The published web version matches this build.",
+    "older": "The published web version is older than this build.",
+    "newer": "A newer web release is listed.",
+    "unpublished": "No published web release is listed.",
+    "offline": "Public version check unavailable offline.",
+    "failed": "Could not check the public version.",
+    "timeout": "Public version check timed out.",
+    "link": "Open official web app",
+    "check": "Check for updates",
+    "busy": "Checking for updates…",
+    "swChecked": "Browser update check completed.",
+    "swUnavailable": "Browser update check unavailable.",
+    "localVersion": "Current version"
+  },
+  "hr": {
+    "published": "Posljednja objavljena web-verzija",
+    "checking": "Provjeravam javnu verziju…",
+    "current": "Objavljena web-verzija odgovara ovom buildu.",
+    "older": "Objavljena web-verzija starija je od ove verzije.",
+    "newer": "Evidentirana je novija web-verzija.",
+    "unpublished": "Nema evidentirane objavljene web-verzije.",
+    "offline": "Javna verzija nije dostupna bez interneta.",
+    "failed": "Nije moguće provjeriti javnu verziju.",
+    "timeout": "Isteklo je vrijeme provjere javne verzije.",
+    "link": "Otvori službenu web-aplikaciju",
+    "check": "Provjeri ažuriranja",
+    "busy": "Provjeravam ažuriranja…",
+    "swChecked": "Provjera ažuriranja preglednika završena.",
+    "swUnavailable": "Provjera ažuriranja preglednika nije dostupna.",
+    "localVersion": "Trenutačna verzija"
+  },
+  "de": {
+    "published": "Zuletzt veröffentlichte Web-Version",
+    "checking": "Öffentliche Version wird geprüft…",
+    "current": "Die veröffentlichte Web-Version entspricht diesem Build.",
+    "older": "Die veröffentlichte Web-Version ist älter als dieser Build.",
+    "newer": "Eine neuere Web-Version ist verzeichnet.",
+    "unpublished": "Keine veröffentlichte Web-Version verzeichnet.",
+    "offline": "Öffentliche Versionsprüfung offline nicht verfügbar.",
+    "failed": "Die öffentliche Version konnte nicht geprüft werden.",
+    "timeout": "Zeitüberschreitung bei der öffentlichen Versionsprüfung.",
+    "link": "Offizielle Web-App öffnen",
+    "check": "Nach Updates suchen",
+    "busy": "Updates werden geprüft…",
+    "swChecked": "Browser-Updateprüfung abgeschlossen.",
+    "swUnavailable": "Browser-Updateprüfung nicht verfügbar.",
+    "localVersion": "Aktuelle Version"
+  },
+  "it": {
+    "published": "Ultima versione web pubblicata",
+    "checking": "Verifica della versione pubblica…",
+    "current": "La versione web pubblicata corrisponde a questa build.",
+    "older": "La versione web pubblicata è precedente a questa build.",
+    "newer": "È indicata una versione web più recente.",
+    "unpublished": "Nessuna versione web pubblicata indicata.",
+    "offline": "Verifica della versione pubblica non disponibile offline.",
+    "failed": "Impossibile verificare la versione pubblica.",
+    "timeout": "Tempo scaduto durante la verifica della versione pubblica.",
+    "link": "Apri l’app web ufficiale",
+    "check": "Controlla aggiornamenti",
+    "busy": "Controllo aggiornamenti…",
+    "swChecked": "Controllo aggiornamenti del browser completato.",
+    "swUnavailable": "Controllo aggiornamenti del browser non disponibile.",
+    "localVersion": "Versione attuale"
+  },
+  "es": {
+    "published": "Última versión web publicada",
+    "checking": "Comprobando la versión pública…",
+    "current": "La versión web publicada coincide con esta compilación.",
+    "older": "La versión web publicada es anterior a esta compilación.",
+    "newer": "Hay una versión web más reciente registrada.",
+    "unpublished": "No consta una versión web publicada.",
+    "offline": "La comprobación de versión pública no está disponible sin conexión.",
+    "failed": "No se pudo comprobar la versión pública.",
+    "timeout": "Se agotó el tiempo de comprobación de la versión pública.",
+    "link": "Abrir la aplicación web oficial",
+    "check": "Buscar actualizaciones",
+    "busy": "Buscando actualizaciones…",
+    "swChecked": "Comprobación de actualizaciones del navegador completada.",
+    "swUnavailable": "Comprobación de actualizaciones del navegador no disponible.",
+    "localVersion": "Versión actual"
+  },
+  "fr": {
+    "published": "Dernière version web publiée",
+    "checking": "Vérification de la version publique…",
+    "current": "La version web publiée correspond à cette version.",
+    "older": "La version web publiée est antérieure à cette version.",
+    "newer": "Une version web plus récente est répertoriée.",
+    "unpublished": "Aucune version web publiée n’est répertoriée.",
+    "offline": "Vérification de la version publique indisponible hors ligne.",
+    "failed": "Impossible de vérifier la version publique.",
+    "timeout": "Délai de vérification de la version publique dépassé.",
+    "link": "Ouvrir l’application web officielle",
+    "check": "Rechercher les mises à jour",
+    "busy": "Recherche des mises à jour…",
+    "swChecked": "Vérification des mises à jour du navigateur terminée.",
+    "swUnavailable": "Vérification des mises à jour du navigateur indisponible.",
+    "localVersion": "Version actuelle"
+  }
+});
+  let versionModules, versionGeneration=0;
+  function refreshVersionInfo(){
+    const generation=++versionGeneration,words=VERSION_WORDS[uiLang]||VERSION_WORDS.en;
+    $('crossword-current-version').textContent=words.localVersion+': '+VERSION_CONFIG.currentVersion;
+    const root=$('crossword-version-info');root.replaceChildren();
+    versionModules ||= Promise.all([import(new URL('/version-registry.mjs',location.origin).href),import(new URL('/version-info.mjs',location.origin).href)]);
+    versionModules.then(([registry,ui])=>{
+      if(generation!==versionGeneration)return;
+      ui.bindVersionInfo(root,VERSION_CONFIG,words,registry.checkWebRegistry);
+      root.querySelector('#registry-check').className='button secondary ag-version-check';
+      root.querySelector('#registry-link').className='button secondary';
+    }).catch(()=>{if(generation===versionGeneration){versionModules=null;root.textContent=words.failed;}});
+  }
+
+  const SUPPORTED_LANGS = ['hr', 'en', 'de', 'it', 'es', 'fr'];
   const STORAGE = {
     ui: 'ag-crossword-ui-language',
     theme: 'ag-crossword-theme',
@@ -167,6 +304,9 @@
     }
   };
 
+  translations.fr={"uiLanguage":"Langue de l’interface","theme":"Thème","themeAuto":"Automatique","themeLight":"Clair","themeDark":"Sombre","heroTitle":"Créez des mots croisés en quelques minutes","heroText":"Choisissez les mots et les définitions. Apps & Games Crossword crée votre grille à résoudre, imprimer ou partager en ligne.","createMode":"Créer une grille","playMode":"Résoudre une grille","yourCrossword":"Votre grille","creatorIntro":"Saisissez les mots et leurs définitions. Le générateur reliera autant de mots que possible.","crosswordTitle":"Titre de la grille","titlePlaceholder":"Ma grille","crosswordLanguage":"Langue de la grille","difficulty":"Difficulté","difficultyNormal":"Normale","difficultyEasy":"Facile","answer":"Réponse","clue":"Définition","addWord":"Ajouter un mot","loadExample":"Charger un exemple","clearAll":"Effacer","generate":"Générer la grille","preview":"Aperçu","previewHint":"Générez une grille pour la voir ici.","rearrange":"Réorganiser","showSolution":"Afficher la solution","hideSolution":"Masquer la solution","emptyTitle":"Votre grille apparaîtra ici","emptyText":"Ajoutez au moins trois mots et générez la grille.","across":"Horizontalement","down":"Verticalement","playThis":"Résoudre cette grille","printPdf":"Imprimer / Enregistrer en PDF","share":"Partager","playCrossword":"Résoudre une grille","playIntro":"Choisissez une grille préparée ou ouvrez une grille partagée.","puzzleLanguage":"Langue de la grille","category":"Catégorie","loadPuzzle":"Charger une grille","hint":"Indice","check":"Vérifier","reveal":"Révéler la solution","choosePuzzle":"Choisissez une grille pour commencer","choosePuzzleText":"Sélectionnez une langue et une catégorie, puis chargez la grille.","backToPortal":"Retour à Apps & Games","instructionsEyebrow":"Aide","instructionsTitle":"Comment utiliser Apps & Games Crossword","infoTitle":"Informations","infoLead":"Apps & Games Crossword est une application gratuite pour créer, résoudre, imprimer et partager des mots croisés.","copy":"Copier","copied":"Copié !","catGeneral":"Culture générale","catAnimals":"Animaux","sampleTitleGeneral":"Culture générale","sampleTitleAnimals":"Monde animal","minWords":"Saisissez au moins 3 mots valides avec leurs définitions.","duplicateWords":"Les réponses en double ont été ignorées.","generated":"Grille générée.","generatedPartial":"{placed} mots sur {total} ont été reliés. Mots non placés : {missing}.","allConnected":"Les {total} mots ont été reliés.","noCrossword":"Impossible de créer une grille connectée avec ces mots. Essayez des mots ayant davantage de lettres communes.","wordPlaceholder":"MOT","cluePlaceholder":"Définition de ce mot","maxWords":"50 mots au maximum.","sharedCopied":"Lien de partage copié.","shareFallback":"Copiez ce lien pour partager votre grille :","loadedShared":"Grille partagée chargée.","invalidShare":"Ce lien de partage n’est pas valide.","progress":"{filled} lettres sur {total} saisies","checkedGood":"Toutes les lettres saisies sont correctes.","checkedWrong":"{count} lettre(s) à revoir.","completed":"Bravo ! Grille correctement terminée. 🎉","hintUsed":"Une lettre a été révélée.","revealed":"Solution révélée.","nothingToHint":"Il ne reste aucune case vide.","instructions":[["Choisir un mode","Créez votre propre grille ou résolvez une grille préparée."],["Ajouter les mots et définitions","Saisissez une réponse et sa définition par ligne, jusqu’à 50 entrées. La langue de la grille peut être différente de celle de l’interface."],["Générer la grille","L’application essaie plusieurs dispositions et garde celle qui relie le plus de mots. Elle signale les mots non placés."],["Essayer une autre disposition","Choisissez Réorganiser pour obtenir une nouvelle disposition des mêmes mots."],["Résoudre à l’écran","Cliquez sur une case ou une définition et saisissez la réponse. Votre progression est enregistrée dans ce navigateur."],["Utiliser les aides","Indice révèle une lettre. Vérifier signale les erreurs. Révéler la solution complète la grille."],["Imprimer ou enregistrer en PDF","La version imprimable utilise une grille noire et blanche à contraste élevé, même en mode sombre."],["Partager en ligne","Le lien contient les données de la grille. Toute personne qui l’ouvre peut la résoudre sans compte."]],"instructionsTip":"Conseil : privilégiez les mots ayant des lettres communes. Les lettres accentuées sont prises en charge."};
+  const infoTitles={en:'Information',hr:'Informacije',de:'Informationen',it:'Informazioni',es:'Información',fr:'Informations'};
+  for(const [lang,items] of Object.entries({"en":{"navDonate":"Donate","agDonateTitle":"Support Apps & Games","agDonateIntro":"Enjoy our free apps and games? Your voluntary support helps us improve existing applications and create new ones.","agDonateHumanTitle":"Together, we can make a difference","agDonateHumanText":"A portion of the donations we receive will be forwarded to various charitable organizations, with the largest share of these charitable contributions going to institutions caring for children without adequate parental care.","agDonateImpactLine":"Your support can make a difference beyond technology. ❤️","agDonateOptions":"View donation options","agDonateVoluntary":"All donations are voluntary. Our free apps and games remain free for everyone.","agDonateThanks":"Thank you for your support! ❤️"},"hr":{"navDonate":"Doniraj","agDonateTitle":"Podržite Apps & Games","agDonateIntro":"Uživate u našim besplatnim aplikacijama i igrama? Vaša dobrovoljna podrška pomaže nam poboljšavati postojeće aplikacije i stvarati nove.","agDonateHumanTitle":"Zajedno možemo učiniti razliku","agDonateHumanText":"Dio primljenih donacija proslijedit ćemo različitim humanitarnim organizacijama, pri čemu će najveći dio tih humanitarnih sredstava biti namijenjen ustanovama koje skrbe o djeci bez odgovarajuće roditeljske skrbi.","agDonateImpactLine":"Vaša podrška može učiniti razliku i izvan svijeta tehnologije. ❤️","agDonateOptions":"Pogledajte mogućnosti doniranja","agDonateVoluntary":"Sve su donacije dobrovoljne. Naše besplatne aplikacije i igre ostaju besplatne za sve.","agDonateThanks":"Hvala vam na podršci! ❤️"},"de":{"navDonate":"Spenden","agDonateTitle":"Apps & Games unterstützen","agDonateIntro":"Gefallen Ihnen unsere kostenlosen Apps und Spiele? Ihre freiwillige Unterstützung hilft uns, bestehende Anwendungen zu verbessern und neue zu entwickeln.","agDonateHumanTitle":"Gemeinsam können wir etwas bewirken","agDonateHumanText":"Einen Teil der erhaltenen Spenden leiten wir an verschiedene gemeinnützige Organisationen weiter. Der grösste Anteil dieser gemeinnützigen Zuwendungen geht an Einrichtungen, die Kinder ohne angemessene elterliche Betreuung betreuen.","agDonateImpactLine":"Ihre Unterstützung kann auch über die Technologie hinaus etwas bewirken. ❤️","agDonateOptions":"Spendenmöglichkeiten ansehen","agDonateVoluntary":"Alle Spenden sind freiwillig. Unsere kostenlosen Apps und Spiele bleiben für alle kostenlos.","agDonateThanks":"Vielen Dank für Ihre Unterstützung! ❤️"},"it":{"navDonate":"Dona","agDonateTitle":"Sostieni Apps & Games","agDonateIntro":"Ti piacciono le nostre app e i nostri giochi gratuiti? Il tuo sostegno volontario ci aiuta a migliorare le applicazioni esistenti e a crearne di nuove.","agDonateHumanTitle":"Insieme possiamo fare la differenza","agDonateHumanText":"Una parte delle donazioni ricevute sarà devoluta a diverse organizzazioni benefiche. La quota maggiore di questi contributi benefichi sarà destinata a istituti che si occupano di bambini privi di adeguate cure genitoriali.","agDonateImpactLine":"Il tuo sostegno può fare la differenza anche oltre la tecnologia. ❤️","agDonateOptions":"Scopri come donare","agDonateVoluntary":"Tutte le donazioni sono volontarie. Le nostre app e i nostri giochi gratuiti rimangono gratuiti per tutti.","agDonateThanks":"Grazie per il tuo sostegno! ❤️"},"es":{"navDonate":"Donar","agDonateTitle":"Apoya a Apps & Games","agDonateIntro":"¿Disfrutas de nuestras aplicaciones y juegos gratuitos? Tu apoyo voluntario nos ayuda a mejorar las aplicaciones existentes y a crear otras nuevas.","agDonateHumanTitle":"Juntos podemos marcar la diferencia","agDonateHumanText":"Una parte de las donaciones recibidas se destinará a diversas organizaciones benéficas. La mayor parte de estas aportaciones benéficas irá a instituciones que atienden a niños sin cuidados parentales adecuados.","agDonateImpactLine":"Tu apoyo puede marcar la diferencia más allá de la tecnología. ❤️","agDonateOptions":"Ver opciones de donación","agDonateVoluntary":"Todas las donaciones son voluntarias. Nuestras aplicaciones y juegos gratuitos siguen siendo gratuitos para todos.","agDonateThanks":"¡Gracias por tu apoyo! ❤️"},"fr":{"navDonate":"Faire un don","agDonateTitle":"Soutenir Apps & Games","agDonateIntro":"Vous appréciez nos applications et jeux gratuits ? Votre soutien volontaire nous aide à améliorer les applications existantes et à en créer de nouvelles.","agDonateHumanTitle":"Ensemble, nous pouvons faire la différence","agDonateHumanText":"Une partie des dons reçus sera reversée à diverses organisations caritatives. La plus grande part de ces contributions caritatives sera destinée aux établissements qui accueillent des enfants privés de soins parentaux adéquats.","agDonateImpactLine":"Votre soutien peut faire la différence au-delà de la technologie. ❤️","agDonateOptions":"Voir les options de don","agDonateVoluntary":"Tous les dons sont volontaires. Nos applications et jeux gratuits restent gratuits pour tous.","agDonateThanks":"Merci pour votre soutien ! ❤️"}})){Object.assign(translations[lang],items,{infoTitle:infoTitles[lang]});for(const key of ['supportProject','charityText','paypalSmall','secure','online','donatePaypal','cardPayment','donateCard','paymentNote','cryptoTitle','cryptoText'])delete translations[lang][key];}
   const puzzlePacks = {
     hr: {
       general: {
@@ -260,16 +400,7 @@
     }
   };
 
-  const CRYPTO_ADDRESSES = {
-    BTC: 'bc1qwlrxrh64peukga0fp59m9yg7gpf0yj8q7fxnsc',
-    ETH: '0xA99A52085c6725854daa46bb302041569c8bA4E3',
-    XRP: 'rP43SsrkhPkxTsFohMAm32sAQg7vqwmDpr',
-    SOL: '8xkdVTEaDGuWu4aE3HpEx8r9Aux98JZbdsMiDQvJWBWR',
-    DOGE: 'DGAT32ku8WmFaTDxCgVuRuVpUFmfdmD5Jb',
-    XLM: 'GCYH4OD4I2GNRKFFOYROE3N3S2HCT5RXIML3TZV5DP3TLTLXPXQXIJZ3',
-    LTC: 'LWtaFniqdYpv2xJtqo9WqDwCsQ2cW6PYWi',
-    RVN: 'RAtXzKZyB3awfq2u2cK8YppC9kJamU5tPQ'
-  };
+  puzzlePacks.fr={"general":{"titleKey":"sampleTitleGeneral","entries":[["PARIS","Capitale de la France"],["LIVRE","Ouvrage écrit ou imprimé"],["ÉCOLE","Lieu où les élèves apprennent"],["SOLEIL","Étoile de notre système planétaire"],["LUNE","Satellite naturel de la Terre"],["HORLOGE","Instrument indiquant l’heure"],["JARDIN","Terrain consacré aux plantes"],["MUSÉE","Lieu où sont exposées des collections"],["TRAIN","Véhicule circulant sur des rails"],["PIANO","Instrument de musique à clavier"],["CAFÉ","Boisson obtenue à partir de grains torréfiés"],["PAPIER","Matière utilisée pour écrire"]]},"animals":{"titleKey":"sampleTitleAnimals","entries":[["CHAT","Animal domestique qui ronronne"],["CHIEN","Animal domestique qui aboie"],["LION","Grand félin à crinière"],["TIGRE","Grand félin rayé"],["ZÈBRE","Équidé noir et blanc"],["CHEVAL","Animal utilisé pour l’équitation"],["DAUPHIN","Mammifère marin très sociable"],["LOUP","Canidé sauvage vivant souvent en meute"],["OURS","Grand mammifère pouvant hiberner"],["RENARD","Canidé à queue touffue"],["GIRAFE","Mammifère au très long cou"],["ÉLÉPHANT","Animal terrestre muni d’une trompe"]]}};
 
   const $ = (id) => document.getElementById(id);
   const uiLanguage = $('uiLanguage');
@@ -290,7 +421,7 @@
   let activeDirection = 'across';
 
   function getInitialLanguage() {
-    const saved = localStorage.getItem(STORAGE.ui);
+    const saved = readGameStorage(STORAGE.ui);
     if (SUPPORTED_LANGS.includes(saved)) return saved;
     const browser = (navigator.language || 'en').toLowerCase().slice(0, 2);
     return SUPPORTED_LANGS.includes(browser) ? browser : 'en';
@@ -305,8 +436,9 @@
   function setLanguage(lang) {
     if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
     uiLang = lang;
-    localStorage.setItem(STORAGE.ui, lang);
+    writeGameStorage(STORAGE.ui, lang);
     document.documentElement.lang = lang;
+    refreshVersionInfo();
     uiLanguage.value = lang;
 
     document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -327,7 +459,9 @@
 
     refreshWordRowPlaceholders();
     renderInstructions();
-    renderWallets();
+    $('donateButton').title=t('navDonate');
+    $('donateButton').setAttribute('aria-label',t('navDonate'));
+    $('donateClose').setAttribute('aria-label',({en:'Close',hr:'Zatvori',de:'Schließen',it:'Chiudi',es:'Cerrar',fr:'Fermer'})[uiLang]);
     populateCategories();
     if (currentPuzzle) renderPreview(currentPuzzle);
     if (playerPuzzle) {
@@ -340,7 +474,7 @@
     const valid = ['auto', 'light', 'dark'];
     const value = valid.includes(theme) ? theme : 'auto';
     document.documentElement.dataset.theme = value;
-    localStorage.setItem(STORAGE.theme, value);
+    writeGameStorage(STORAGE.theme, value);
     themeMode.value = value;
   }
 
@@ -1008,13 +1142,13 @@
 
   function saveProgress() {
     if (!playerPuzzle) return;
-    try { localStorage.setItem(puzzleProgressKey(), JSON.stringify(getPlayerValues())); } catch (_) {}
+    try { writeGameStorage(puzzleProgressKey(), JSON.stringify(getPlayerValues())); } catch (_) {}
   }
 
   function restoreProgress() {
     if (!playerPuzzle) return;
     try {
-      const saved = JSON.parse(localStorage.getItem(puzzleProgressKey()) || '{}');
+      const saved = JSON.parse(readGameStorage(puzzleProgressKey()) || '{}');
       $('playerGrid').querySelectorAll('.cw-cell.open').forEach(cell => {
         const input = cell.querySelector('input');
         const value = saved[key(cell.dataset.x, cell.dataset.y)];
@@ -1082,7 +1216,7 @@
   }
 
   function languageName(lang) {
-    const names = { hr: 'Hrvatski', en: 'English', de: 'Deutsch', it: 'Italiano', es: 'Español' };
+    const names = { hr: 'Hrvatski', en: 'English', de: 'Deutsch', it: 'Italiano', es: 'Español', fr: 'Français' };
     return names[lang] || lang;
   }
 
@@ -1093,34 +1227,6 @@
         <span class="step-number">${index + 1}</span>
         <div><strong>${escapeHtml(step[0])}</strong><p>${escapeHtml(step[1])}</p></div>
       </div>`).join('') + `<div class="instructions-tip">💡 ${escapeHtml(t('instructionsTip'))}</div>`;
-  }
-
-  function renderWallets() {
-    const container = $('cryptoWallets');
-    container.textContent = '';
-    Object.entries(CRYPTO_ADDRESSES).forEach(([name, address]) => {
-      const row = document.createElement('div');
-      row.className = 'wallet-row';
-      const label = document.createElement('strong');
-      label.textContent = name;
-      const code = document.createElement('code');
-      code.textContent = address;
-      const button = document.createElement('button');
-      button.className = 'copy-wallet';
-      button.type = 'button';
-      button.textContent = t('copy');
-      button.addEventListener('click', async () => {
-        try {
-          await navigator.clipboard.writeText(address);
-          button.textContent = t('copied');
-          setTimeout(() => button.textContent = t('copy'), 1400);
-        } catch (_) {
-          window.prompt(`${name}:`, address);
-        }
-      });
-      row.append(label, code, button);
-      container.appendChild(row);
-    });
   }
 
   function openPanel(id) {
@@ -1149,7 +1255,7 @@
 
   function saveDraft() {
     try {
-      localStorage.setItem(STORAGE.draft, JSON.stringify({
+      writeGameStorage(STORAGE.draft, JSON.stringify({
         title: $('crosswordTitle').value,
         lang: crosswordLanguage.value,
         difficulty: $('difficulty').value,
@@ -1161,7 +1267,7 @@
 
   function restoreDraft() {
     try {
-      const draft = JSON.parse(localStorage.getItem(STORAGE.draft) || 'null');
+      const draft = JSON.parse(readGameStorage(STORAGE.draft) || 'null');
       if (!draft || !Array.isArray(draft.entries)) return false;
       $('crosswordTitle').value = draft.title || '';
       crosswordLanguage.value = SUPPORTED_LANGS.includes(draft.lang) ? draft.lang : uiLang;
@@ -1212,6 +1318,7 @@
 
     $('instructionsButton').addEventListener('click', () => openPanel('instructionsPanel'));
     $('infoButton').addEventListener('click', () => openPanel('infoPanel'));
+    const donate=$('donateDialog');$('donateButton').addEventListener('click',()=>donate.showModal());$('donateClose').addEventListener('click',()=>donate.close());donate.addEventListener('close',()=>$('donateButton').focus());
     $('modalBackdrop').addEventListener('click', closePanels);
     document.querySelectorAll('[data-close-panel]').forEach(btn => btn.addEventListener('click', closePanels));
     document.addEventListener('keydown', event => { if (event.key === 'Escape') closePanels(); });
@@ -1219,7 +1326,7 @@
 
   function init() {
     $('currentYear').textContent = new Date().getFullYear();
-    const savedTheme = localStorage.getItem(STORAGE.theme) || 'auto';
+    const savedTheme = readGameStorage(STORAGE.theme) || 'auto';
     setTheme(savedTheme);
     uiLanguage.value = uiLang;
     crosswordLanguage.value = uiLang;

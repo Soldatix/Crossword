@@ -61,6 +61,7 @@ const translations = {
   }
 };
 
+translations.fr={"title":"Installer Crossword","description":"Installez l’application Web pour y accéder rapidement depuis votre appareil. Aucun installateur traditionnel ni compte Apps & Games n’est requis.","waiting":"Vérification de la disponibilité de l’installation…","ready":"L’application est prête à être installée.","installing":"Installation demandée. Suivez les instructions du navigateur.","installed":"Crossword est installé sur cet appareil.","dismissed":"Installation annulée. Rouvrez cette page pour réessayer.","unavailable":"L’installation automatique n’est pas disponible. Continuez dans le navigateur ou utilisez Installer l’application ou Ajouter à l’écran d’accueil si disponible.","install":"Installer l’application Web","continue":"Continuer dans le navigateur"};
 const panel = document.getElementById('installPanel');
 const title = document.getElementById('installTitle');
 const description = document.getElementById('installDescription');
@@ -83,7 +84,8 @@ function currentLanguage() {
   const documentLanguage = (document.documentElement.lang || '').slice(0, 2).toLowerCase();
   if (translations[documentLanguage]) return documentLanguage;
 
-  const saved = localStorage.getItem('ag-crossword-ui-language');
+  let saved = null;
+  try { saved = localStorage.getItem('ag-crossword-ui-language'); } catch (_) {}
   if (saved && translations[saved]) return saved;
 
   const browser = (navigator.language || 'en').slice(0, 2).toLowerCase();
@@ -138,7 +140,7 @@ window.addEventListener('beforeinstallprompt', (event) => {
 window.addEventListener('appinstalled', () => {
   deferredInstallPrompt = null;
   clearTimeout(installTimer);
-  localStorage.setItem('crosswordPwaInstalled', '1');
+  try { localStorage.setItem('crosswordPwaInstalled', '1'); } catch (_) {}
   setInstallState('installed');
 });
 

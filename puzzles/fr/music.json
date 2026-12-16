@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "music",
+  "puzzles": [
+    {
+      "id": "fr-music-001",
+      "title": "Musique 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "PIANO",
+          "Instrument à touches et cordes frappées"
+        ],
+        [
+          "GUITARE",
+          "Instrument à cordes pincées"
+        ],
+        [
+          "CLARINETTE",
+          "Instrument à vent à anche simple"
+        ],
+        [
+          "ORGUE",
+          "Instrument à clavier souvent muni de tuyaux"
+        ],
+        [
+          "SYMPHONIE",
+          "Œuvre destinée généralement à un orchestre"
+        ],
+        [
+          "TEMPO",
+          "Vitesse d’exécution d’un morceau"
+        ],
+        [
+          "ACCORD",
+          "Plusieurs notes entendues ensemble"
+        ],
+        [
+          "VIOLON",
+          "Instrument à cordes joué avec un archet"
+        ],
+        [
+          "TROMPETTE",
+          "Instrument à vent de la famille des cuivres"
+        ],
+        [
+          "BASSON",
+          "Instrument grave à anche double"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-002",
+      "title": "Musique 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "FLÛTE",
+          "Instrument à vent sans anche"
+        ],
+        [
+          "HARPE",
+          "Instrument à nombreuses cordes tendues"
+        ],
+        [
+          "VIOLONCELLE",
+          "Instrument à cordes frottées plus grand que l’alto"
+        ],
+        [
+          "SONATE",
+          "Composition instrumentale en plusieurs mouvements"
+        ],
+        [
+          "CHŒUR",
+          "Ensemble de chanteurs"
+        ],
+        [
+          "MÉLODIE",
+          "Succession organisée de notes"
+        ],
+        [
+          "PIANO",
+          "Instrument à touches et cordes frappées"
+        ],
+        [
+          "GUITARE",
+          "Instrument à cordes pincées"
+        ],
+        [
+          "CLARINETTE",
+          "Instrument à vent à anche simple"
+        ],
+        [
+          "ORGUE",
+          "Instrument à clavier souvent muni de tuyaux"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-003",
+      "title": "Musique 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "TROMPETTE",
+          "Instrument à vent de la famille des cuivres"
+        ],
+        [
+          "BASSON",
+          "Instrument grave à anche double"
+        ],
+        [
+          "OPÉRA",
+          "Œuvre théâtrale principalement chantée"
+        ],
+        [
+          "ORCHESTRE",
+          "Ensemble de musiciens instrumentistes"
+        ],
+        [
+          "RYTHME",
+          "Organisation temporelle des sons"
+        ],
+        [
+          "PARTITION",
+          "Notation écrite d’une œuvre musicale"
+        ],
+        [
+          "FLÛTE",
+          "Instrument à vent sans anche"
+        ],
+        [
+          "HARPE",
+          "Instrument à nombreuses cordes tendues"
+        ],
+        [
+          "VIOLONCELLE",
+          "Instrument à cordes frottées plus grand que l’alto"
+        ],
+        [
+          "SONATE",
+          "Composition instrumentale en plusieurs mouvements"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-004",
+      "title": "Musique 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CLARINETTE",
+          "Instrument à vent à anche simple"
+        ],
+        [
+          "ORGUE",
+          "Instrument à clavier souvent muni de tuyaux"
+        ],
+        [
+          "SYMPHONIE",
+          "Œuvre destinée généralement à un orchestre"
+        ],
+        [
+          "TEMPO",
+          "Vitesse d’exécution d’un morceau"
+        ],
+        [
+          "ACCORD",
+          "Plusieurs notes entendues ensemble"
+        ],
+        [
+          "VIOLON",
+          "Instrument à cordes joué avec un archet"
+        ],
+        [
+          "TROMPETTE",
+          "Instrument à vent de la famille des cuivres"
+        ],
+        [
+          "BASSON",
+          "Instrument grave à anche double"
+        ],
+        [
+          "OPÉRA",
+          "Œuvre théâtrale principalement chantée"
+        ],
+        [
+          "ORCHESTRE",
+          "Ensemble de musiciens instrumentistes"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-005",
+      "title": "Musique 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "VIOLONCELLE",
+          "Instrument à cordes frottées plus grand que l’alto"
+        ],
+        [
+          "SONATE",
+          "Composition instrumentale en plusieurs mouvements"
+        ],
+        [
+          "CHŒUR",
+          "Ensemble de chanteurs"
+        ],
+        [
+          "MÉLODIE",
+          "Succession organisée de notes"
+        ],
+        [
+          "PIANO",
+          "Instrument à touches et cordes frappées"
+        ],
+        [
+          "GUITARE",
+          "Instrument à cordes pincées"
+        ],
+        [
+          "CLARINETTE",
+          "Instrument à vent à anche simple"
+        ],
+        [
+          "ORGUE",
+          "Instrument à clavier souvent muni de tuyaux"
+        ],
+        [
+          "SYMPHONIE",
+          "Œuvre destinée généralement à un orchestre"
+        ],
+        [
+          "TEMPO",
+          "Vitesse d’exécution d’un morceau"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-006",
+      "title": "Musique 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "OPÉRA",
+          "Œuvre théâtrale principalement chantée"
+        ],
+        [
+          "ORCHESTRE",
+          "Ensemble de musiciens instrumentistes"
+        ],
+        [
+          "RYTHME",
+          "Organisation temporelle des sons"
+        ],
+        [
+          "PARTITION",
+          "Notation écrite d’une œuvre musicale"
+        ],
+        [
+          "FLÛTE",
+          "Instrument à vent sans anche"
+        ],
+        [
+          "HARPE",
+          "Instrument à nombreuses cordes tendues"
+        ],
+        [
+          "VIOLONCELLE",
+          "Instrument à cordes frottées plus grand que l’alto"
+        ],
+        [
+          "SONATE",
+          "Composition instrumentale en plusieurs mouvements"
+        ],
+        [
+          "CHŒUR",
+          "Ensemble de chanteurs"
+        ],
+        [
+          "MÉLODIE",
+          "Succession organisée de notes"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-007",
+      "title": "Musique 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "SYMPHONIE",
+          "Œuvre destinée généralement à un orchestre"
+        ],
+        [
+          "TEMPO",
+          "Vitesse d’exécution d’un morceau"
+        ],
+        [
+          "ACCORD",
+          "Plusieurs notes entendues ensemble"
+        ],
+        [
+          "VIOLON",
+          "Instrument à cordes joué avec un archet"
+        ],
+        [
+          "TROMPETTE",
+          "Instrument à vent de la famille des cuivres"
+        ],
+        [
+          "BASSON",
+          "Instrument grave à anche double"
+        ],
+        [
+          "OPÉRA",
+          "Œuvre théâtrale principalement chantée"
+        ],
+        [
+          "ORCHESTRE",
+          "Ensemble de musiciens instrumentistes"
+        ],
+        [
+          "RYTHME",
+          "Organisation temporelle des sons"
+        ],
+        [
+          "PARTITION",
+          "Notation écrite d’une œuvre musicale"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-008",
+      "title": "Musique 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CHŒUR",
+          "Ensemble de chanteurs"
+        ],
+        [
+          "MÉLODIE",
+          "Succession organisée de notes"
+        ],
+        [
+          "PIANO",
+          "Instrument à touches et cordes frappées"
+        ],
+        [
+          "GUITARE",
+          "Instrument à cordes pincées"
+        ],
+        [
+          "CLARINETTE",
+          "Instrument à vent à anche simple"
+        ],
+        [
+          "ORGUE",
+          "Instrument à clavier souvent muni de tuyaux"
+        ],
+        [
+          "SYMPHONIE",
+          "Œuvre destinée généralement à un orchestre"
+        ],
+        [
+          "TEMPO",
+          "Vitesse d’exécution d’un morceau"
+        ],
+        [
+          "ACCORD",
+          "Plusieurs notes entendues ensemble"
+        ],
+        [
+          "VIOLON",
+          "Instrument à cordes joué avec un archet"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-009",
+      "title": "Musique 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "RYTHME",
+          "Organisation temporelle des sons"
+        ],
+        [
+          "PARTITION",
+          "Notation écrite d’une œuvre musicale"
+        ],
+        [
+          "FLÛTE",
+          "Instrument à vent sans anche"
+        ],
+        [
+          "HARPE",
+          "Instrument à nombreuses cordes tendues"
+        ],
+        [
+          "VIOLONCELLE",
+          "Instrument à cordes frottées plus grand que l’alto"
+        ],
+        [
+          "SONATE",
+          "Composition instrumentale en plusieurs mouvements"
+        ],
+        [
+          "CHŒUR",
+          "Ensemble de chanteurs"
+        ],
+        [
+          "MÉLODIE",
+          "Succession organisée de notes"
+        ],
+        [
+          "PIANO",
+          "Instrument à touches et cordes frappées"
+        ],
+        [
+          "GUITARE",
+          "Instrument à cordes pincées"
+        ]
+      ]
+    },
+    {
+      "id": "fr-music-010",
+      "title": "Musique 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ACCORD",
+          "Plusieurs notes entendues ensemble"
+        ],
+        [
+          "VIOLON",
+          "Instrument à cordes joué avec un archet"
+        ],
+        [
+          "TROMPETTE",
+          "Instrument à vent de la famille des cuivres"
+        ],
+        [
+          "BASSON",
+          "Instrument grave à anche double"
+        ],
+        [
+          "OPÉRA",
+          "Œuvre théâtrale principalement chantée"
+        ],
+        [
+          "ORCHESTRE",
+          "Ensemble de musiciens instrumentistes"
+        ],
+        [
+          "RYTHME",
+          "Organisation temporelle des sons"
+        ],
+        [
+          "PARTITION",
+          "Notation écrite d’une œuvre musicale"
+        ],
+        [
+          "FLÛTE",
+          "Instrument à vent sans anche"
+        ],
+        [
+          "HARPE",
+          "Instrument à nombreuses cordes tendues"
+        ]
+      ]
+    }
+  ]
+}

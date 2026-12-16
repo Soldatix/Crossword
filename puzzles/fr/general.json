@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "general",
+  "puzzles": [
+    {
+      "id": "fr-general-001",
+      "title": "Culture générale 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "PARIS",
+          "Capitale de la France"
+        ],
+        [
+          "SOLEIL",
+          "Étoile de notre système planétaire"
+        ],
+        [
+          "JARDIN",
+          "Terrain consacré aux plantes"
+        ],
+        [
+          "PIANO",
+          "Instrument de musique à clavier"
+        ],
+        [
+          "MIROIR",
+          "Surface qui renvoie une image"
+        ],
+        [
+          "LAMPE",
+          "Objet qui produit de la lumière"
+        ],
+        [
+          "POMME",
+          "Fruit du pommier"
+        ],
+        [
+          "LIVRE",
+          "Ouvrage écrit ou imprimé"
+        ],
+        [
+          "LUNE",
+          "Satellite naturel de la Terre"
+        ],
+        [
+          "MUSÉE",
+          "Lieu où sont exposées des collections"
+        ]
+      ]
+    },
+    {
+      "id": "fr-general-002",
+      "title": "Culture générale 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ÉCOLE",
+          "Lieu où les élèves apprennent"
+        ],
+        [
+          "HORLOGE",
+          "Instrument indiquant l’heure"
+        ],
+        [
+          "TRAIN",
+          "Véhicule circulant sur des rails"
+        ],
+        [
+          "PAPIER",
+          "Matière utilisée pour écrire"
+        ],
+        [
+          "FENÊTRE",
+          "Ouverture vitrée dans un mur"
+        ],
+        [
+          "TABLE",
+          "Meuble muni d’un plateau"
+        ],
+        [
+          "PARIS",
+          "Capitale de la France"
+        ],
+        [
+          "SOLEIL",
+          "Étoile de notre système planétaire"
+        ],
+        [
+          "JARDIN",
+          "Terrain consacré aux plantes"
+        ],
+        [
+          "PIANO",
+          "Instrument de musique à clavier"
+        ]
+      ]
+    },
+    {
+      "id": "fr-general-003",
+      "title": "Culture générale 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "LUNE",
+          "Satellite naturel de la Terre"
+        ],
+        [
+          "MUSÉE",
+          "Lieu où sont exposées des collections"
+        ],
+        [
+          "CAFÉ",
+          "Boisson obtenue à partir de grains torréfiés"
+        ],
+        [
+          "CRAYON",
+          "Instrument pour écrire ou dessiner"
+        ],
+        [
+          "CHAUSSURE",
+          "Objet porté au pied"
+        ],
+        [
+          "ROSE",
+          "Fleur du rosier"
+        ],
+        [
+          "ÉCOLE",
+          "Lieu où les élèves apprennent"
+        ],
+        [
+          "HORLOGE",
+          "Instrument indiquant l’heure"
+        ],
+        [
+          "TRAIN",
+          "Véhicule circulant sur des rails"
+        ],
+        [
+          "PAPIER",
+          "Matière utilisée pour écrire"
+        ]
+      ]
+    },
+    {
+      "id": "fr-general-004",
+      "title": "Culture générale 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "JARDIN",
+          "Terrain consacré aux plantes"
+        ],
+        [
+          "PIANO",
+          "Instrument de musique à clavier"
+        ],
+        [
+          "MIROIR",
+          "Surface qui renvoie une image"
+        ],
+        [
+          "LAMPE",
+          "Objet qui produit de la lumière"
+        ],
+        [
+          "POMME",
+          "Fruit du pommier"
+        ],
+        [
+          "LIVRE",
+          "Ouvrage écrit ou imprimé"
+        ],
+        [
+          "LUNE",
+          "Satellite naturel de la Terre"
+        ],
+        [
+          "MUSÉE",
+          "Lieu où sont exposées des collections"
+        ],
+        [
+          "CAFÉ",
+          "Boisson obtenue à partir de grains torréfiés"
+        ],
+        [
+          "CRAYON",
+          "Instrument pour écrire ou dessiner"
+        ]
+      ],
+      "seed": 2807101399
+    },
+    {
+      "id": "fr-general-005",
+      "title": "Culture générale 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "TRAIN",
+          "Véhicule circulant sur des rails"
+        ],
+        [
+          "PAPIER",
+          "Matière utilisée pour écrire"
+        ],
+        [
+          "FENÊTRE",
+          "Ouverture vitrée dans un mur"
+        ],
+        [
+          "TABLE",
+          "Meuble muni d’un plateau"
+        ],
+        [
+          "PARIS",
+          "Capitale de la France"
+        ],
+        [
+          "SOLEIL",
+          "Étoile de notre système planétaire"
+        ],
+        [
+          "JARDIN",
+          "Terrain consacré aux plantes"
+        ],
+        [
+          "PIANO",
+          "Instrument de musique à clavier"
+        ],
+        [
+          "MIROIR",
+          "Surface qui renvoie une image"
+        ],
+        [
+          "LAMPE",
+          "Objet qui produit de la lumière"
+        ]
+      ]
+    },
+    {
+      "id": "fr-general-006",
+      "title": "Culture générale 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CAFÉ",
+          "Boisson obtenue à partir de grains torréfiés"
+        ],
+        [
+          "CRAYON",
+          "Instrument pour écrire ou dessiner"
+        ],
+        [
+          "CHAUSSURE",
+          "Objet porté au pied"
+        ],
+        [
+          "ROSE",
+          "Fleur du rosier"
+        ],
+        [
+          "ÉCOLE",
+          "Lieu où les élèves apprennent"
+        ],
+        [
+          "HORLOGE",
+          "Instrument indiquant l’heure"
+        ],
+        [
+          "TRAIN",
+          "Véhicule circulant sur des rails"
+        ],
+        [
+          "PAPIER",
+          "Matière utilisée pour écrire"
+        ],
+        [
+          "FENÊTRE",
+          "Ouverture vitrée dans un mur"
+        ],
+        [
+          "TABLE",
+          "Meuble muni d’un plateau"
+        ]
+      ]
+    },
+    {
+      "id": "fr-general-007",
+      "title": "Culture générale 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "MIROIR",
+          "Surface qui renvoie une image"
+        ],
+        [
+          "LAMPE",
+          "Objet qui produit de la lumière"
+        ],
+        [
+          "POMME",
+          "Fruit du pommier"
+        ],
+        [
+          "LIVRE",
+          "Ouvrage écrit ou imprimé"
+        ],
+        [
+          "LUNE",
+          "Satellite naturel de la Terre"
+        ],
+        [
+          "MUSÉE",
+          "Lieu où sont exposées des collections"
+        ],
+        [
+          "CAFÉ",
+          "Boisson obtenue à partir de grains torréfiés"
+        ],
+        [
+          "CRAYON",
+          "Instrument pour écrire ou dessiner"
+        ],
+        [
+          "CHAUSSURE",
+          "Objet porté au pied"
+        ],
+        [
+          "ROSE",
+          "Fleur du rosier"
+        ]
+      ]
+    },
+    {
+      "id": "fr-general-008",
+      "title": "Culture générale 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "FENÊTRE",
+          "Ouverture vitrée dans un mur"
+        ],
+        [
+          "TABLE",
+          "Meuble muni d’un plateau"
+        ],
+        [
+          "PARIS",
+          "Capitale de la France"
+        ],
+        [
+          "SOLEIL",
+          "Étoile de notre système planétaire"
+        ],
+        [
+          "JARDIN",
+          "Terrain consacré aux plantes"
+        ],
+        [
+          "PIANO",
+          "Instrument de musique à clavier"
+        ],
+        [
+          "MIROIR",
+          "Surface qui renvoie une image"
+        ],
+        [
+          "LAMPE",
+          "Objet qui produit de la lumière"
+        ],
+        [
+          "POMME",
+          "Fruit du pommier"
+        ],
+        [
+          "LIVRE",
+          "Ouvrage écrit ou imprimé"
+        ]
+      ]
+    },
+    {
+      "id": "fr-general-009",
+      "title": "Culture générale 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CHAUSSURE",
+          "Objet porté au pied"
+        ],
+        [
+          "ROSE",
+          "Fleur du rosier"
+        ],
+        [
+          "ÉCOLE",
+          "Lieu où les élèves apprennent"
+        ],
+        [
+          "HORLOGE",
+          "Instrument indiquant l’heure"
+        ],
+        [
+          "TRAIN",
+          "Véhicule circulant sur des rails"
+        ],
+        [
+          "PAPIER",
+          "Matière utilisée pour écrire"
+        ],
+        [
+          "FENÊTRE",
+          "Ouverture vitrée dans un mur"
+        ],
+        [
+          "TABLE",
+          "Meuble muni d’un plateau"
+        ],
+        [
+          "PARIS",
+          "Capitale de la France"
+        ],
+        [
+          "SOLEIL",
+          "Étoile de notre système planétaire"
+        ]
+      ]
+    },
+    {
+      "id": "fr-general-010",
+      "title": "Culture générale 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "POMME",
+          "Fruit du pommier"
+        ],
+        [
+          "LIVRE",
+          "Ouvrage écrit ou imprimé"
+        ],
+        [
+          "LUNE",
+          "Satellite naturel de la Terre"
+        ],
+        [
+          "MUSÉE",
+          "Lieu où sont exposées des collections"
+        ],
+        [
+          "CAFÉ",
+          "Boisson obtenue à partir de grains torréfiés"
+        ],
+        [
+          "CRAYON",
+          "Instrument pour écrire ou dessiner"
+        ],
+        [
+          "CHAUSSURE",
+          "Objet porté au pied"
+        ],
+        [
+          "ROSE",
+          "Fleur du rosier"
+        ],
+        [
+          "ÉCOLE",
+          "Lieu où les élèves apprennent"
+        ],
+        [
+          "HORLOGE",
+          "Instrument indiquant l’heure"
+        ]
+      ]
+    }
+  ]
+}

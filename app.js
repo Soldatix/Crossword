@@ -11,9 +11,12 @@
     });
   }
 
+  // A pathname revision prevents the previous service worker serving stale code.
+  const runtimePath = name => import.meta.env.DEV ? '/'+name : '/runtime-v1.1.0-r1/'+name;
+
   async function boot() {
     try {
-      const response = await fetch('app-core.js', { cache: 'no-cache' });
+      const response = await fetch(runtimePath('app-core.js'), { cache: 'no-cache' });
       if (!response.ok) throw new Error(`Could not fetch app-core.js (${response.status})`);
 
       let source = await response.text();
@@ -31,16 +34,16 @@
         URL.revokeObjectURL(blobUrl);
       }
 
-      await loadScript('library.js');
-      await loadScript('replay.js');
+      await loadScript(runtimePath('library.js'));
+      await loadScript(runtimePath('replay.js'));
     } catch (error) {
       console.error('Crossword enhanced loader failed, using core fallback.', error);
-      await loadScript('app-core.js');
-      await loadScript('replay.js');
+      await loadScript(runtimePath('app-core.js'));
+      await loadScript(runtimePath('replay.js'));
     }
 
     try {
-      await loadScript('flags.js?v=2');
+      await loadScript(runtimePath('flags.js'));
     } catch (error) {
       console.warn('Crossword SVG language menu could not be loaded.', error);
     }

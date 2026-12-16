@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Free Crossword Maker — Create, Solve, Print & Share | Apps & Games</title>
-  <meta name="description" content="Create custom crosswords, solve 500 ready-made puzzles in five languages, print or save to PDF and share crosswords online for free.">
+  <meta name="description" content="Create custom crosswords, solve 600 ready-made puzzles in six languages, print or save to PDF and share crosswords online for free.">
   <meta name="keywords" content="crossword, crossword maker, crossword generator, free crossword creator, online crossword, križaljka, križaljke, Kreuzworträtsel, cruciverba, crucigrama">
   <meta name="author" content="Apps&Games">
   <meta name="robots" content="index, follow">
@@ -16,7 +16,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Free Crossword Maker — Create, Solve, Print & Share">
-  <meta property="og:description" content="Create your own crosswords or solve 500 ready-made puzzles in Croatian, English, German, Italian and Spanish.">
+  <meta property="og:description" content="Create your own crosswords or solve 600 ready-made puzzles in Croatian, English, German, Italian, Spanish and French.">
   <meta property="og:url" content="https://crossword.appsandgames.org/">
   <meta property="og:site_name" content="Apps & Games">
   <meta property="og:image" content="https://appsandgames.org/assets/social/crossword.jpg">
@@ -35,24 +35,22 @@
     "name": "Apps & Games Crossword",
     "alternateName": "Crossword Maker",
     "url": "https://crossword.appsandgames.org/",
-    "description": "A free multilingual browser app for creating, solving, printing and sharing crosswords, with 500 ready-made puzzles.",
+    "description": "A free multilingual browser app for creating, solving, printing and sharing crosswords, with 600 ready-made puzzles.",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Any",
     "browserRequirements": "Requires a modern web browser with JavaScript enabled.",
     "isAccessibleForFree": true,
-    "inLanguage": ["en", "hr", "de", "it", "es"],
+    "inLanguage": ["en", "hr", "de", "it", "es", "fr"],
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
     "publisher": {"@type": "Organization", "name": "Apps & Games", "url": "https://appsandgames.org/"}
   }
   </script>
 
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23101936%22/><path d=%22M10 10h14v14H10zm15 15h14v14H25zm15 15h14v14H40zM40 10h14v14H40zM10 40h14v14H10z%22 fill=%22%2354e8ff%22/><path d=%22M25 10h14v14H25zM10 25h14v14H10zM40 25h14v14H40zM25 40h14v14H25z%22 fill=%22white%22/></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/inter.css">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://appsandgames.org/privacy-choice.css">
-  <script defer src="https://appsandgames.org/privacy-choice.js"></script>
+  <link rel="stylesheet" href="/privacy-choice.css">
+  <script defer src="/privacy-choice.js"></script>
 
 <meta property="og:image:width" content="1200">
 
@@ -63,10 +61,8 @@
        Outside the interactive crossword area, above the app header. -->
   <section id="crossword-ad-area" aria-label="Advertisement" hidden>
     <div class="crossword-ad-unit" data-size="728x90" hidden>
-      <script src="/crossword-adsterra-loader.js" data-unit="desktop"></script>
     </div>
     <div class="crossword-ad-unit" data-size="320x50" hidden>
-      <script src="/crossword-adsterra-loader.js" data-unit="mobile"></script>
     </div>
   </section>
   <div class="app-shell">
@@ -87,7 +83,7 @@
             <option value="hr">🇭🇷 HR Hrvatski</option>
             <option value="de">🇩🇪 DE Deutsch</option>
             <option value="it">🇮🇹 IT Italiano</option>
-            <option value="es">🇪🇸 ES Español</option>
+            <option value="es">🇪🇸 ES Español</option><option value="fr">🇫🇷 FR Français</option>
           </select>
         </label>
 
@@ -101,7 +97,7 @@
         </label>
 
         <button class="icon-button" id="instructionsButton" type="button" title="Instructions" aria-label="Instructions">?</button>
-        <button class="icon-button" id="infoButton" type="button" title="Info" aria-label="Info">i</button>
+        <button class="icon-button" id="infoButton" type="button" title="Info" aria-label="Info">i</button><button class="icon-button" id="donateButton" type="button" aria-label="Donate">♡</button>
       </div>
     </header>
 
@@ -168,7 +164,7 @@
                   <option value="hr">🇭🇷 HR Hrvatski</option>
                   <option value="de">🇩🇪 DE Deutsch</option>
                   <option value="it">🇮🇹 IT Italiano</option>
-                  <option value="es">🇪🇸 ES Español</option>
+                  <option value="es">🇪🇸 ES Español</option><option value="fr">🇫🇷 FR Français</option>
                 </select>
               </label>
               <label>
@@ -255,7 +251,7 @@
                 <option value="hr">🇭🇷 HR Hrvatski</option>
                 <option value="de">🇩🇪 DE Deutsch</option>
                 <option value="it">🇮🇹 IT Italiano</option>
-                <option value="es">🇪🇸 ES Español</option>
+                <option value="es">🇪🇸 ES Español</option><option value="fr">🇫🇷 FR Français</option>
               </select>
             </label>
             <label>
@@ -266,6 +262,7 @@
           </div>
         </div>
 
+        <div id="libraryLoadMessage" class="message" role="alert" hidden></div>
         <div id="playerCard" class="player-card card hidden">
           <div class="player-heading">
             <div>
@@ -332,34 +329,12 @@
       <h2 id="infoTitle" data-i18n="infoTitle">Info & Support</h2>
       <p class="info-lead" data-i18n="infoLead">Apps&Games Crossword is a free browser app for creating, solving, printing and sharing crosswords.</p>
 
-      <div class="info-charity">
-        <strong data-i18n="supportProject">Support the project</strong>
-        <p data-i18n="charityText">A part of received donations is forwarded to charitable organizations, with the largest part intended for institutions caring for children without adequate parental care.</p>
-      </div>
-
-      <div class="payment-grid">
-        <article class="payment-card">
-          <div class="payment-brand"><span class="payment-icon">P</span><div><strong>PayPal</strong><small data-i18n="paypalSmall">Fast online donation</small></div></div>
-          <div class="payment-badges"><span>PayPal</span><span data-i18n="secure">Secure</span><span data-i18n="online">Online</span></div>
-          <a class="payment-action" href="https://www.paypal.com/ncp/payment/RU2CWCNVQ7XD6" target="_blank" rel="noopener" data-i18n="donatePaypal">Donate with PayPal</a>
-        </article>
-        <article class="payment-card stripe">
-          <div class="payment-brand"><span class="payment-icon">💳</span><div><strong data-i18n="cardPayment">Card payment</strong><small>Stripe</small></div></div>
-          <div class="payment-badges"><span>Visa</span><span>Mastercard</span><span data-i18n="secure">Secure</span></div>
-          <a class="payment-action" href="https://buy.stripe.com/7sYeVd7Blfe89cm0k02kw00" target="_blank" rel="noopener" data-i18n="donateCard">Donate by card</a>
-        </article>
-      </div>
-
-      <p class="payment-note" data-i18n="paymentNote">Payment is processed securely by the selected payment provider. Apps&Games does not store your payment card details.</p>
-
-      <section class="crypto-card">
-        <h3 data-i18n="cryptoTitle">Crypto Wallet</h3>
-        <p data-i18n="cryptoText">You can also support the project using one of the following wallet addresses.</p>
-        <div id="cryptoWallets" class="wallet-list"></div>
-      </section>
+      <a class="button secondary" href="https://appsandgames.org/" data-i18n="backToPortal">Back to Apps &amp; Games</a>
+      <section class="ag-version-section" aria-labelledby="crossword-current-version"><p id="crossword-current-version"></p><div id="crossword-version-info"></div></section>
     </div>
   </aside>
 
+  <dialog id="donateDialog" aria-labelledby="donateTitle" style="width:min(680px,calc(100% - 24px));max-height:90dvh;overflow:auto;padding:20px;border:1px solid var(--border);border-radius:18px;background:var(--surface);color:var(--text)"><button class="modal-close" id="donateClose" type="button" aria-label="Close">×</button><h2 id="donateTitle" data-i18n="agDonateTitle">Support Apps &amp; Games</h2><p data-i18n="agDonateIntro"></p><div class="info-charity"><strong data-i18n="agDonateHumanTitle"></strong><p data-i18n="agDonateHumanText"></p><p data-i18n="agDonateImpactLine"></p></div><a id="centralDonateLink" class="button primary" href="https://appsandgames.org/#donate" target="_blank" rel="noopener noreferrer" data-i18n="agDonateOptions">View donation options</a><p data-i18n="agDonateVoluntary"></p><p data-i18n="agDonateThanks"></p></dialog>
   <template id="wordRowTemplate">
     <div class="word-row">
       <input class="text-input answer-input" type="text" maxlength="30" autocomplete="off">

@@ -1,6 +1,13 @@
 {
   "schemaVersion": 2,
-  "languages": ["hr", "en", "de", "it", "es"],
+  "languages": [
+    "hr",
+    "en",
+    "de",
+    "it",
+    "es",
+    "fr"
+  ],
   "categories": [
     "general",
     "geography",
@@ -21,7 +28,8 @@
     "de": 100,
     "it": 100,
     "es": 100,
-    "total": 500
+    "total": 600,
+    "fr": 100
   },
-  "notes": "Category files are loaded on demand. All five supported languages now provide 10 puzzles in each of the 10 categories, for 100 ready-made crosswords per language and 500 total. The loader automatically merges numbered shards, allowing the library to grow without increasing the initial page payload. Older per-language library files remain available as a compatibility fallback."
+  "notes": "Category files are loaded on demand. Six languages offer 100 ready-made crosswords per language (10 per category), 600 total. French puzzles use original French clue pools and distinct combinations; some words recur. Older per-language library files remain compatibility fallbacks."
 }

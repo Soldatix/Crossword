@@ -6,7 +6,8 @@
     en: 'Play again',
     de: 'Noch einmal spielen',
     it: 'Gioca di nuovo',
-    es: 'Jugar de nuevo'
+    es: 'Jugar de nuevo',
+    fr: 'Rejouer'
   };
 
   function initReplay() {

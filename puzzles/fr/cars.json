@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "cars",
+  "puzzles": [
+    {
+      "id": "fr-cars-001",
+      "title": "Automobiles 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "MOTEUR",
+          "Organe qui fournit la puissance mécanique"
+        ],
+        [
+          "FREIN",
+          "Dispositif servant à ralentir un véhicule"
+        ],
+        [
+          "ESSIEU",
+          "Axe associé aux roues d’un véhicule"
+        ],
+        [
+          "PAREBRISE",
+          "Vitre située à l’avant du véhicule"
+        ],
+        [
+          "EMBRAYAGE",
+          "Mécanisme reliant ou séparant moteur et transmission"
+        ],
+        [
+          "DIESEL",
+          "Type de moteur à allumage par compression"
+        ],
+        [
+          "REMORQUE",
+          "Véhicule tracté sans propulsion propre"
+        ],
+        [
+          "ROUE",
+          "Élément circulaire permettant le déplacement"
+        ],
+        [
+          "VOLANT",
+          "Commande utilisée pour diriger une voiture"
+        ],
+        [
+          "CAPOT",
+          "Couvercle donnant accès au compartiment moteur"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-002",
+      "title": "Automobiles 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "PNEU",
+          "Enveloppe souple montée autour d’une jante"
+        ],
+        [
+          "PHARE",
+          "Dispositif éclairant la route"
+        ],
+        [
+          "COFFRE",
+          "Espace destiné aux bagages"
+        ],
+        [
+          "RADIATEUR",
+          "Échangeur thermique du circuit de refroidissement"
+        ],
+        [
+          "SOUPAPE",
+          "Pièce contrôlant le passage d’un fluide"
+        ],
+        [
+          "CABRIOLET",
+          "Automobile à toit découvrable"
+        ],
+        [
+          "MOTEUR",
+          "Organe qui fournit la puissance mécanique"
+        ],
+        [
+          "FREIN",
+          "Dispositif servant à ralentir un véhicule"
+        ],
+        [
+          "ESSIEU",
+          "Axe associé aux roues d’un véhicule"
+        ],
+        [
+          "PAREBRISE",
+          "Vitre située à l’avant du véhicule"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-003",
+      "title": "Automobiles 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "VOLANT",
+          "Commande utilisée pour diriger une voiture"
+        ],
+        [
+          "CAPOT",
+          "Couvercle donnant accès au compartiment moteur"
+        ],
+        [
+          "BATTERIE",
+          "Dispositif stockant de l’énergie électrique"
+        ],
+        [
+          "PISTON",
+          "Pièce mobile dans un cylindre"
+        ],
+        [
+          "BERLINE",
+          "Voiture fermée à carrosserie souvent tricorps"
+        ],
+        [
+          "CLIGNOTANT",
+          "Feu signalant un changement de direction"
+        ],
+        [
+          "PNEU",
+          "Enveloppe souple montée autour d’une jante"
+        ],
+        [
+          "PHARE",
+          "Dispositif éclairant la route"
+        ],
+        [
+          "COFFRE",
+          "Espace destiné aux bagages"
+        ],
+        [
+          "RADIATEUR",
+          "Échangeur thermique du circuit de refroidissement"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-004",
+      "title": "Automobiles 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ESSIEU",
+          "Axe associé aux roues d’un véhicule"
+        ],
+        [
+          "PAREBRISE",
+          "Vitre située à l’avant du véhicule"
+        ],
+        [
+          "EMBRAYAGE",
+          "Mécanisme reliant ou séparant moteur et transmission"
+        ],
+        [
+          "DIESEL",
+          "Type de moteur à allumage par compression"
+        ],
+        [
+          "REMORQUE",
+          "Véhicule tracté sans propulsion propre"
+        ],
+        [
+          "ROUE",
+          "Élément circulaire permettant le déplacement"
+        ],
+        [
+          "VOLANT",
+          "Commande utilisée pour diriger une voiture"
+        ],
+        [
+          "CAPOT",
+          "Couvercle donnant accès au compartiment moteur"
+        ],
+        [
+          "BATTERIE",
+          "Dispositif stockant de l’énergie électrique"
+        ],
+        [
+          "PISTON",
+          "Pièce mobile dans un cylindre"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-005",
+      "title": "Automobiles 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "COFFRE",
+          "Espace destiné aux bagages"
+        ],
+        [
+          "RADIATEUR",
+          "Échangeur thermique du circuit de refroidissement"
+        ],
+        [
+          "SOUPAPE",
+          "Pièce contrôlant le passage d’un fluide"
+        ],
+        [
+          "CABRIOLET",
+          "Automobile à toit découvrable"
+        ],
+        [
+          "MOTEUR",
+          "Organe qui fournit la puissance mécanique"
+        ],
+        [
+          "FREIN",
+          "Dispositif servant à ralentir un véhicule"
+        ],
+        [
+          "ESSIEU",
+          "Axe associé aux roues d’un véhicule"
+        ],
+        [
+          "PAREBRISE",
+          "Vitre située à l’avant du véhicule"
+        ],
+        [
+          "EMBRAYAGE",
+          "Mécanisme reliant ou séparant moteur et transmission"
+        ],
+        [
+          "DIESEL",
+          "Type de moteur à allumage par compression"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-006",
+      "title": "Automobiles 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "BATTERIE",
+          "Dispositif stockant de l’énergie électrique"
+        ],
+        [
+          "PISTON",
+          "Pièce mobile dans un cylindre"
+        ],
+        [
+          "BERLINE",
+          "Voiture fermée à carrosserie souvent tricorps"
+        ],
+        [
+          "CLIGNOTANT",
+          "Feu signalant un changement de direction"
+        ],
+        [
+          "PNEU",
+          "Enveloppe souple montée autour d’une jante"
+        ],
+        [
+          "PHARE",
+          "Dispositif éclairant la route"
+        ],
+        [
+          "COFFRE",
+          "Espace destiné aux bagages"
+        ],
+        [
+          "RADIATEUR",
+          "Échangeur thermique du circuit de refroidissement"
+        ],
+        [
+          "SOUPAPE",
+          "Pièce contrôlant le passage d’un fluide"
+        ],
+        [
+          "CABRIOLET",
+          "Automobile à toit découvrable"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-007",
+      "title": "Automobiles 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "EMBRAYAGE",
+          "Mécanisme reliant ou séparant moteur et transmission"
+        ],
+        [
+          "DIESEL",
+          "Type de moteur à allumage par compression"
+        ],
+        [
+          "REMORQUE",
+          "Véhicule tracté sans propulsion propre"
+        ],
+        [
+          "ROUE",
+          "Élément circulaire permettant le déplacement"
+        ],
+        [
+          "VOLANT",
+          "Commande utilisée pour diriger une voiture"
+        ],
+        [
+          "CAPOT",
+          "Couvercle donnant accès au compartiment moteur"
+        ],
+        [
+          "BATTERIE",
+          "Dispositif stockant de l’énergie électrique"
+        ],
+        [
+          "PISTON",
+          "Pièce mobile dans un cylindre"
+        ],
+        [
+          "BERLINE",
+          "Voiture fermée à carrosserie souvent tricorps"
+        ],
+        [
+          "CLIGNOTANT",
+          "Feu signalant un changement de direction"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-008",
+      "title": "Automobiles 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "SOUPAPE",
+          "Pièce contrôlant le passage d’un fluide"
+        ],
+        [
+          "CABRIOLET",
+          "Automobile à toit découvrable"
+        ],
+        [
+          "MOTEUR",
+          "Organe qui fournit la puissance mécanique"
+        ],
+        [
+          "FREIN",
+          "Dispositif servant à ralentir un véhicule"
+        ],
+        [
+          "ESSIEU",
+          "Axe associé aux roues d’un véhicule"
+        ],
+        [
+          "PAREBRISE",
+          "Vitre située à l’avant du véhicule"
+        ],
+        [
+          "EMBRAYAGE",
+          "Mécanisme reliant ou séparant moteur et transmission"
+        ],
+        [
+          "DIESEL",
+          "Type de moteur à allumage par compression"
+        ],
+        [
+          "REMORQUE",
+          "Véhicule tracté sans propulsion propre"
+        ],
+        [
+          "ROUE",
+          "Élément circulaire permettant le déplacement"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-009",
+      "title": "Automobiles 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "BERLINE",
+          "Voiture fermée à carrosserie souvent tricorps"
+        ],
+        [
+          "CLIGNOTANT",
+          "Feu signalant un changement de direction"
+        ],
+        [
+          "PNEU",
+          "Enveloppe souple montée autour d’une jante"
+        ],
+        [
+          "PHARE",
+          "Dispositif éclairant la route"
+        ],
+        [
+          "COFFRE",
+          "Espace destiné aux bagages"
+        ],
+        [
+          "RADIATEUR",
+          "Échangeur thermique du circuit de refroidissement"
+        ],
+        [
+          "SOUPAPE",
+          "Pièce contrôlant le passage d’un fluide"
+        ],
+        [
+          "CABRIOLET",
+          "Automobile à toit découvrable"
+        ],
+        [
+          "MOTEUR",
+          "Organe qui fournit la puissance mécanique"
+        ],
+        [
+          "FREIN",
+          "Dispositif servant à ralentir un véhicule"
+        ]
+      ]
+    },
+    {
+      "id": "fr-cars-010",
+      "title": "Automobiles 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "REMORQUE",
+          "Véhicule tracté sans propulsion propre"
+        ],
+        [
+          "ROUE",
+          "Élément circulaire permettant le déplacement"
+        ],
+        [
+          "VOLANT",
+          "Commande utilisée pour diriger une voiture"
+        ],
+        [
+          "CAPOT",
+          "Couvercle donnant accès au compartiment moteur"
+        ],
+        [
+          "BATTERIE",
+          "Dispositif stockant de l’énergie électrique"
+        ],
+        [
+          "PISTON",
+          "Pièce mobile dans un cylindre"
+        ],
+        [
+          "BERLINE",
+          "Voiture fermée à carrosserie souvent tricorps"
+        ],
+        [
+          "CLIGNOTANT",
+          "Feu signalant un changement de direction"
+        ],
+        [
+          "PNEU",
+          "Enveloppe souple montée autour d’une jante"
+        ],
+        [
+          "PHARE",
+          "Dispositif éclairant la route"
+        ]
+      ]
+    }
+  ]
+}

@@ -7,8 +7,10 @@ const dist = path.join(root, 'dist');
 
 await mkdir(dist, { recursive: true });
 
-for (const file of ['app.js', 'app-core.js', 'library.js', 'replay.js', 'flags.js']) {
-  await copyFile(path.join(root, file), path.join(dist, file));
+const runtime = path.join(dist, 'runtime-v1.1.0-r1');
+await mkdir(runtime, { recursive: true });
+for (const file of ['app-core.js', 'library.js', 'replay.js', 'flags.js']) {
+  await copyFile(path.join(root, file), path.join(runtime, file));
 }
 
 await cp(path.join(root, 'puzzles'), path.join(dist, 'puzzles'), {

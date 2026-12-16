@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "nature",
+  "puzzles": [
+    {
+      "id": "fr-nature-001",
+      "title": "Nature 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "FORÊT",
+          "Étendue couverte principalement d’arbres"
+        ],
+        [
+          "VALLÉE",
+          "Dépression allongée entre des reliefs"
+        ],
+        [
+          "OCÉAN",
+          "Vaste étendue d’eau salée"
+        ],
+        [
+          "CHÊNE",
+          "Arbre produisant des glands"
+        ],
+        [
+          "TULIPE",
+          "Fleur bulbeuse printanière"
+        ],
+        [
+          "NUAGE",
+          "Ensemble de gouttelettes ou cristaux en suspension"
+        ],
+        [
+          "ROSÉE",
+          "Gouttelettes déposées par condensation"
+        ],
+        [
+          "RIVIÈRE",
+          "Cours d’eau se jetant généralement dans un autre cours d’eau"
+        ],
+        [
+          "GLACIER",
+          "Masse de glace en mouvement lent"
+        ],
+        [
+          "LAC",
+          "Étendue d’eau intérieure"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-002",
+      "title": "Nature 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "MONTAGNE",
+          "Relief naturel élevé"
+        ],
+        [
+          "VOLCAN",
+          "Relief d’où peuvent sortir lave et gaz"
+        ],
+        [
+          "CÉDRE",
+          "Conifère célèbre au Liban"
+        ],
+        [
+          "BOULEAU",
+          "Arbre à écorce souvent blanche"
+        ],
+        [
+          "FOUGÈRE",
+          "Plante à frondes sans fleurs"
+        ],
+        [
+          "NEIGE",
+          "Précipitation de cristaux de glace"
+        ],
+        [
+          "FORÊT",
+          "Étendue couverte principalement d’arbres"
+        ],
+        [
+          "VALLÉE",
+          "Dépression allongée entre des reliefs"
+        ],
+        [
+          "OCÉAN",
+          "Vaste étendue d’eau salée"
+        ],
+        [
+          "CHÊNE",
+          "Arbre produisant des glands"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-003",
+      "title": "Nature 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "GLACIER",
+          "Masse de glace en mouvement lent"
+        ],
+        [
+          "LAC",
+          "Étendue d’eau intérieure"
+        ],
+        [
+          "SAPIN",
+          "Conifère souvent utilisé à Noël"
+        ],
+        [
+          "MOUSSE",
+          "Petite plante formant des tapis verts"
+        ],
+        [
+          "PLUIE",
+          "Précipitation sous forme liquide"
+        ],
+        [
+          "ÉCLAIR",
+          "Décharge électrique lumineuse atmosphérique"
+        ],
+        [
+          "MONTAGNE",
+          "Relief naturel élevé"
+        ],
+        [
+          "VOLCAN",
+          "Relief d’où peuvent sortir lave et gaz"
+        ],
+        [
+          "CÉDRE",
+          "Conifère célèbre au Liban"
+        ],
+        [
+          "BOULEAU",
+          "Arbre à écorce souvent blanche"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-004",
+      "title": "Nature 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "OCÉAN",
+          "Vaste étendue d’eau salée"
+        ],
+        [
+          "CHÊNE",
+          "Arbre produisant des glands"
+        ],
+        [
+          "TULIPE",
+          "Fleur bulbeuse printanière"
+        ],
+        [
+          "NUAGE",
+          "Ensemble de gouttelettes ou cristaux en suspension"
+        ],
+        [
+          "ROSÉE",
+          "Gouttelettes déposées par condensation"
+        ],
+        [
+          "RIVIÈRE",
+          "Cours d’eau se jetant généralement dans un autre cours d’eau"
+        ],
+        [
+          "GLACIER",
+          "Masse de glace en mouvement lent"
+        ],
+        [
+          "LAC",
+          "Étendue d’eau intérieure"
+        ],
+        [
+          "SAPIN",
+          "Conifère souvent utilisé à Noël"
+        ],
+        [
+          "MOUSSE",
+          "Petite plante formant des tapis verts"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-005",
+      "title": "Nature 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CÉDRE",
+          "Conifère célèbre au Liban"
+        ],
+        [
+          "BOULEAU",
+          "Arbre à écorce souvent blanche"
+        ],
+        [
+          "FOUGÈRE",
+          "Plante à frondes sans fleurs"
+        ],
+        [
+          "NEIGE",
+          "Précipitation de cristaux de glace"
+        ],
+        [
+          "FORÊT",
+          "Étendue couverte principalement d’arbres"
+        ],
+        [
+          "VALLÉE",
+          "Dépression allongée entre des reliefs"
+        ],
+        [
+          "OCÉAN",
+          "Vaste étendue d’eau salée"
+        ],
+        [
+          "CHÊNE",
+          "Arbre produisant des glands"
+        ],
+        [
+          "TULIPE",
+          "Fleur bulbeuse printanière"
+        ],
+        [
+          "NUAGE",
+          "Ensemble de gouttelettes ou cristaux en suspension"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-006",
+      "title": "Nature 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "SAPIN",
+          "Conifère souvent utilisé à Noël"
+        ],
+        [
+          "MOUSSE",
+          "Petite plante formant des tapis verts"
+        ],
+        [
+          "PLUIE",
+          "Précipitation sous forme liquide"
+        ],
+        [
+          "ÉCLAIR",
+          "Décharge électrique lumineuse atmosphérique"
+        ],
+        [
+          "MONTAGNE",
+          "Relief naturel élevé"
+        ],
+        [
+          "VOLCAN",
+          "Relief d’où peuvent sortir lave et gaz"
+        ],
+        [
+          "CÉDRE",
+          "Conifère célèbre au Liban"
+        ],
+        [
+          "BOULEAU",
+          "Arbre à écorce souvent blanche"
+        ],
+        [
+          "FOUGÈRE",
+          "Plante à frondes sans fleurs"
+        ],
+        [
+          "NEIGE",
+          "Précipitation de cristaux de glace"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-007",
+      "title": "Nature 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "TULIPE",
+          "Fleur bulbeuse printanière"
+        ],
+        [
+          "NUAGE",
+          "Ensemble de gouttelettes ou cristaux en suspension"
+        ],
+        [
+          "ROSÉE",
+          "Gouttelettes déposées par condensation"
+        ],
+        [
+          "RIVIÈRE",
+          "Cours d’eau se jetant généralement dans un autre cours d’eau"
+        ],
+        [
+          "GLACIER",
+          "Masse de glace en mouvement lent"
+        ],
+        [
+          "LAC",
+          "Étendue d’eau intérieure"
+        ],
+        [
+          "SAPIN",
+          "Conifère souvent utilisé à Noël"
+        ],
+        [
+          "MOUSSE",
+          "Petite plante formant des tapis verts"
+        ],
+        [
+          "PLUIE",
+          "Précipitation sous forme liquide"
+        ],
+        [
+          "ÉCLAIR",
+          "Décharge électrique lumineuse atmosphérique"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-008",
+      "title": "Nature 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "FOUGÈRE",
+          "Plante à frondes sans fleurs"
+        ],
+        [
+          "NEIGE",
+          "Précipitation de cristaux de glace"
+        ],
+        [
+          "FORÊT",
+          "Étendue couverte principalement d’arbres"
+        ],
+        [
+          "VALLÉE",
+          "Dépression allongée entre des reliefs"
+        ],
+        [
+          "OCÉAN",
+          "Vaste étendue d’eau salée"
+        ],
+        [
+          "CHÊNE",
+          "Arbre produisant des glands"
+        ],
+        [
+          "TULIPE",
+          "Fleur bulbeuse printanière"
+        ],
+        [
+          "NUAGE",
+          "Ensemble de gouttelettes ou cristaux en suspension"
+        ],
+        [
+          "ROSÉE",
+          "Gouttelettes déposées par condensation"
+        ],
+        [
+          "RIVIÈRE",
+          "Cours d’eau se jetant généralement dans un autre cours d’eau"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-009",
+      "title": "Nature 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "PLUIE",
+          "Précipitation sous forme liquide"
+        ],
+        [
+          "ÉCLAIR",
+          "Décharge électrique lumineuse atmosphérique"
+        ],
+        [
+          "MONTAGNE",
+          "Relief naturel élevé"
+        ],
+        [
+          "VOLCAN",
+          "Relief d’où peuvent sortir lave et gaz"
+        ],
+        [
+          "CÉDRE",
+          "Conifère célèbre au Liban"
+        ],
+        [
+          "BOULEAU",
+          "Arbre à écorce souvent blanche"
+        ],
+        [
+          "FOUGÈRE",
+          "Plante à frondes sans fleurs"
+        ],
+        [
+          "NEIGE",
+          "Précipitation de cristaux de glace"
+        ],
+        [
+          "FORÊT",
+          "Étendue couverte principalement d’arbres"
+        ],
+        [
+          "VALLÉE",
+          "Dépression allongée entre des reliefs"
+        ]
+      ]
+    },
+    {
+      "id": "fr-nature-010",
+      "title": "Nature 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ROSÉE",
+          "Gouttelettes déposées par condensation"
+        ],
+        [
+          "RIVIÈRE",
+          "Cours d’eau se jetant généralement dans un autre cours d’eau"
+        ],
+        [
+          "GLACIER",
+          "Masse de glace en mouvement lent"
+        ],
+        [
+          "LAC",
+          "Étendue d’eau intérieure"
+        ],
+        [
+          "SAPIN",
+          "Conifère souvent utilisé à Noël"
+        ],
+        [
+          "MOUSSE",
+          "Petite plante formant des tapis verts"
+        ],
+        [
+          "PLUIE",
+          "Précipitation sous forme liquide"
+        ],
+        [
+          "ÉCLAIR",
+          "Décharge électrique lumineuse atmosphérique"
+        ],
+        [
+          "MONTAGNE",
+          "Relief naturel élevé"
+        ],
+        [
+          "VOLCAN",
+          "Relief d’où peuvent sortir lave et gaz"
+        ]
+      ]
+    }
+  ]
+}

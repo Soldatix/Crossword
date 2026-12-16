@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "science",
+  "puzzles": [
+    {
+      "id": "fr-science-001",
+      "title": "Sciences 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ATOME",
+          "Unité fondamentale d’un élément chimique"
+        ],
+        [
+          "PROTON",
+          "Particule de charge positive dans le noyau"
+        ],
+        [
+          "LUMIÈRE",
+          "Rayonnement visible par l’œil humain"
+        ],
+        [
+          "TEMPÉRATURE",
+          "Grandeur mesurant l’état thermique"
+        ],
+        [
+          "CARBONE",
+          "Élément chimique de symbole C"
+        ],
+        [
+          "PLANÈTE",
+          "Corps céleste en orbite autour d’une étoile"
+        ],
+        [
+          "TÉLESCOPE",
+          "Instrument d’observation des objets lointains"
+        ],
+        [
+          "MOLÉCULE",
+          "Assemblage d’atomes liés"
+        ],
+        [
+          "NEUTRON",
+          "Particule du noyau sans charge électrique"
+        ],
+        [
+          "ÉNERGIE",
+          "Grandeur physique permettant notamment un travail"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-002",
+      "title": "Sciences 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ÉLECTRON",
+          "Particule de charge électrique négative"
+        ],
+        [
+          "GRAVITÉ",
+          "Interaction attractive entre masses"
+        ],
+        [
+          "MASSE",
+          "Grandeur physique exprimée en kilogrammes"
+        ],
+        [
+          "HYDROGÈNE",
+          "Élément chimique de symbole H"
+        ],
+        [
+          "VIRUS",
+          "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+        ],
+        [
+          "MICROSCOPE",
+          "Instrument permettant d’observer de très petits objets"
+        ],
+        [
+          "ATOME",
+          "Unité fondamentale d’un élément chimique"
+        ],
+        [
+          "PROTON",
+          "Particule de charge positive dans le noyau"
+        ],
+        [
+          "LUMIÈRE",
+          "Rayonnement visible par l’œil humain"
+        ],
+        [
+          "TEMPÉRATURE",
+          "Grandeur mesurant l’état thermique"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-003",
+      "title": "Sciences 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "NEUTRON",
+          "Particule du noyau sans charge électrique"
+        ],
+        [
+          "ÉNERGIE",
+          "Grandeur physique permettant notamment un travail"
+        ],
+        [
+          "OXYGÈNE",
+          "Élément chimique de symbole O"
+        ],
+        [
+          "CELLULE",
+          "Unité structurale du vivant"
+        ],
+        [
+          "GALAXIE",
+          "Vaste ensemble d’étoiles, de gaz et de poussières"
+        ],
+        [
+          "PRISME",
+          "Solide optique pouvant disperser la lumière"
+        ],
+        [
+          "ÉLECTRON",
+          "Particule de charge électrique négative"
+        ],
+        [
+          "GRAVITÉ",
+          "Interaction attractive entre masses"
+        ],
+        [
+          "MASSE",
+          "Grandeur physique exprimée en kilogrammes"
+        ],
+        [
+          "HYDROGÈNE",
+          "Élément chimique de symbole H"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-004",
+      "title": "Sciences 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "LUMIÈRE",
+          "Rayonnement visible par l’œil humain"
+        ],
+        [
+          "TEMPÉRATURE",
+          "Grandeur mesurant l’état thermique"
+        ],
+        [
+          "CARBONE",
+          "Élément chimique de symbole C"
+        ],
+        [
+          "PLANÈTE",
+          "Corps céleste en orbite autour d’une étoile"
+        ],
+        [
+          "TÉLESCOPE",
+          "Instrument d’observation des objets lointains"
+        ],
+        [
+          "MOLÉCULE",
+          "Assemblage d’atomes liés"
+        ],
+        [
+          "NEUTRON",
+          "Particule du noyau sans charge électrique"
+        ],
+        [
+          "ÉNERGIE",
+          "Grandeur physique permettant notamment un travail"
+        ],
+        [
+          "OXYGÈNE",
+          "Élément chimique de symbole O"
+        ],
+        [
+          "CELLULE",
+          "Unité structurale du vivant"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-005",
+      "title": "Sciences 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "MASSE",
+          "Grandeur physique exprimée en kilogrammes"
+        ],
+        [
+          "HYDROGÈNE",
+          "Élément chimique de symbole H"
+        ],
+        [
+          "VIRUS",
+          "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+        ],
+        [
+          "MICROSCOPE",
+          "Instrument permettant d’observer de très petits objets"
+        ],
+        [
+          "ATOME",
+          "Unité fondamentale d’un élément chimique"
+        ],
+        [
+          "PROTON",
+          "Particule de charge positive dans le noyau"
+        ],
+        [
+          "LUMIÈRE",
+          "Rayonnement visible par l’œil humain"
+        ],
+        [
+          "TEMPÉRATURE",
+          "Grandeur mesurant l’état thermique"
+        ],
+        [
+          "CARBONE",
+          "Élément chimique de symbole C"
+        ],
+        [
+          "PLANÈTE",
+          "Corps céleste en orbite autour d’une étoile"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-006",
+      "title": "Sciences 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "OXYGÈNE",
+          "Élément chimique de symbole O"
+        ],
+        [
+          "CELLULE",
+          "Unité structurale du vivant"
+        ],
+        [
+          "GALAXIE",
+          "Vaste ensemble d’étoiles, de gaz et de poussières"
+        ],
+        [
+          "PRISME",
+          "Solide optique pouvant disperser la lumière"
+        ],
+        [
+          "ÉLECTRON",
+          "Particule de charge électrique négative"
+        ],
+        [
+          "GRAVITÉ",
+          "Interaction attractive entre masses"
+        ],
+        [
+          "MASSE",
+          "Grandeur physique exprimée en kilogrammes"
+        ],
+        [
+          "HYDROGÈNE",
+          "Élément chimique de symbole H"
+        ],
+        [
+          "VIRUS",
+          "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+        ],
+        [
+          "MICROSCOPE",
+          "Instrument permettant d’observer de très petits objets"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-007",
+      "title": "Sciences 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CARBONE",
+          "Élément chimique de symbole C"
+        ],
+        [
+          "PLANÈTE",
+          "Corps céleste en orbite autour d’une étoile"
+        ],
+        [
+          "TÉLESCOPE",
+          "Instrument d’observation des objets lointains"
+        ],
+        [
+          "MOLÉCULE",
+          "Assemblage d’atomes liés"
+        ],
+        [
+          "NEUTRON",
+          "Particule du noyau sans charge électrique"
+        ],
+        [
+          "ÉNERGIE",
+          "Grandeur physique permettant notamment un travail"
+        ],
+        [
+          "OXYGÈNE",
+          "Élément chimique de symbole O"
+        ],
+        [
+          "CELLULE",
+          "Unité structurale du vivant"
+        ],
+        [
+          "GALAXIE",
+          "Vaste ensemble d’étoiles, de gaz et de poussières"
+        ],
+        [
+          "PRISME",
+          "Solide optique pouvant disperser la lumière"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-008",
+      "title": "Sciences 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "VIRUS",
+          "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+        ],
+        [
+          "MICROSCOPE",
+          "Instrument permettant d’observer de très petits objets"
+        ],
+        [
+          "ATOME",
+          "Unité fondamentale d’un élément chimique"
+        ],
+        [
+          "PROTON",
+          "Particule de charge positive dans le noyau"
+        ],
+        [
+          "LUMIÈRE",
+          "Rayonnement visible par l’œil humain"
+        ],
+        [
+          "TEMPÉRATURE",
+          "Grandeur mesurant l’état thermique"
+        ],
+        [
+          "CARBONE",
+          "Élément chimique de symbole C"
+        ],
+        [
+          "PLANÈTE",
+          "Corps céleste en orbite autour d’une étoile"
+        ],
+        [
+          "TÉLESCOPE",
+          "Instrument d’observation des objets lointains"
+        ],
+        [
+          "MOLÉCULE",
+          "Assemblage d’atomes liés"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-009",
+      "title": "Sciences 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "GALAXIE",
+          "Vaste ensemble d’étoiles, de gaz et de poussières"
+        ],
+        [
+          "PRISME",
+          "Solide optique pouvant disperser la lumière"
+        ],
+        [
+          "ÉLECTRON",
+          "Particule de charge électrique négative"
+        ],
+        [
+          "GRAVITÉ",
+          "Interaction attractive entre masses"
+        ],
+        [
+          "MASSE",
+          "Grandeur physique exprimée en kilogrammes"
+        ],
+        [
+          "HYDROGÈNE",
+          "Élément chimique de symbole H"
+        ],
+        [
+          "VIRUS",
+          "Agent infectieux nécessitant une cellule hôte pour se multiplier"
+        ],
+        [
+          "MICROSCOPE",
+          "Instrument permettant d’observer de très petits objets"
+        ],
+        [
+          "ATOME",
+          "Unité fondamentale d’un élément chimique"
+        ],
+        [
+          "PROTON",
+          "Particule de charge positive dans le noyau"
+        ]
+      ]
+    },
+    {
+      "id": "fr-science-010",
+      "title": "Sciences 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "TÉLESCOPE",
+          "Instrument d’observation des objets lointains"
+        ],
+        [
+          "MOLÉCULE",
+          "Assemblage d’atomes liés"
+        ],
+        [
+          "NEUTRON",
+          "Particule du noyau sans charge électrique"
+        ],
+        [
+          "ÉNERGIE",
+          "Grandeur physique permettant notamment un travail"
+        ],
+        [
+          "OXYGÈNE",
+          "Élément chimique de symbole O"
+        ],
+        [
+          "CELLULE",
+          "Unité structurale du vivant"
+        ],
+        [
+          "GALAXIE",
+          "Vaste ensemble d’étoiles, de gaz et de poussières"
+        ],
+        [
+          "PRISME",
+          "Solide optique pouvant disperser la lumière"
+        ],
+        [
+          "ÉLECTRON",
+          "Particule de charge électrique négative"
+        ],
+        [
+          "GRAVITÉ",
+          "Interaction attractive entre masses"
+        ]
+      ]
+    }
+  ]
+}

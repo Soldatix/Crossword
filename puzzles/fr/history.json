@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "history",
+  "puzzles": [
+    {
+      "id": "fr-history-001",
+      "title": "Histoire 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "NAPOLÉON",
+          "Empereur des Français couronné en 1804"
+        ],
+        [
+          "CÉSAR",
+          "Général romain assassiné en 44 avant notre ère"
+        ],
+        [
+          "PYRAMIDE",
+          "Monument funéraire monumental de l’Égypte antique"
+        ],
+        [
+          "GUTENBERG",
+          "Inventeur européen de l’imprimerie à caractères mobiles"
+        ],
+        [
+          "EMPIRE",
+          "Ensemble de territoires gouverné par un empereur"
+        ],
+        [
+          "ANTIQUITÉ",
+          "Période historique précédant le Moyen Âge"
+        ],
+        [
+          "BOUSSOLE",
+          "Instrument de navigation utilisant le nord magnétique"
+        ],
+        [
+          "BASTILLE",
+          "Forteresse parisienne prise le 14 juillet 1789"
+        ],
+        [
+          "VIKING",
+          "Navigateur scandinave du Moyen Âge"
+        ],
+        [
+          "POMPÉI",
+          "Ville romaine ensevelie en 79"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-002",
+      "title": "Histoire 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "RENAISSANCE",
+          "Période de renouveau artistique et culturel en Europe"
+        ],
+        [
+          "PHARAON",
+          "Titre des souverains de l’Égypte antique"
+        ],
+        [
+          "VERSAILLES",
+          "Ville du château de Louis XIV"
+        ],
+        [
+          "MONARCHIE",
+          "Régime politique dirigé par un monarque"
+        ],
+        [
+          "MOYENÂGE",
+          "Période entre l’Antiquité et les Temps modernes"
+        ],
+        [
+          "ÉCRITURE",
+          "Système de signes permettant de fixer la langue"
+        ],
+        [
+          "NAPOLÉON",
+          "Empereur des Français couronné en 1804"
+        ],
+        [
+          "CÉSAR",
+          "Général romain assassiné en 44 avant notre ère"
+        ],
+        [
+          "PYRAMIDE",
+          "Monument funéraire monumental de l’Égypte antique"
+        ],
+        [
+          "GUTENBERG",
+          "Inventeur européen de l’imprimerie à caractères mobiles"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-003",
+      "title": "Histoire 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "VIKING",
+          "Navigateur scandinave du Moyen Âge"
+        ],
+        [
+          "POMPÉI",
+          "Ville romaine ensevelie en 79"
+        ],
+        [
+          "RÉPUBLIQUE",
+          "Régime politique sans monarque héréditaire"
+        ],
+        [
+          "ARCHIVES",
+          "Documents conservés pour leur valeur historique"
+        ],
+        [
+          "CATHÉDRALE",
+          "Église où se trouve le siège de l’évêque"
+        ],
+        [
+          "CARAVELLE",
+          "Navire à voiles de l’époque des grandes explorations"
+        ],
+        [
+          "RENAISSANCE",
+          "Période de renouveau artistique et culturel en Europe"
+        ],
+        [
+          "PHARAON",
+          "Titre des souverains de l’Égypte antique"
+        ],
+        [
+          "VERSAILLES",
+          "Ville du château de Louis XIV"
+        ],
+        [
+          "MONARCHIE",
+          "Régime politique dirigé par un monarque"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-004",
+      "title": "Histoire 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "PYRAMIDE",
+          "Monument funéraire monumental de l’Égypte antique"
+        ],
+        [
+          "GUTENBERG",
+          "Inventeur européen de l’imprimerie à caractères mobiles"
+        ],
+        [
+          "EMPIRE",
+          "Ensemble de territoires gouverné par un empereur"
+        ],
+        [
+          "ANTIQUITÉ",
+          "Période historique précédant le Moyen Âge"
+        ],
+        [
+          "BOUSSOLE",
+          "Instrument de navigation utilisant le nord magnétique"
+        ],
+        [
+          "BASTILLE",
+          "Forteresse parisienne prise le 14 juillet 1789"
+        ],
+        [
+          "VIKING",
+          "Navigateur scandinave du Moyen Âge"
+        ],
+        [
+          "POMPÉI",
+          "Ville romaine ensevelie en 79"
+        ],
+        [
+          "RÉPUBLIQUE",
+          "Régime politique sans monarque héréditaire"
+        ],
+        [
+          "ARCHIVES",
+          "Documents conservés pour leur valeur historique"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-005",
+      "title": "Histoire 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "VERSAILLES",
+          "Ville du château de Louis XIV"
+        ],
+        [
+          "MONARCHIE",
+          "Régime politique dirigé par un monarque"
+        ],
+        [
+          "MOYENÂGE",
+          "Période entre l’Antiquité et les Temps modernes"
+        ],
+        [
+          "ÉCRITURE",
+          "Système de signes permettant de fixer la langue"
+        ],
+        [
+          "NAPOLÉON",
+          "Empereur des Français couronné en 1804"
+        ],
+        [
+          "CÉSAR",
+          "Général romain assassiné en 44 avant notre ère"
+        ],
+        [
+          "PYRAMIDE",
+          "Monument funéraire monumental de l’Égypte antique"
+        ],
+        [
+          "GUTENBERG",
+          "Inventeur européen de l’imprimerie à caractères mobiles"
+        ],
+        [
+          "EMPIRE",
+          "Ensemble de territoires gouverné par un empereur"
+        ],
+        [
+          "ANTIQUITÉ",
+          "Période historique précédant le Moyen Âge"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-006",
+      "title": "Histoire 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "RÉPUBLIQUE",
+          "Régime politique sans monarque héréditaire"
+        ],
+        [
+          "ARCHIVES",
+          "Documents conservés pour leur valeur historique"
+        ],
+        [
+          "CATHÉDRALE",
+          "Église où se trouve le siège de l’évêque"
+        ],
+        [
+          "CARAVELLE",
+          "Navire à voiles de l’époque des grandes explorations"
+        ],
+        [
+          "RENAISSANCE",
+          "Période de renouveau artistique et culturel en Europe"
+        ],
+        [
+          "PHARAON",
+          "Titre des souverains de l’Égypte antique"
+        ],
+        [
+          "VERSAILLES",
+          "Ville du château de Louis XIV"
+        ],
+        [
+          "MONARCHIE",
+          "Régime politique dirigé par un monarque"
+        ],
+        [
+          "MOYENÂGE",
+          "Période entre l’Antiquité et les Temps modernes"
+        ],
+        [
+          "ÉCRITURE",
+          "Système de signes permettant de fixer la langue"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-007",
+      "title": "Histoire 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "EMPIRE",
+          "Ensemble de territoires gouverné par un empereur"
+        ],
+        [
+          "ANTIQUITÉ",
+          "Période historique précédant le Moyen Âge"
+        ],
+        [
+          "BOUSSOLE",
+          "Instrument de navigation utilisant le nord magnétique"
+        ],
+        [
+          "BASTILLE",
+          "Forteresse parisienne prise le 14 juillet 1789"
+        ],
+        [
+          "VIKING",
+          "Navigateur scandinave du Moyen Âge"
+        ],
+        [
+          "POMPÉI",
+          "Ville romaine ensevelie en 79"
+        ],
+        [
+          "RÉPUBLIQUE",
+          "Régime politique sans monarque héréditaire"
+        ],
+        [
+          "ARCHIVES",
+          "Documents conservés pour leur valeur historique"
+        ],
+        [
+          "CATHÉDRALE",
+          "Église où se trouve le siège de l’évêque"
+        ],
+        [
+          "CARAVELLE",
+          "Navire à voiles de l’époque des grandes explorations"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-008",
+      "title": "Histoire 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "MOYENÂGE",
+          "Période entre l’Antiquité et les Temps modernes"
+        ],
+        [
+          "ÉCRITURE",
+          "Système de signes permettant de fixer la langue"
+        ],
+        [
+          "NAPOLÉON",
+          "Empereur des Français couronné en 1804"
+        ],
+        [
+          "CÉSAR",
+          "Général romain assassiné en 44 avant notre ère"
+        ],
+        [
+          "PYRAMIDE",
+          "Monument funéraire monumental de l’Égypte antique"
+        ],
+        [
+          "GUTENBERG",
+          "Inventeur européen de l’imprimerie à caractères mobiles"
+        ],
+        [
+          "EMPIRE",
+          "Ensemble de territoires gouverné par un empereur"
+        ],
+        [
+          "ANTIQUITÉ",
+          "Période historique précédant le Moyen Âge"
+        ],
+        [
+          "BOUSSOLE",
+          "Instrument de navigation utilisant le nord magnétique"
+        ],
+        [
+          "BASTILLE",
+          "Forteresse parisienne prise le 14 juillet 1789"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-009",
+      "title": "Histoire 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CATHÉDRALE",
+          "Église où se trouve le siège de l’évêque"
+        ],
+        [
+          "CARAVELLE",
+          "Navire à voiles de l’époque des grandes explorations"
+        ],
+        [
+          "RENAISSANCE",
+          "Période de renouveau artistique et culturel en Europe"
+        ],
+        [
+          "PHARAON",
+          "Titre des souverains de l’Égypte antique"
+        ],
+        [
+          "VERSAILLES",
+          "Ville du château de Louis XIV"
+        ],
+        [
+          "MONARCHIE",
+          "Régime politique dirigé par un monarque"
+        ],
+        [
+          "MOYENÂGE",
+          "Période entre l’Antiquité et les Temps modernes"
+        ],
+        [
+          "ÉCRITURE",
+          "Système de signes permettant de fixer la langue"
+        ],
+        [
+          "NAPOLÉON",
+          "Empereur des Français couronné en 1804"
+        ],
+        [
+          "CÉSAR",
+          "Général romain assassiné en 44 avant notre ère"
+        ]
+      ]
+    },
+    {
+      "id": "fr-history-010",
+      "title": "Histoire 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "BOUSSOLE",
+          "Instrument de navigation utilisant le nord magnétique"
+        ],
+        [
+          "BASTILLE",
+          "Forteresse parisienne prise le 14 juillet 1789"
+        ],
+        [
+          "VIKING",
+          "Navigateur scandinave du Moyen Âge"
+        ],
+        [
+          "POMPÉI",
+          "Ville romaine ensevelie en 79"
+        ],
+        [
+          "RÉPUBLIQUE",
+          "Régime politique sans monarque héréditaire"
+        ],
+        [
+          "ARCHIVES",
+          "Documents conservés pour leur valeur historique"
+        ],
+        [
+          "CATHÉDRALE",
+          "Église où se trouve le siège de l’évêque"
+        ],
+        [
+          "CARAVELLE",
+          "Navire à voiles de l’époque des grandes explorations"
+        ],
+        [
+          "RENAISSANCE",
+          "Période de renouveau artistique et culturel en Europe"
+        ],
+        [
+          "PHARAON",
+          "Titre des souverains de l’Égypte antique"
+        ]
+      ]
+    }
+  ]
+}

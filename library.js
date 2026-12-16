@@ -1,5 +1,24 @@
 (() => {
   'use strict';
+  // Non-consent data may be used for this page session when persistent storage is blocked.
+  const sessionValues = new Map();
+  const unsavedValues = new Set();
+  function readGameStorage(key) {
+    if (unsavedValues.has(key)) return sessionValues.get(key) ?? null;
+    try {
+      const value = localStorage.getItem(key);
+      if (value === null) sessionValues.delete(key);
+      else sessionValues.set(key, value);
+      return value;
+    } catch (_) { return sessionValues.get(key) ?? null; }
+  }
+  function writeGameStorage(key, value) {
+    const text = String(value);
+    sessionValues.set(key, text);
+    try { localStorage.setItem(key, text); unsavedValues.delete(key); }
+    catch (_) { unsavedValues.add(key); }
+  }
+
 
   const app = window.CrosswordApp;
   if (!app) {
@@ -12,7 +31,7 @@
   const playLanguage = document.getElementById('playLanguage');
   const playCategory = document.getElementById('playCategory');
   const loadButton = document.getElementById('loadPuzzleButton');
-  const playerMessage = document.getElementById('playerMessage');
+  const libraryLoadMessage = document.getElementById('libraryLoadMessage');
   const playerCategoryBadge = document.getElementById('playerCategoryBadge');
 
   if (!playLanguage || !playCategory || !loadButton) return;
@@ -42,6 +61,7 @@
     }
   };
 
+  labels.fr={"general":"Culture générale","geography":"Géographie","animals":"Animaux","sport":"Sport","history":"Histoire","nature":"Nature","film":"Cinéma et télévision","music":"Musique","cars":"Automobiles","science":"Sciences","loading":"Chargement…","failed":"Impossible de charger la grille. Réessayez."};
   const categoryCache = new Map();
   const languageCache = new Map();
   let activeLibraryCategory = null;
@@ -156,17 +176,18 @@
 
   function pickNextPuzzle(lang, category, puzzles) {
     const key = puzzleIndexKey(lang, category);
-    const saved = Number.parseInt(localStorage.getItem(key) || '0', 10);
+    const saved = Number.parseInt(readGameStorage(key) || '0', 10);
     const index = Number.isFinite(saved) && saved >= 0 ? saved % puzzles.length : 0;
-    localStorage.setItem(key, String((index + 1) % puzzles.length));
+    writeGameStorage(key, String((index + 1) % puzzles.length));
     return puzzles[index];
   }
 
   function showLoadError(error) {
     console.error('Crossword library load failed.', error);
-    if (playerMessage) {
-      playerMessage.textContent = labels[currentUiLanguage()].failed;
-      playerMessage.className = 'message error';
+    if (libraryLoadMessage) {
+      libraryLoadMessage.textContent = labels[currentUiLanguage()].failed;
+      libraryLoadMessage.className = 'message error';
+      libraryLoadMessage.hidden = false;
     } else {
       window.alert(labels[currentUiLanguage()].failed);
     }
@@ -178,6 +199,7 @@
 
     const lang = playLanguage.value;
     const category = playCategory.value;
+    if (libraryLoadMessage) { libraryLoadMessage.hidden = true; libraryLoadMessage.textContent = ''; }
     const originalText = loadButton.textContent;
     loadButton.disabled = true;
     loadButton.textContent = labels[currentUiLanguage()].loading;
@@ -211,6 +233,7 @@
   loadButton.addEventListener('click', loadSelectedPuzzle, true);
   playLanguage.addEventListener('change', populateCategories);
   uiLanguage?.addEventListener('change', () => {
+    if (libraryLoadMessage && !libraryLoadMessage.hidden) libraryLoadMessage.textContent = labels[currentUiLanguage()].failed;
     setTimeout(() => {
       syncPuzzleLanguagesToInterface();
       populateCategories();

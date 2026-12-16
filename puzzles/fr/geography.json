@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "geography",
+  "puzzles": [
+    {
+      "id": "fr-geography-001",
+      "title": "Géographie 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ALPES",
+          "Chaîne montagneuse européenne"
+        ],
+        [
+          "LOIRE",
+          "Plus long fleuve entièrement français"
+        ],
+        [
+          "MADRID",
+          "Capitale de l’Espagne"
+        ],
+        [
+          "EUROPE",
+          "Continent situé à l’ouest de l’Asie"
+        ],
+        [
+          "NIL",
+          "Fleuve qui traverse l’Égypte"
+        ],
+        [
+          "ISLANDE",
+          "Île et pays de l’Atlantique Nord"
+        ],
+        [
+          "GRÈCE",
+          "Pays dont Athènes est la capitale"
+        ],
+        [
+          "SEINE",
+          "Fleuve traversant Paris"
+        ],
+        [
+          "ROME",
+          "Capitale de l’Italie"
+        ],
+        [
+          "LISBONNE",
+          "Capitale du Portugal"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-002",
+      "title": "Géographie 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "RHÔNE",
+          "Fleuve passant par Lyon"
+        ],
+        [
+          "BERNE",
+          "Ville fédérale de la Suisse"
+        ],
+        [
+          "SAHARA",
+          "Grand désert du nord de l’Afrique"
+        ],
+        [
+          "AFRIQUE",
+          "Continent du Sahara"
+        ],
+        [
+          "PACIFIQUE",
+          "Plus vaste océan"
+        ],
+        [
+          "JAPON",
+          "Archipel dont Tokyo est la capitale"
+        ],
+        [
+          "ALPES",
+          "Chaîne montagneuse européenne"
+        ],
+        [
+          "LOIRE",
+          "Plus long fleuve entièrement français"
+        ],
+        [
+          "MADRID",
+          "Capitale de l’Espagne"
+        ],
+        [
+          "EUROPE",
+          "Continent situé à l’ouest de l’Asie"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-003",
+      "title": "Géographie 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ROME",
+          "Capitale de l’Italie"
+        ],
+        [
+          "LISBONNE",
+          "Capitale du Portugal"
+        ],
+        [
+          "ASIE",
+          "Plus grand continent"
+        ],
+        [
+          "ATLANTIQUE",
+          "Océan entre l’Europe et l’Amérique"
+        ],
+        [
+          "CANADA",
+          "Pays situé au nord des États-Unis"
+        ],
+        [
+          "CORSE",
+          "Île française en Méditerranée"
+        ],
+        [
+          "RHÔNE",
+          "Fleuve passant par Lyon"
+        ],
+        [
+          "BERNE",
+          "Ville fédérale de la Suisse"
+        ],
+        [
+          "SAHARA",
+          "Grand désert du nord de l’Afrique"
+        ],
+        [
+          "AFRIQUE",
+          "Continent du Sahara"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-004",
+      "title": "Géographie 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "MADRID",
+          "Capitale de l’Espagne"
+        ],
+        [
+          "EUROPE",
+          "Continent situé à l’ouest de l’Asie"
+        ],
+        [
+          "NIL",
+          "Fleuve qui traverse l’Égypte"
+        ],
+        [
+          "ISLANDE",
+          "Île et pays de l’Atlantique Nord"
+        ],
+        [
+          "GRÈCE",
+          "Pays dont Athènes est la capitale"
+        ],
+        [
+          "SEINE",
+          "Fleuve traversant Paris"
+        ],
+        [
+          "ROME",
+          "Capitale de l’Italie"
+        ],
+        [
+          "LISBONNE",
+          "Capitale du Portugal"
+        ],
+        [
+          "ASIE",
+          "Plus grand continent"
+        ],
+        [
+          "ATLANTIQUE",
+          "Océan entre l’Europe et l’Amérique"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-005",
+      "title": "Géographie 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "SAHARA",
+          "Grand désert du nord de l’Afrique"
+        ],
+        [
+          "AFRIQUE",
+          "Continent du Sahara"
+        ],
+        [
+          "PACIFIQUE",
+          "Plus vaste océan"
+        ],
+        [
+          "JAPON",
+          "Archipel dont Tokyo est la capitale"
+        ],
+        [
+          "ALPES",
+          "Chaîne montagneuse européenne"
+        ],
+        [
+          "LOIRE",
+          "Plus long fleuve entièrement français"
+        ],
+        [
+          "MADRID",
+          "Capitale de l’Espagne"
+        ],
+        [
+          "EUROPE",
+          "Continent situé à l’ouest de l’Asie"
+        ],
+        [
+          "NIL",
+          "Fleuve qui traverse l’Égypte"
+        ],
+        [
+          "ISLANDE",
+          "Île et pays de l’Atlantique Nord"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-006",
+      "title": "Géographie 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ASIE",
+          "Plus grand continent"
+        ],
+        [
+          "ATLANTIQUE",
+          "Océan entre l’Europe et l’Amérique"
+        ],
+        [
+          "CANADA",
+          "Pays situé au nord des États-Unis"
+        ],
+        [
+          "CORSE",
+          "Île française en Méditerranée"
+        ],
+        [
+          "RHÔNE",
+          "Fleuve passant par Lyon"
+        ],
+        [
+          "BERNE",
+          "Ville fédérale de la Suisse"
+        ],
+        [
+          "SAHARA",
+          "Grand désert du nord de l’Afrique"
+        ],
+        [
+          "AFRIQUE",
+          "Continent du Sahara"
+        ],
+        [
+          "PACIFIQUE",
+          "Plus vaste océan"
+        ],
+        [
+          "JAPON",
+          "Archipel dont Tokyo est la capitale"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-007",
+      "title": "Géographie 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "NIL",
+          "Fleuve qui traverse l’Égypte"
+        ],
+        [
+          "ISLANDE",
+          "Île et pays de l’Atlantique Nord"
+        ],
+        [
+          "GRÈCE",
+          "Pays dont Athènes est la capitale"
+        ],
+        [
+          "SEINE",
+          "Fleuve traversant Paris"
+        ],
+        [
+          "ROME",
+          "Capitale de l’Italie"
+        ],
+        [
+          "LISBONNE",
+          "Capitale du Portugal"
+        ],
+        [
+          "ASIE",
+          "Plus grand continent"
+        ],
+        [
+          "ATLANTIQUE",
+          "Océan entre l’Europe et l’Amérique"
+        ],
+        [
+          "CANADA",
+          "Pays situé au nord des États-Unis"
+        ],
+        [
+          "CORSE",
+          "Île française en Méditerranée"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-008",
+      "title": "Géographie 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "PACIFIQUE",
+          "Plus vaste océan"
+        ],
+        [
+          "JAPON",
+          "Archipel dont Tokyo est la capitale"
+        ],
+        [
+          "ALPES",
+          "Chaîne montagneuse européenne"
+        ],
+        [
+          "LOIRE",
+          "Plus long fleuve entièrement français"
+        ],
+        [
+          "MADRID",
+          "Capitale de l’Espagne"
+        ],
+        [
+          "EUROPE",
+          "Continent situé à l’ouest de l’Asie"
+        ],
+        [
+          "NIL",
+          "Fleuve qui traverse l’Égypte"
+        ],
+        [
+          "ISLANDE",
+          "Île et pays de l’Atlantique Nord"
+        ],
+        [
+          "GRÈCE",
+          "Pays dont Athènes est la capitale"
+        ],
+        [
+          "SEINE",
+          "Fleuve traversant Paris"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-009",
+      "title": "Géographie 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CANADA",
+          "Pays situé au nord des États-Unis"
+        ],
+        [
+          "CORSE",
+          "Île française en Méditerranée"
+        ],
+        [
+          "RHÔNE",
+          "Fleuve passant par Lyon"
+        ],
+        [
+          "BERNE",
+          "Ville fédérale de la Suisse"
+        ],
+        [
+          "SAHARA",
+          "Grand désert du nord de l’Afrique"
+        ],
+        [
+          "AFRIQUE",
+          "Continent du Sahara"
+        ],
+        [
+          "PACIFIQUE",
+          "Plus vaste océan"
+        ],
+        [
+          "JAPON",
+          "Archipel dont Tokyo est la capitale"
+        ],
+        [
+          "ALPES",
+          "Chaîne montagneuse européenne"
+        ],
+        [
+          "LOIRE",
+          "Plus long fleuve entièrement français"
+        ]
+      ]
+    },
+    {
+      "id": "fr-geography-010",
+      "title": "Géographie 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "GRÈCE",
+          "Pays dont Athènes est la capitale"
+        ],
+        [
+          "SEINE",
+          "Fleuve traversant Paris"
+        ],
+        [
+          "ROME",
+          "Capitale de l’Italie"
+        ],
+        [
+          "LISBONNE",
+          "Capitale du Portugal"
+        ],
+        [
+          "ASIE",
+          "Plus grand continent"
+        ],
+        [
+          "ATLANTIQUE",
+          "Océan entre l’Europe et l’Amérique"
+        ],
+        [
+          "CANADA",
+          "Pays situé au nord des États-Unis"
+        ],
+        [
+          "CORSE",
+          "Île française en Méditerranée"
+        ],
+        [
+          "RHÔNE",
+          "Fleuve passant par Lyon"
+        ],
+        [
+          "BERNE",
+          "Ville fédérale de la Suisse"
+        ]
+      ]
+    }
+  ]
+}

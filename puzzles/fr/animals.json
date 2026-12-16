@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "animals",
+  "puzzles": [
+    {
+      "id": "fr-animals-001",
+      "title": "Animaux 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CHAT",
+          "Animal domestique qui ronronne"
+        ],
+        [
+          "TIGRE",
+          "Grand félin rayé"
+        ],
+        [
+          "DAUPHIN",
+          "Mammifère marin très sociable"
+        ],
+        [
+          "RENARD",
+          "Canidé à queue touffue"
+        ],
+        [
+          "LAPIN",
+          "Mammifère aux longues oreilles"
+        ],
+        [
+          "PANDA",
+          "Ours noir et blanc mangeur de bambou"
+        ],
+        [
+          "REQUIN",
+          "Poisson cartilagineux marin"
+        ],
+        [
+          "CHIEN",
+          "Animal domestique qui aboie"
+        ],
+        [
+          "ZÈBRE",
+          "Équidé noir et blanc"
+        ],
+        [
+          "LOUP",
+          "Canidé sauvage vivant souvent en meute"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-002",
+      "title": "Animaux 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "LION",
+          "Grand félin à crinière"
+        ],
+        [
+          "CHEVAL",
+          "Animal utilisé pour l’équitation"
+        ],
+        [
+          "OURS",
+          "Grand mammifère pouvant hiberner"
+        ],
+        [
+          "ÉLÉPHANT",
+          "Animal terrestre muni d’une trompe"
+        ],
+        [
+          "AIGLE",
+          "Grand rapace diurne"
+        ],
+        [
+          "BALEINE",
+          "Grand cétacé marin"
+        ],
+        [
+          "CHAT",
+          "Animal domestique qui ronronne"
+        ],
+        [
+          "TIGRE",
+          "Grand félin rayé"
+        ],
+        [
+          "DAUPHIN",
+          "Mammifère marin très sociable"
+        ],
+        [
+          "RENARD",
+          "Canidé à queue touffue"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-003",
+      "title": "Animaux 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ZÈBRE",
+          "Équidé noir et blanc"
+        ],
+        [
+          "LOUP",
+          "Canidé sauvage vivant souvent en meute"
+        ],
+        [
+          "GIRAFE",
+          "Mammifère au très long cou"
+        ],
+        [
+          "HIBOU",
+          "Rapace nocturne muni d’aigrettes"
+        ],
+        [
+          "TORTUE",
+          "Reptile à carapace"
+        ],
+        [
+          "ABEILLE",
+          "Insecte pollinisateur qui produit du miel"
+        ],
+        [
+          "LION",
+          "Grand félin à crinière"
+        ],
+        [
+          "CHEVAL",
+          "Animal utilisé pour l’équitation"
+        ],
+        [
+          "OURS",
+          "Grand mammifère pouvant hiberner"
+        ],
+        [
+          "ÉLÉPHANT",
+          "Animal terrestre muni d’une trompe"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-004",
+      "title": "Animaux 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "DAUPHIN",
+          "Mammifère marin très sociable"
+        ],
+        [
+          "RENARD",
+          "Canidé à queue touffue"
+        ],
+        [
+          "LAPIN",
+          "Mammifère aux longues oreilles"
+        ],
+        [
+          "PANDA",
+          "Ours noir et blanc mangeur de bambou"
+        ],
+        [
+          "REQUIN",
+          "Poisson cartilagineux marin"
+        ],
+        [
+          "CHIEN",
+          "Animal domestique qui aboie"
+        ],
+        [
+          "ZÈBRE",
+          "Équidé noir et blanc"
+        ],
+        [
+          "LOUP",
+          "Canidé sauvage vivant souvent en meute"
+        ],
+        [
+          "GIRAFE",
+          "Mammifère au très long cou"
+        ],
+        [
+          "HIBOU",
+          "Rapace nocturne muni d’aigrettes"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-005",
+      "title": "Animaux 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "OURS",
+          "Grand mammifère pouvant hiberner"
+        ],
+        [
+          "ÉLÉPHANT",
+          "Animal terrestre muni d’une trompe"
+        ],
+        [
+          "AIGLE",
+          "Grand rapace diurne"
+        ],
+        [
+          "BALEINE",
+          "Grand cétacé marin"
+        ],
+        [
+          "CHAT",
+          "Animal domestique qui ronronne"
+        ],
+        [
+          "TIGRE",
+          "Grand félin rayé"
+        ],
+        [
+          "DAUPHIN",
+          "Mammifère marin très sociable"
+        ],
+        [
+          "RENARD",
+          "Canidé à queue touffue"
+        ],
+        [
+          "LAPIN",
+          "Mammifère aux longues oreilles"
+        ],
+        [
+          "PANDA",
+          "Ours noir et blanc mangeur de bambou"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-006",
+      "title": "Animaux 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "GIRAFE",
+          "Mammifère au très long cou"
+        ],
+        [
+          "HIBOU",
+          "Rapace nocturne muni d’aigrettes"
+        ],
+        [
+          "TORTUE",
+          "Reptile à carapace"
+        ],
+        [
+          "ABEILLE",
+          "Insecte pollinisateur qui produit du miel"
+        ],
+        [
+          "LION",
+          "Grand félin à crinière"
+        ],
+        [
+          "CHEVAL",
+          "Animal utilisé pour l’équitation"
+        ],
+        [
+          "OURS",
+          "Grand mammifère pouvant hiberner"
+        ],
+        [
+          "ÉLÉPHANT",
+          "Animal terrestre muni d’une trompe"
+        ],
+        [
+          "AIGLE",
+          "Grand rapace diurne"
+        ],
+        [
+          "BALEINE",
+          "Grand cétacé marin"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-007",
+      "title": "Animaux 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "LAPIN",
+          "Mammifère aux longues oreilles"
+        ],
+        [
+          "PANDA",
+          "Ours noir et blanc mangeur de bambou"
+        ],
+        [
+          "REQUIN",
+          "Poisson cartilagineux marin"
+        ],
+        [
+          "CHIEN",
+          "Animal domestique qui aboie"
+        ],
+        [
+          "ZÈBRE",
+          "Équidé noir et blanc"
+        ],
+        [
+          "LOUP",
+          "Canidé sauvage vivant souvent en meute"
+        ],
+        [
+          "GIRAFE",
+          "Mammifère au très long cou"
+        ],
+        [
+          "HIBOU",
+          "Rapace nocturne muni d’aigrettes"
+        ],
+        [
+          "TORTUE",
+          "Reptile à carapace"
+        ],
+        [
+          "ABEILLE",
+          "Insecte pollinisateur qui produit du miel"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-008",
+      "title": "Animaux 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "AIGLE",
+          "Grand rapace diurne"
+        ],
+        [
+          "BALEINE",
+          "Grand cétacé marin"
+        ],
+        [
+          "CHAT",
+          "Animal domestique qui ronronne"
+        ],
+        [
+          "TIGRE",
+          "Grand félin rayé"
+        ],
+        [
+          "DAUPHIN",
+          "Mammifère marin très sociable"
+        ],
+        [
+          "RENARD",
+          "Canidé à queue touffue"
+        ],
+        [
+          "LAPIN",
+          "Mammifère aux longues oreilles"
+        ],
+        [
+          "PANDA",
+          "Ours noir et blanc mangeur de bambou"
+        ],
+        [
+          "REQUIN",
+          "Poisson cartilagineux marin"
+        ],
+        [
+          "CHIEN",
+          "Animal domestique qui aboie"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-009",
+      "title": "Animaux 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "TORTUE",
+          "Reptile à carapace"
+        ],
+        [
+          "ABEILLE",
+          "Insecte pollinisateur qui produit du miel"
+        ],
+        [
+          "LION",
+          "Grand félin à crinière"
+        ],
+        [
+          "CHEVAL",
+          "Animal utilisé pour l’équitation"
+        ],
+        [
+          "OURS",
+          "Grand mammifère pouvant hiberner"
+        ],
+        [
+          "ÉLÉPHANT",
+          "Animal terrestre muni d’une trompe"
+        ],
+        [
+          "AIGLE",
+          "Grand rapace diurne"
+        ],
+        [
+          "BALEINE",
+          "Grand cétacé marin"
+        ],
+        [
+          "CHAT",
+          "Animal domestique qui ronronne"
+        ],
+        [
+          "TIGRE",
+          "Grand félin rayé"
+        ]
+      ]
+    },
+    {
+      "id": "fr-animals-010",
+      "title": "Animaux 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "REQUIN",
+          "Poisson cartilagineux marin"
+        ],
+        [
+          "CHIEN",
+          "Animal domestique qui aboie"
+        ],
+        [
+          "ZÈBRE",
+          "Équidé noir et blanc"
+        ],
+        [
+          "LOUP",
+          "Canidé sauvage vivant souvent en meute"
+        ],
+        [
+          "GIRAFE",
+          "Mammifère au très long cou"
+        ],
+        [
+          "HIBOU",
+          "Rapace nocturne muni d’aigrettes"
+        ],
+        [
+          "TORTUE",
+          "Reptile à carapace"
+        ],
+        [
+          "ABEILLE",
+          "Insecte pollinisateur qui produit du miel"
+        ],
+        [
+          "LION",
+          "Grand félin à crinière"
+        ],
+        [
+          "CHEVAL",
+          "Animal utilisé pour l’équitation"
+        ]
+      ]
+    }
+  ]
+}

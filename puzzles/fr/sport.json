@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "sport",
+  "puzzles": [
+    {
+      "id": "fr-sport-001",
+      "title": "Sport 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "TENNIS",
+          "Sport pratiqué avec une raquette et une balle"
+        ],
+        [
+          "NATATION",
+          "Sport pratiqué dans l’eau"
+        ],
+        [
+          "JUDO",
+          "Art martial japonais de projection"
+        ],
+        [
+          "PATINAGE",
+          "Glisse sur la glace avec des patins"
+        ],
+        [
+          "VOILE",
+          "Navigation propulsée par le vent"
+        ],
+        [
+          "BASKETBALL",
+          "Sport où l’on marque dans un panier"
+        ],
+        [
+          "SPRINT",
+          "Course de vitesse sur courte distance"
+        ],
+        [
+          "FOOTBALL",
+          "Sport collectif à onze joueurs sur le terrain"
+        ],
+        [
+          "CYCLISME",
+          "Sport pratiqué à vélo"
+        ],
+        [
+          "BOXE",
+          "Sport de combat avec des gants"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-002",
+      "title": "Sport 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "RUGBY",
+          "Sport collectif avec un ballon ovale"
+        ],
+        [
+          "ESCRIME",
+          "Sport de combat avec une arme blanche"
+        ],
+        [
+          "SKI",
+          "Glisse sur la neige avec deux planches"
+        ],
+        [
+          "AVIRON",
+          "Sport nautique avec des rames"
+        ],
+        [
+          "HANDBALL",
+          "Sport collectif où l’on lance le ballon à la main"
+        ],
+        [
+          "VOLLEYBALL",
+          "Sport collectif avec un filet et six joueurs par équipe"
+        ],
+        [
+          "TENNIS",
+          "Sport pratiqué avec une raquette et une balle"
+        ],
+        [
+          "NATATION",
+          "Sport pratiqué dans l’eau"
+        ],
+        [
+          "JUDO",
+          "Art martial japonais de projection"
+        ],
+        [
+          "PATINAGE",
+          "Glisse sur la glace avec des patins"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-003",
+      "title": "Sport 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CYCLISME",
+          "Sport pratiqué à vélo"
+        ],
+        [
+          "BOXE",
+          "Sport de combat avec des gants"
+        ],
+        [
+          "MARATHON",
+          "Course de 42,195 kilomètres"
+        ],
+        [
+          "GOLF",
+          "Sport où l’on vise des trous avec une balle"
+        ],
+        [
+          "BADMINTON",
+          "Sport de raquette avec un volant"
+        ],
+        [
+          "RELAIS",
+          "Course par équipes avec passage de témoin"
+        ],
+        [
+          "RUGBY",
+          "Sport collectif avec un ballon ovale"
+        ],
+        [
+          "ESCRIME",
+          "Sport de combat avec une arme blanche"
+        ],
+        [
+          "SKI",
+          "Glisse sur la neige avec deux planches"
+        ],
+        [
+          "AVIRON",
+          "Sport nautique avec des rames"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-004",
+      "title": "Sport 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "JUDO",
+          "Art martial japonais de projection"
+        ],
+        [
+          "PATINAGE",
+          "Glisse sur la glace avec des patins"
+        ],
+        [
+          "VOILE",
+          "Navigation propulsée par le vent"
+        ],
+        [
+          "BASKETBALL",
+          "Sport où l’on marque dans un panier"
+        ],
+        [
+          "SPRINT",
+          "Course de vitesse sur courte distance"
+        ],
+        [
+          "FOOTBALL",
+          "Sport collectif à onze joueurs sur le terrain"
+        ],
+        [
+          "CYCLISME",
+          "Sport pratiqué à vélo"
+        ],
+        [
+          "BOXE",
+          "Sport de combat avec des gants"
+        ],
+        [
+          "MARATHON",
+          "Course de 42,195 kilomètres"
+        ],
+        [
+          "GOLF",
+          "Sport où l’on vise des trous avec une balle"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-005",
+      "title": "Sport 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "SKI",
+          "Glisse sur la neige avec deux planches"
+        ],
+        [
+          "AVIRON",
+          "Sport nautique avec des rames"
+        ],
+        [
+          "HANDBALL",
+          "Sport collectif où l’on lance le ballon à la main"
+        ],
+        [
+          "VOLLEYBALL",
+          "Sport collectif avec un filet et six joueurs par équipe"
+        ],
+        [
+          "TENNIS",
+          "Sport pratiqué avec une raquette et une balle"
+        ],
+        [
+          "NATATION",
+          "Sport pratiqué dans l’eau"
+        ],
+        [
+          "JUDO",
+          "Art martial japonais de projection"
+        ],
+        [
+          "PATINAGE",
+          "Glisse sur la glace avec des patins"
+        ],
+        [
+          "VOILE",
+          "Navigation propulsée par le vent"
+        ],
+        [
+          "BASKETBALL",
+          "Sport où l’on marque dans un panier"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-006",
+      "title": "Sport 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "MARATHON",
+          "Course de 42,195 kilomètres"
+        ],
+        [
+          "GOLF",
+          "Sport où l’on vise des trous avec une balle"
+        ],
+        [
+          "BADMINTON",
+          "Sport de raquette avec un volant"
+        ],
+        [
+          "RELAIS",
+          "Course par équipes avec passage de témoin"
+        ],
+        [
+          "RUGBY",
+          "Sport collectif avec un ballon ovale"
+        ],
+        [
+          "ESCRIME",
+          "Sport de combat avec une arme blanche"
+        ],
+        [
+          "SKI",
+          "Glisse sur la neige avec deux planches"
+        ],
+        [
+          "AVIRON",
+          "Sport nautique avec des rames"
+        ],
+        [
+          "HANDBALL",
+          "Sport collectif où l’on lance le ballon à la main"
+        ],
+        [
+          "VOLLEYBALL",
+          "Sport collectif avec un filet et six joueurs par équipe"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-007",
+      "title": "Sport 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "VOILE",
+          "Navigation propulsée par le vent"
+        ],
+        [
+          "BASKETBALL",
+          "Sport où l’on marque dans un panier"
+        ],
+        [
+          "SPRINT",
+          "Course de vitesse sur courte distance"
+        ],
+        [
+          "FOOTBALL",
+          "Sport collectif à onze joueurs sur le terrain"
+        ],
+        [
+          "CYCLISME",
+          "Sport pratiqué à vélo"
+        ],
+        [
+          "BOXE",
+          "Sport de combat avec des gants"
+        ],
+        [
+          "MARATHON",
+          "Course de 42,195 kilomètres"
+        ],
+        [
+          "GOLF",
+          "Sport où l’on vise des trous avec une balle"
+        ],
+        [
+          "BADMINTON",
+          "Sport de raquette avec un volant"
+        ],
+        [
+          "RELAIS",
+          "Course par équipes avec passage de témoin"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-008",
+      "title": "Sport 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "HANDBALL",
+          "Sport collectif où l’on lance le ballon à la main"
+        ],
+        [
+          "VOLLEYBALL",
+          "Sport collectif avec un filet et six joueurs par équipe"
+        ],
+        [
+          "TENNIS",
+          "Sport pratiqué avec une raquette et une balle"
+        ],
+        [
+          "NATATION",
+          "Sport pratiqué dans l’eau"
+        ],
+        [
+          "JUDO",
+          "Art martial japonais de projection"
+        ],
+        [
+          "PATINAGE",
+          "Glisse sur la glace avec des patins"
+        ],
+        [
+          "VOILE",
+          "Navigation propulsée par le vent"
+        ],
+        [
+          "BASKETBALL",
+          "Sport où l’on marque dans un panier"
+        ],
+        [
+          "SPRINT",
+          "Course de vitesse sur courte distance"
+        ],
+        [
+          "FOOTBALL",
+          "Sport collectif à onze joueurs sur le terrain"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-009",
+      "title": "Sport 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "BADMINTON",
+          "Sport de raquette avec un volant"
+        ],
+        [
+          "RELAIS",
+          "Course par équipes avec passage de témoin"
+        ],
+        [
+          "RUGBY",
+          "Sport collectif avec un ballon ovale"
+        ],
+        [
+          "ESCRIME",
+          "Sport de combat avec une arme blanche"
+        ],
+        [
+          "SKI",
+          "Glisse sur la neige avec deux planches"
+        ],
+        [
+          "AVIRON",
+          "Sport nautique avec des rames"
+        ],
+        [
+          "HANDBALL",
+          "Sport collectif où l’on lance le ballon à la main"
+        ],
+        [
+          "VOLLEYBALL",
+          "Sport collectif avec un filet et six joueurs par équipe"
+        ],
+        [
+          "TENNIS",
+          "Sport pratiqué avec une raquette et une balle"
+        ],
+        [
+          "NATATION",
+          "Sport pratiqué dans l’eau"
+        ]
+      ]
+    },
+    {
+      "id": "fr-sport-010",
+      "title": "Sport 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "SPRINT",
+          "Course de vitesse sur courte distance"
+        ],
+        [
+          "FOOTBALL",
+          "Sport collectif à onze joueurs sur le terrain"
+        ],
+        [
+          "CYCLISME",
+          "Sport pratiqué à vélo"
+        ],
+        [
+          "BOXE",
+          "Sport de combat avec des gants"
+        ],
+        [
+          "MARATHON",
+          "Course de 42,195 kilomètres"
+        ],
+        [
+          "GOLF",
+          "Sport où l’on vise des trous avec une balle"
+        ],
+        [
+          "BADMINTON",
+          "Sport de raquette avec un volant"
+        ],
+        [
+          "RELAIS",
+          "Course par équipes avec passage de témoin"
+        ],
+        [
+          "RUGBY",
+          "Sport collectif avec un ballon ovale"
+        ],
+        [
+          "ESCRIME",
+          "Sport de combat avec une arme blanche"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "language": "fr",
+  "category": "film",
+  "puzzles": [
+    {
+      "id": "fr-film-001",
+      "title": "Cinéma et télévision 1",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "CINÉMA",
+          "Art des images en mouvement"
+        ],
+        [
+          "CAMÉRA",
+          "Appareil servant à filmer"
+        ],
+        [
+          "DÉCOR",
+          "Environnement construit pour une scène"
+        ],
+        [
+          "COMÉDIE",
+          "Genre destiné notamment à faire rire"
+        ],
+        [
+          "ANIMATION",
+          "Technique donnant du mouvement à des images"
+        ],
+        [
+          "ÉCRAN",
+          "Surface sur laquelle une image est affichée"
+        ],
+        [
+          "FIGURANT",
+          "Interprète jouant un rôle sans réplique importante"
+        ],
+        [
+          "ACTEUR",
+          "Personne interprétant un rôle"
+        ],
+        [
+          "MONTAGE",
+          "Assemblage des plans filmés"
+        ],
+        [
+          "COSTUME",
+          "Vêtement porté pour un rôle"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-002",
+      "title": "Cinéma et télévision 2",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "SCÉNARIO",
+          "Texte décrivant le déroulement d’un film"
+        ],
+        [
+          "GÉNÉRIQUE",
+          "Liste des personnes participant à un film"
+        ],
+        [
+          "DOUBLAGE",
+          "Remplacement de la voix originale"
+        ],
+        [
+          "DOCUMENTAIRE",
+          "Film présentant des faits réels"
+        ],
+        [
+          "SÉRIE",
+          "Œuvre audiovisuelle répartie en épisodes"
+        ],
+        [
+          "SPECTATEUR",
+          "Personne qui regarde un spectacle"
+        ],
+        [
+          "CINÉMA",
+          "Art des images en mouvement"
+        ],
+        [
+          "CAMÉRA",
+          "Appareil servant à filmer"
+        ],
+        [
+          "DÉCOR",
+          "Environnement construit pour une scène"
+        ],
+        [
+          "COMÉDIE",
+          "Genre destiné notamment à faire rire"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-003",
+      "title": "Cinéma et télévision 3",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "MONTAGE",
+          "Assemblage des plans filmés"
+        ],
+        [
+          "COSTUME",
+          "Vêtement porté pour un rôle"
+        ],
+        [
+          "DRAME",
+          "Genre centré sur des conflits et émotions graves"
+        ],
+        [
+          "ÉPISODE",
+          "Partie d’une série télévisée"
+        ],
+        [
+          "PROJECTEUR",
+          "Appareil projetant des images"
+        ],
+        [
+          "RÉPLIQUE",
+          "Parole prononcée par un personnage"
+        ],
+        [
+          "SCÉNARIO",
+          "Texte décrivant le déroulement d’un film"
+        ],
+        [
+          "GÉNÉRIQUE",
+          "Liste des personnes participant à un film"
+        ],
+        [
+          "DOUBLAGE",
+          "Remplacement de la voix originale"
+        ],
+        [
+          "DOCUMENTAIRE",
+          "Film présentant des faits réels"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-004",
+      "title": "Cinéma et télévision 4",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "DÉCOR",
+          "Environnement construit pour une scène"
+        ],
+        [
+          "COMÉDIE",
+          "Genre destiné notamment à faire rire"
+        ],
+        [
+          "ANIMATION",
+          "Technique donnant du mouvement à des images"
+        ],
+        [
+          "ÉCRAN",
+          "Surface sur laquelle une image est affichée"
+        ],
+        [
+          "FIGURANT",
+          "Interprète jouant un rôle sans réplique importante"
+        ],
+        [
+          "ACTEUR",
+          "Personne interprétant un rôle"
+        ],
+        [
+          "MONTAGE",
+          "Assemblage des plans filmés"
+        ],
+        [
+          "COSTUME",
+          "Vêtement porté pour un rôle"
+        ],
+        [
+          "DRAME",
+          "Genre centré sur des conflits et émotions graves"
+        ],
+        [
+          "ÉPISODE",
+          "Partie d’une série télévisée"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-005",
+      "title": "Cinéma et télévision 5",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "DOUBLAGE",
+          "Remplacement de la voix originale"
+        ],
+        [
+          "DOCUMENTAIRE",
+          "Film présentant des faits réels"
+        ],
+        [
+          "SÉRIE",
+          "Œuvre audiovisuelle répartie en épisodes"
+        ],
+        [
+          "SPECTATEUR",
+          "Personne qui regarde un spectacle"
+        ],
+        [
+          "CINÉMA",
+          "Art des images en mouvement"
+        ],
+        [
+          "CAMÉRA",
+          "Appareil servant à filmer"
+        ],
+        [
+          "DÉCOR",
+          "Environnement construit pour une scène"
+        ],
+        [
+          "COMÉDIE",
+          "Genre destiné notamment à faire rire"
+        ],
+        [
+          "ANIMATION",
+          "Technique donnant du mouvement à des images"
+        ],
+        [
+          "ÉCRAN",
+          "Surface sur laquelle une image est affichée"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-006",
+      "title": "Cinéma et télévision 6",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "DRAME",
+          "Genre centré sur des conflits et émotions graves"
+        ],
+        [
+          "ÉPISODE",
+          "Partie d’une série télévisée"
+        ],
+        [
+          "PROJECTEUR",
+          "Appareil projetant des images"
+        ],
+        [
+          "RÉPLIQUE",
+          "Parole prononcée par un personnage"
+        ],
+        [
+          "SCÉNARIO",
+          "Texte décrivant le déroulement d’un film"
+        ],
+        [
+          "GÉNÉRIQUE",
+          "Liste des personnes participant à un film"
+        ],
+        [
+          "DOUBLAGE",
+          "Remplacement de la voix originale"
+        ],
+        [
+          "DOCUMENTAIRE",
+          "Film présentant des faits réels"
+        ],
+        [
+          "SÉRIE",
+          "Œuvre audiovisuelle répartie en épisodes"
+        ],
+        [
+          "SPECTATEUR",
+          "Personne qui regarde un spectacle"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-007",
+      "title": "Cinéma et télévision 7",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "ANIMATION",
+          "Technique donnant du mouvement à des images"
+        ],
+        [
+          "ÉCRAN",
+          "Surface sur laquelle une image est affichée"
+        ],
+        [
+          "FIGURANT",
+          "Interprète jouant un rôle sans réplique importante"
+        ],
+        [
+          "ACTEUR",
+          "Personne interprétant un rôle"
+        ],
+        [
+          "MONTAGE",
+          "Assemblage des plans filmés"
+        ],
+        [
+          "COSTUME",
+          "Vêtement porté pour un rôle"
+        ],
+        [
+          "DRAME",
+          "Genre centré sur des conflits et émotions graves"
+        ],
+        [
+          "ÉPISODE",
+          "Partie d’une série télévisée"
+        ],
+        [
+          "PROJECTEUR",
+          "Appareil projetant des images"
+        ],
+        [
+          "RÉPLIQUE",
+          "Parole prononcée par un personnage"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-008",
+      "title": "Cinéma et télévision 8",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "SÉRIE",
+          "Œuvre audiovisuelle répartie en épisodes"
+        ],
+        [
+          "SPECTATEUR",
+          "Personne qui regarde un spectacle"
+        ],
+        [
+          "CINÉMA",
+          "Art des images en mouvement"
+        ],
+        [
+          "CAMÉRA",
+          "Appareil servant à filmer"
+        ],
+        [
+          "DÉCOR",
+          "Environnement construit pour une scène"
+        ],
+        [
+          "COMÉDIE",
+          "Genre destiné notamment à faire rire"
+        ],
+        [
+          "ANIMATION",
+          "Technique donnant du mouvement à des images"
+        ],
+        [
+          "ÉCRAN",
+          "Surface sur laquelle une image est affichée"
+        ],
+        [
+          "FIGURANT",
+          "Interprète jouant un rôle sans réplique importante"
+        ],
+        [
+          "ACTEUR",
+          "Personne interprétant un rôle"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-009",
+      "title": "Cinéma et télévision 9",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "PROJECTEUR",
+          "Appareil projetant des images"
+        ],
+        [
+          "RÉPLIQUE",
+          "Parole prononcée par un personnage"
+        ],
+        [
+          "SCÉNARIO",
+          "Texte décrivant le déroulement d’un film"
+        ],
+        [
+          "GÉNÉRIQUE",
+          "Liste des personnes participant à un film"
+        ],
+        [
+          "DOUBLAGE",
+          "Remplacement de la voix originale"
+        ],
+        [
+          "DOCUMENTAIRE",
+          "Film présentant des faits réels"
+        ],
+        [
+          "SÉRIE",
+          "Œuvre audiovisuelle répartie en épisodes"
+        ],
+        [
+          "SPECTATEUR",
+          "Personne qui regarde un spectacle"
+        ],
+        [
+          "CINÉMA",
+          "Art des images en mouvement"
+        ],
+        [
+          "CAMÉRA",
+          "Appareil servant à filmer"
+        ]
+      ]
+    },
+    {
+      "id": "fr-film-010",
+      "title": "Cinéma et télévision 10",
+      "difficulty": "normal",
+      "entries": [
+        [
+          "FIGURANT",
+          "Interprète jouant un rôle sans réplique importante"
+        ],
+        [
+          "ACTEUR",
+          "Personne interprétant un rôle"
+        ],
+        [
+          "MONTAGE",
+          "Assemblage des plans filmés"
+        ],
+        [
+          "COSTUME",
+          "Vêtement porté pour un rôle"
+        ],
+        [
+          "DRAME",
+          "Genre centré sur des conflits et émotions graves"
+        ],
+        [
+          "ÉPISODE",
+          "Partie d’une série télévisée"
+        ],
+        [
+          "PROJECTEUR",
+          "Appareil projetant des images"
+        ],
+        [
+          "RÉPLIQUE",
+          "Parole prononcée par un personnage"
+        ],
+        [
+          "SCÉNARIO",
+          "Texte décrivant le déroulement d’un film"
+        ],
+        [
+          "GÉNÉRIQUE",
+          "Liste des personnes participant à un film"
+        ]
+      ]
+    }
+  ]
+}

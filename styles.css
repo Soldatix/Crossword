@@ -455,3 +455,9 @@ body:has(.mode-tab[data-mode="play"].active) #crossword-ad-area { display: none 
 @media print {
   #crossword-ad-area, .crossword-privacy-footer { display: none !important; }
 }
+
+/* Product-local version controls inherit the existing Info theme. */
+.ag-version-section{margin-top:16px;padding-top:12px;border-top:1px solid currentColor;min-width:0}
+.ag-version-check{min-height:44px;max-width:100%;white-space:normal;margin-bottom:8px}
+.ag-version-section [hidden]{display:none!important}
+.ag-version-section p:empty{display:none}
