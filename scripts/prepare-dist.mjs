@@ -7,7 +7,7 @@ const dist = path.join(root, 'dist');
 
 await mkdir(dist, { recursive: true });
 
-const runtime = path.join(dist, 'runtime-v1.1.0-r1');
+const runtime = path.join(dist, 'runtime-v1.1.1-r1');
 await mkdir(runtime, { recursive: true });
 for (const file of ['app-core.js', 'library.js', 'replay.js', 'flags.js']) {
   await copyFile(path.join(root, file), path.join(runtime, file));

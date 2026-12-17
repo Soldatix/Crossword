@@ -18,10 +18,10 @@ const requiredFiles = [
   'fonts/InterVariable.woff2',
   'fonts/OFL-Inter.txt',
   'sw.js',
-  'runtime-v1.1.0-r1/app-core.js',
-  'runtime-v1.1.0-r1/library.js',
-  'runtime-v1.1.0-r1/replay.js',
-  'runtime-v1.1.0-r1/flags.js',
+  'runtime-v1.1.1-r1/app-core.js',
+  'runtime-v1.1.1-r1/library.js',
+  'runtime-v1.1.1-r1/replay.js',
+  'runtime-v1.1.1-r1/flags.js',
   'icons/crossword-180.png',
   'icons/crossword-192.png',
   'icons/crossword-512.png',
@@ -60,7 +60,7 @@ for (const lang of ['en','hr','de','it','es','fr']) {
 }
 if (/\bsrc\s*=\s*["']\/?crossword-adsterra-loader\.js/i.test(index)) throw new Error('Paused ad loader referenced by HTML');
 for (const name of ['app-core.js','library.js','replay.js','flags.js']) {
-  if (!list.includes('/runtime-v1.1.0-r1/'+name)) throw new Error('Missing revisioned runtime '+name);
+  if (!list.includes('/runtime-v1.1.1-r1/'+name)) throw new Error('Missing revisioned runtime '+name);
   if (list.includes('/'+name)) throw new Error('Unrevisioned runtime '+name);
 }
 if (!index.includes('id="libraryLoadMessage"')) throw new Error('Missing visible library load error status.');

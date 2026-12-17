@@ -19,7 +19,7 @@
     catch (_) { unsavedValues.add(key); }
   }
 
-  const VERSION_CONFIG=Object.freeze({slug:'crossword',currentVersion:'1.1.0',pageUrl:'https://crossword.appsandgames.org/'});
+  const VERSION_CONFIG=Object.freeze({slug:'crossword',currentVersion:'1.1.1',pageUrl:'https://crossword.appsandgames.org/'});
   const VERSION_WORDS=Object.freeze({
   "en": {
     "published": "Last published web version",
@@ -436,6 +436,7 @@
   function setLanguage(lang) {
     if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
     uiLang = lang;
+    $('centralDonateLink').href = 'https://appsandgames.org/?lang=' + uiLang + '#donate';
     writeGameStorage(STORAGE.ui, lang);
     document.documentElement.lang = lang;
     refreshVersionInfo();

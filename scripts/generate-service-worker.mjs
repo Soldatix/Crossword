@@ -24,10 +24,10 @@ const precacheFiles = allFiles
     const rel = path.relative(dist, file).split(path.sep).join('/');
     return rel === 'index.html'
       || rel === 'manifest.webmanifest'
-      || rel === 'runtime-v1.1.0-r1/app-core.js'
-      || rel === 'runtime-v1.1.0-r1/library.js'
-      || rel === 'runtime-v1.1.0-r1/replay.js'
-      || rel === 'runtime-v1.1.0-r1/flags.js'
+      || rel === 'runtime-v1.1.1-r1/app-core.js'
+      || rel === 'runtime-v1.1.1-r1/library.js'
+      || rel === 'runtime-v1.1.1-r1/replay.js'
+      || rel === 'runtime-v1.1.1-r1/flags.js'
       || rel === 'version-registry.mjs'
       || rel === 'version-info.mjs'
       || rel === 'privacy-choice.js'
@@ -66,10 +66,10 @@ const required = [
   '/fonts/inter.css',
   '/fonts/InterVariable.woff2',
   '/fonts/OFL-Inter.txt',
-  '/runtime-v1.1.0-r1/app-core.js',
-  '/runtime-v1.1.0-r1/library.js',
-  '/runtime-v1.1.0-r1/replay.js',
-  '/runtime-v1.1.0-r1/flags.js',
+  '/runtime-v1.1.1-r1/app-core.js',
+  '/runtime-v1.1.1-r1/library.js',
+  '/runtime-v1.1.1-r1/replay.js',
+  '/runtime-v1.1.1-r1/flags.js',
   '/version-registry.mjs',
   '/version-info.mjs',
   '/icons/crossword-192.png',

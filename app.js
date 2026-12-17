@@ -12,7 +12,7 @@
   }
 
   // A pathname revision prevents the previous service worker serving stale code.
-  const runtimePath = name => import.meta.env.DEV ? '/'+name : '/runtime-v1.1.0-r1/'+name;
+  const runtimePath = name => import.meta.env.DEV ? '/'+name : '/runtime-v1.1.1-r1/'+name;
 
   async function boot() {
     try {
